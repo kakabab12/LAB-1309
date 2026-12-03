@@ -1,7 +1,7 @@
 """Weekly report of 12-04, built on the lab's weekly report file (title slide + one content slide).
 Story (12/3 user): Point Policy in simulation (11/27), two-arm webcam control in simulation (12/1),
 QR-code-like markers (ArUco) on the desk paper (12/3). Next: fix the left hand that is often not detected, then test.
-Picture: 그림_이번주.png (three panels, no person, made with fig_weekly_1204.py).
+Picture: 그림_이번주.png (two panels: two arms + markers, no person, made with fig_weekly_1204.py; 12/3 user dropped the Point Policy panel).
 Same steps as 11-27's make_weekly_1127.py."""
 import sys
 from pathlib import Path
@@ -72,8 +72,8 @@ fill(nxt, "Next", NEXT)
 W = prs.slide_width
 prev.left, prev.top, prev.width, prev.height = Inches(0.25), Inches(0.85), W - Inches(0.45), Inches(2.3)
 nxt.left, nxt.top, nxt.width, nxt.height = Inches(0.25), Inches(3.2), W - Inches(0.45), Inches(0.9)
-# 12/3: three panels for the three Previous items
-pic = s2.shapes.add_picture(str(HERE.parent / "그림_이번주.png"), 0, Inches(4.3), width=W - Inches(0.4))
+# 12/3 user: picture only for the two arms and the QR-code markers
+pic = s2.shapes.add_picture(str(HERE.parent / "그림_이번주.png"), 0, Inches(4.25), height=Inches(3.05))
 pic.left = int((W - pic.width) / 2)
 # The removed reference picture and the fallback pictures of its text boxes stay in the file through the
 # slide's relationships; drop every picture the slide no longer shows
