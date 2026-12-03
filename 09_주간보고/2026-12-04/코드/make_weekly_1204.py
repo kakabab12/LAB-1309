@@ -1,8 +1,7 @@
 """Weekly report of 12-04, built on the lab's weekly report file (title slide + one content slide).
-Story (12/3 user: "내용은 QR 코드 그거 추가했다로 하자", keep it simple): QR-code-like markers (ArUco) added to the desk paper,
-so the two webcams find the paper (and the robot base +) by themselves.
-Next: aim both webcams at the paper and test two-hand control.
-Picture: 그림_마커종이.png (printed sheet + simulated camera view, made with fig_weekly_1204.py; no person in it).
+Story (12/3 user): Point Policy in simulation (11/27), two-arm webcam control in simulation (12/1),
+QR-code-like markers (ArUco) on the desk paper (12/3). Next: fix the left hand that is often not detected, then test.
+Picture: 그림_이번주.png (three panels, no person, made with fig_weekly_1204.py).
 Same steps as 11-27's make_weekly_1127.py."""
 import sys
 from pathlib import Path
@@ -15,11 +14,13 @@ SRC, OUT = Path(sys.argv[1]), HERE.parent / "주간보고_12_04_이지용.pptx"
 DATE, NAME = "2026. 12. 04", "Jiyong Lee"
 
 # Level 2 = the check-mark bullet of the lab template (as on 10-14 and 11-12), no detail lines (11-13: the hand-position line was removed on request)
-PREVIOUS = [  # 12/3 user: only the QR-code markers, simple
+PREVIOUS = [  # 12/3 user: QR markers + two arms + Point Policy
+    (2, "Built the Point Policy pipeline in simulation, and it succeeded 47 of 50 times at new positions"),
+    (2, "Extended webcam control to two robot arms: the left hand moves the left arm, and the right hand moves the right arm (simulation)"),
     (2, "Added QR-code-like markers (ArUco) to the desk paper, so the webcams find the paper by themselves"),
 ]
-NEXT = [
-    (1, "I will aim both webcams at the paper and test control with two hands"),
+NEXT = [  # 12/3 user: "왼쪽 손이 안 잡혀서 수정하고 테스트 하겠다"
+    (1, "I will fix the problem that the left hand is often not detected, and test it with both hands"),
 ]
 SIZE = {0: 20, 1: 15, 2: 13, 3: 11.5}
 
@@ -69,10 +70,10 @@ _cSld.insert(0, etree.fromstring('<p:bg xmlns:p="http://schemas.openxmlformats.o
                                  '<a:srgbClr val="FFFFFF"/></a:solidFill><a:effectLst/></p:bgPr></p:bg>'))
 fill(nxt, "Next", NEXT)
 W = prs.slide_width
-prev.left, prev.top, prev.width, prev.height = Inches(0.25), Inches(0.85), W - Inches(0.45), Inches(1.4)
-nxt.left, nxt.top, nxt.width, nxt.height = Inches(0.25), Inches(2.3), W - Inches(0.45), Inches(0.95)
-# 12/3: printed marker paper + simulated camera view
-pic = s2.shapes.add_picture(str(HERE.parent / "그림_마커종이.png"), 0, Inches(3.4), width=W - Inches(0.5))
+prev.left, prev.top, prev.width, prev.height = Inches(0.25), Inches(0.85), W - Inches(0.45), Inches(2.3)
+nxt.left, nxt.top, nxt.width, nxt.height = Inches(0.25), Inches(3.2), W - Inches(0.45), Inches(0.9)
+# 12/3: three panels for the three Previous items
+pic = s2.shapes.add_picture(str(HERE.parent / "그림_이번주.png"), 0, Inches(4.3), width=W - Inches(0.4))
 pic.left = int((W - pic.width) / 2)
 # The removed reference picture and the fallback pictures of its text boxes stay in the file through the
 # slide's relationships; drop every picture the slide no longer shows
