@@ -15,7 +15,7 @@ DATE, NAME = "2026. 12. 04", "Jiyong Lee"
 
 # Level 2 = the check-mark bullet of the lab template (as on 10-14 and 11-12), no detail lines (11-13: the hand-position line was removed on request)
 PREVIOUS = [  # 12/3 user: QR markers + two arms + Point Policy
-    (2, "Built the Point Policy pipeline in simulation, and it succeeded 47 of 50 times at new positions"),
+    (2, "Tried the Point Policy method in simulation"),  # 12/3 user: simple, no numbers
     (2, "Extended webcam control to two robot arms: the left hand moves the left arm, and the right hand moves the right arm (simulation)"),
     (2, "Added QR-code-like markers (ArUco) to the desk paper, so the webcams find the paper by themselves"),
 ]
