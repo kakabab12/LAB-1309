@@ -64,6 +64,8 @@ python real_piper/check_fk.py --can can0
 python real_piper/check_gripper.py --can can0
 ```
 
+연구실 표준 통신 도구 agx-bus(찬혁님 piper-teleop 의 가상환경)로 처음 점검할 때는 `agx_bus_check.py --stage read|joint|gripper` (11/12, 읽기만 → 관절 하나 → 그리퍼 순서). 11/12 실물에서 잰 관절 ↔ 손끝 값은 `reference/fk_check_2026-11-12.json`.
+
 ### 3. 카메라 달기·보정
 - `reference/top_view.png`, `reference/wrist_view.png` (시뮬 기준 사진) 와 실물 화면이 비슷하게 보이도록 단다
 ```bash
