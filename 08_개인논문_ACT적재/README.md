@@ -1,9 +1,32 @@
-# 08 개인 논문 — YOLOv8 무게 인식 + ACT 순차 적재
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-> 캡스톤(스마트팩토리 비전 검사) 결과를 학술대회 논문으로 마무리하는 폴더입니다.
-> 이 저장소의 본 연구(SmolVLA 태스크 전환)와는 **별개**이며, 다른 폴더의 파일은 건드리지 않습니다.
->
-> **다른 PC(Windows)에서 이어받을 때는 [이어받기_Windows.md](이어받기_Windows.md) 부터** — 최종 수치, 제출 전 할 일, 파일 위치, 재현 방법.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/08_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../assets/readme/08_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/08_dark.webp">
+  <img src="../assets/readme/08_light.webp" width="100%" alt="ACT 로 통을 순서대로 쌓기. 시연을 일정하게 만들면 얼마나 좋아지는지 시뮬레이션으로 다시 재서 논문으로 냈습니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>ACT 적재 논문</b><br>
+이전: <a href="../07_물체/README.md">물체</a> &nbsp;·&nbsp; 다음: <a href="../09_주간보고/README.md">주간보고</a></sub></p>
+
+<p align="center">
+<a href="논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_08_0_dark.svg"><img src="../assets/readme/btn_08_0_light.svg" height="38" alt="논문 PDF"></picture></a>
+<a href="논문/포스터/포스터_ACT적재_90x120cm.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_08_1_dark.svg"><img src="../assets/readme/btn_08_1_light.svg" height="38" alt="포스터 PDF"></picture></a>
+<a href="코드/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_08_2_dark.svg"><img src="../assets/readme/btn_08_2_light.svg" height="38" alt="시뮬레이션 코드"></picture></a>
+<a href="실제시스템_사진영상/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_08_3_dark.svg"><img src="../assets/readme/btn_08_3_light.svg" height="38" alt="실제 시스템 사진과 영상"></picture></a>
+</p>
+
+<!-- readme-header:end -->
+
+캡스톤(스마트팩토리 비전 검사)의 적재 시스템을 시뮬레이션으로 다시 만들어 학술대회 논문으로 낸 폴더입니다. 이 저장소의 본 연구(SmolVLA 작업 전환)와는 별개입니다.
+다른 PC(Windows)에서 이어받을 때는 [이어받기_Windows.md](이어받기_Windows.md) 부터 읽으면 됩니다. 최종 수치, 파일 위치, 재현 방법이 있습니다.
+
+| 날짜 | 소식 |
+|---|---|
+| 2026.12.22 | 실물 장치의 [사진·영상과 그때의 ACT 성공률 표](실제시스템_사진영상/README.md)를 찾아 올렸습니다 |
+| 2026.11.28 | 추계학술대회 [포스터 세션](논문/포스터/README.md)에서 발표했습니다 |
+| 2026.10.14 | 지도교수님이 고쳐 주신 최종본을 학회에 냈습니다 |
 
 ## 한눈에
 
@@ -12,7 +35,7 @@
 | 논문 | ACT 모방학습 기반 스마트 팩토리 순차 적재에서 시연 일관성의 영향 분석 (10/14 지도교수 수정 제목) |
 | 학회 양식 | 대한전자공학회 학술대회 2단 양식 (`논문양식.docx`) |
 | 저자 | 이지용, 고병철 (계명대학교 컴퓨터공학전공) |
-| 제출 마감 | **2026-10-19 (월)** — 대한전자공학회 2026 추계학술대회 **학부생 논문경진대회** (실험은 10/11 완료) |
+| 낸 곳 | 대한전자공학회 2026 추계학술대회 **학부생 논문경진대회**. 10/14 제출 (마감 10/19), 포스터 발표 11/28 |
 | 제출 파일 | ① 프로시딩 게재용 (학술대회 양식, 3쪽, 그림·표 없음) ② 서면 심사용 (논문지 양식, 4쪽 반, 블라인드) → [`논문/제출_1014/`](논문/제출_1014/) `*_교수님1014반영.docx` |
 | 실제 시스템 | 컨베이어 색 분류 → 저울 위 파란 통 → 7-segment 무게 인식(YOLOv8) → 118g 이상이면 SO-101 이 통을 1층 → 옆 → 2층 순서로 적재 |
 | 연산 장치 | **Jetson Orin Nano** (ACT 는 PC 에서 학습 → 체크포인트만 Orin Nano 로 옮겨 실행) |

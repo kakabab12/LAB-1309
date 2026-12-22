@@ -1,4 +1,16 @@
-# 일지
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/03_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/03_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/03_dark.svg">
+  <img src="../assets/readme/03_light.svg" width="100%" alt="연구 일지. 날짜별로 무엇을 했고, 무엇이 되고 안 됐는지 적었습니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>연구 일지</b><br>
+이전: <a href="../02_논문노트/README.md">논문 노트</a> &nbsp;·&nbsp; 다음: <a href="../04_실습/README.md">실습</a></sub></p>
+
+<!-- readme-header:end -->
 
 두 가지로 나눠 씁니다.
 
@@ -16,7 +28,8 @@
 |---|---|---|
 | 9/14 ~ 10/3 | LIBERO 시뮬레이터, Franka Panda 팔 | 일을 바꾸면 왜 실패하는지 찾기, 시범 프로그램, 실제 로봇과 같은 지연 넣기 |
 | 10/4 ~ 10/24 | PiPER 디지털 트윈, 색 블록 4개 · 색 판 4개 | 28개 항목 (혼자 10, 일 바꾸기 12, 돌아오기 6), VLA + 보조, 옮기는 도중 끼어들기 |
-| 10/24 ~ | PiPER 디지털 트윈, 모양 5가지 · 물체 최대 14개 · 로봇 둘레 | 설정 파일로 만드는 장면, 물체 찾기, DAgger, 지시문을 읽지 않는 다듬기 |
+| 10/24 ~ 11/4 | PiPER 디지털 트윈, 모양 5가지 · 물체 최대 14개 · 로봇 둘레 | 설정 파일로 만드는 장면, 물체 찾기, DAgger, 지시문을 읽지 않는 다듬기 |
+| 11/12 ~ | 실물 PiPER 와 시뮬 PiPER 두 대 | 웹캠으로 손을 재서 팔 움직이기, 사람 손 영상으로 가르치기, 두 손으로 팔 두 대, 80 cm 카메라 기둥, 12/18 실물 한 대로 다시 시험 |
 
 
 ## 연구 일지 (최신순, 46개)

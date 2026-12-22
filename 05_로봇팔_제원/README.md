@@ -1,4 +1,16 @@
-# 로봇팔 제원
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/05_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/05_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/05_dark.svg">
+  <img src="../assets/readme/05_light.svg" width="100%" alt="로봇팔 제원. 시뮬레이션의 Franka Panda 와 연구실 AgileX PiPER 를 비교합니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>로봇팔 제원</b><br>
+이전: <a href="../04_실습/README.md">실습</a> &nbsp;·&nbsp; 다음: <a href="../06_결과물/README.md">결과물</a></sub></p>
+
+<!-- readme-header:end -->
 
 | 문서 | 내용 |
 |---|---|

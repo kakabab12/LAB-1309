@@ -1,61 +1,76 @@
-<div align="center">
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="06_결과물/img/banner_dark.svg">
-  <img src="06_결과물/img/banner_light.svg" width="100%" alt="LAB-1309: 일하는 도중 새 명령을 받아도 이어서 해내는 로봇팔">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/home_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="assets/readme/home_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/home_dark.webp">
+  <img src="assets/readme/home_light.webp" width="100%" alt="일하는 도중 새 명령도 해내는 로봇팔. A를 옮기다가 B를 시켜도 처음으로 돌아가지 않고 이어서 끝내는 로봇팔 AI를 연구합니다">
 </picture>
 
-<br>
+<p align="center">
+<a href="https://www.youtube.com/shorts/RBSCCwu8Yuc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_0_dark.svg"><img src="assets/readme/btn_home_0_light.svg" height="38" alt="실물 시연 영상"></picture></a>
+<a href="06_결과물/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_1_dark.svg"><img src="assets/readme/btn_home_1_light.svg" height="38" alt="모델별 결과"></picture></a>
+<a href="08_개인논문_ACT적재/논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_2_dark.svg"><img src="assets/readme/btn_home_2_light.svg" height="38" alt="논문 PDF"></picture></a>
+<a href="08_개인논문_ACT적재/논문/포스터/포스터_ACT적재_90x120cm.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_3_dark.svg"><img src="assets/readme/btn_home_3_light.svg" height="38" alt="포스터 PDF"></picture></a>
+<a href="03_일지/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_4_dark.svg"><img src="assets/readme/btn_home_4_light.svg" height="38" alt="연구 일지"></picture></a>
+<a href="https://github.com/kakabab12/My_portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_5_dark.svg"><img src="assets/readme/btn_home_5_light.svg" height="38" alt="포트폴리오"></picture></a>
+</p>
 
-**계명대학교 LAB-1309 학부연구생 이지용의 로봇 학습 연구 기록입니다.**<br>
-카메라 화면과 말로 된 명령을 보고 로봇팔을 움직이는 AI(VLA)가, 일하는 도중에 새 명령을 받아도 처음으로 돌아가지 않고 이어서 해내게 만드는 연구를 합니다.<br>
-시뮬레이션에서 시작해 연구실 실물 로봇팔 PiPER 로 옮기는 중입니다.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/stats_home_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/readme/stats_home_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats_home_dark.svg">
+  <img src="assets/readme/stats_home_light.svg" width="100%" alt="시뮬레이션 일 1개 성공률 81% (VLA + 다듬기, 150장면, 11/3), 옮기는 도중 끼어들기 90.4% (VLA + 보조, 색 블록 240장면, 10/24), 실물 팔이 목표를 따라간 오차 0.7 cm (중간값, 80초 시험, 11/16), 통 순차 적재 (논문) 99.0% (시뮬레이션 기본 장면, 200회)">
+</picture>
 
-<br>
+<!-- readme-header:end -->
 
-<a href="용어사전.md#python"><img alt="Python" src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
-<a href="용어사전.md#pytorch"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></a>
-<a href="용어사전.md#smolvla"><img alt="LeRobot SmolVLA" src="https://img.shields.io/badge/LeRobot-SmolVLA-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"></a>
-<a href="용어사전.md#mujoco"><img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-Simulation-4B5563?style=for-the-badge"></a>
-<a href="용어사전.md#piper"><img alt="AgileX PiPER" src="https://img.shields.io/badge/AgileX-PiPER-2A6F97?style=for-the-badge"></a>
-<a href="용어사전.md#opencv"><img alt="OpenCV MediaPipe" src="https://img.shields.io/badge/OpenCV-MediaPipe-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"></a>
-<br>
-<sub>배지를 누르면 그 기술이 무엇이고 이 연구에서 어디에 썼는지 볼 수 있습니다 → <a href="용어사전.md#readme-배지에-나온-기술">용어사전</a></sub>
-<br>
-<a href="mailto:yeez0612@naver.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-03C75A?style=flat-square&logo=naver&logoColor=white"></a>
-<a href="https://github.com/kakabab12/My_portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-My__portfolio-24292F?style=flat-square&logo=github&logoColor=white"></a>
-<a href="https://www.youtube.com/shorts/RBSCCwu8Yuc"><img alt="Demo video" src="https://img.shields.io/badge/Demo-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
-<a href="https://github.com/kakabab12/LAB-1309/commits/main"><img alt="last update" src="https://img.shields.io/github/last-commit/kakabab12/LAB-1309?style=flat-square&label=last%20update&color=555"></a>
+<div align="center">
 
-<br>
+[최근 소식](#최근-소식) · [한눈에 보기](#한눈에-보기) · [연구 소개](#연구-소개) · [지금 어디까지 왔나](#지금-어디까지-왔나) · [실물 PiPER](#실물-piper-웹캠-원격조종) · [지금까지의 흐름](#지금까지의-흐름) · [저장소 안내](#저장소-안내) · [연락처](#연락처)
 
-[한눈에 보기](#한눈에-보기) · [연구 소개](#연구-소개) · [지금 어디까지 왔나](#지금-어디까지-왔나) · [실물 PiPER](#실물-piper-웹캠-원격조종) · [지금까지의 흐름](#지금까지의-흐름) · [저장소 안내](#저장소-안내) · [연락처](#연락처)
-
-<br>
-
-<img src="06_결과물/img/readme_demo_w6r_s1020.gif" width="70%" alt="PiPER 디지털 트윈에서 VLA 가 파란 삼각기둥을 남색 판에 옮기는 장면">
-<a href="https://www.youtube.com/shorts/RBSCCwu8Yuc"><img src="09_주간보고/2026-11-20/그림_시연영상.jpg" width="22%" alt="실물 PiPER 웹캠 원격조종 시연 영상 (YouTube)"></a>
-
-<sub>왼쪽: 시뮬레이션에서 SmolVLA 가 "파란 삼각기둥을 남색 판에 놓아줘"를 해내는 장면 (오른쪽 위는 손목 카메라 화면)<br>오른쪽: 연구실 실물 PiPER 를 웹캠으로 잰 손 움직임으로 조종하는 시연 영상 (누르면 YouTube 로 갑니다)</sub>
+<a href="용어사전.md#python"><img alt="Python" src="https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+<a href="용어사전.md#pytorch"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"></a>
+<a href="용어사전.md#smolvla"><img alt="SmolVLA" src="https://img.shields.io/badge/LeRobot-SmolVLA-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
+<a href="용어사전.md#mujoco"><img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-Simulation-4B5563?style=flat-square"></a>
+<a href="용어사전.md#piper"><img alt="AgileX PiPER" src="https://img.shields.io/badge/AgileX-PiPER-2A6F97?style=flat-square"></a>
+<a href="용어사전.md#opencv"><img alt="OpenCV MediaPipe" src="https://img.shields.io/badge/OpenCV-MediaPipe-5C3EE8?style=flat-square&logo=opencv&logoColor=white"></a>
+<a href="https://github.com/kakabab12/LAB-1309/commits/main"><img alt="last update" src="https://img.shields.io/github/last-commit/kakabab12/LAB-1309?style=flat-square&label=last%20update&color=555"></a><br>
+<sub>기술 이름을 누르면 무엇이고 이 연구 어디에 썼는지 볼 수 있습니다. <a href="용어사전.md#readme-배지에-나온-기술">용어사전</a></sub>
 
 </div>
 
-<br>
-
-## 한눈에 보기
+카메라 화면과 말로 된 명령을 보고 로봇팔을 움직이는 AI(VLA)를 연구합니다. 일하는 도중에 새 명령을 받아도 처음으로 돌아가지 않고 이어서 해내게 만드는 것이 목표입니다. 시뮬레이션에서 시작해 연구실 실물 로봇팔 PiPER 로 옮기는 중입니다.
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>81%</h3>시뮬레이션 일 1개 성공률<br><sub>VLA + 다듬기, 150장면, 11/3</sub></td>
-<td align="center" width="25%"><h3>90.4%</h3>옮기는 도중 끼어들기 성공률<br><sub>VLA + 보조, 색 블록 장면, 240장면, 10/24</sub></td>
-<td align="center" width="25%"><h3>0.7 cm</h3>실물 PiPER 가 웹캠 목표를 따라간 오차<br><sub>중간값, 80초 시험, 11/16</sub></td>
-<td align="center" width="25%"><h3>99.0%</h3>ACT 순차 적재 성공률<br><sub>학술대회 논문, 시뮬레이션 기본 장면</sub></td>
+<td width="50%" align="center"><a href="06_결과물/PiPER/README.md"><img src="06_결과물/img/readme_demo_w6r_s1020.gif" width="100%" alt="PiPER 디지털 트윈에서 VLA 가 파란 삼각기둥을 남색 판에 옮기는 장면"></a><br><b>말로 시킨 물건 옮기기</b><br><sub>시뮬레이션. SmolVLA 가 "파란 삼각기둥을 남색 판에 놓아줘"를 해냅니다</sub></td>
+<td width="50%" align="center"><a href="13_PiPER_팔2대_조종/README.md"><img src="06_결과물/img/readme_two_arms.gif" width="100%" alt="시뮬 PiPER 두 대가 물체를 각자 옮기고 긴 막대를 같이 드는 장면"></a><br><b>두 손으로 로봇팔 두 대 조종</b><br><sub>시뮬레이션. 사람 손 대신 각본으로 만든 가짜 두 손을 넣었습니다</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="13_PiPER_팔2대_조종/README.md#손-9점-1211"><img src="06_결과물/img/readme_two_hands.gif" width="100%" alt="두 웹캠이 찾은 두 손의 손목, 엄지, 검지 점과 선"></a><br><b>웹캠 두 대로 두 손 재기</b><br><sub>진짜 손. 손마다 점 9개를 찾습니다 (12/16)</sub></td>
+<td width="50%" align="center"><a href="08_개인논문_ACT적재/README.md"><img src="06_결과물/img/readme_act_sim.gif" width="100%" alt="SO-101 로봇팔이 시뮬레이션에서 통을 순서대로 쌓는 장면"></a><br><b>통 순서대로 쌓기</b><br><sub>시뮬레이션. 학술대회 논문에 쓴 ACT 모델입니다</sub></td>
 </tr>
 </table>
 
+## 최근 소식
+
+| 날짜 | 소식 |
+|---|---|
+| 2026.12.22 | 논문의 바탕이 된 실물 적재 장치의 [사진과 영상, 그때의 ACT 성공률 표](08_개인논문_ACT적재/실제시스템_사진영상/README.md)를 찾아서 올렸습니다 |
+| 2026.12.18 | 돌아온 실물 PiPER 한 대를 [손 9점 조종 프로그램으로 처음 움직였습니다](13_PiPER_팔2대_조종/README.md#실물-한-대로-1218). 깃허브에서 받아 `setup.sh` 로 설치할 수 있게 했습니다 |
+| 2026.12.16 | 직접 3D 프린트한 80 cm 스탠드에 웹캠을 달았고, [손목을 돌리면 집게도 돌게](13_PiPER_팔2대_조종/README.md#손목-돌림-1216) 했습니다 |
+| 2026.12.11 | 손 점을 논문 Point Policy 처럼 [21개에서 9개로](13_PiPER_팔2대_조종/README.md#손-9점-1211) 줄였습니다 |
+| 2026.12.09 | 진짜 두 손으로 시뮬 로봇팔 두 대를 조종해 [큐브 두 개를 옮겼습니다](13_PiPER_팔2대_조종/README.md#진짜-두-손-129) |
+| 2026.11.28 | 대한전자공학회 2026 추계학술대회에서 [포스터를 발표](08_개인논문_ACT적재/논문/포스터/README.md)했습니다 |
+
+더 앞의 기록은 [연구 일지](03_일지/README.md)와 [주간보고](09_주간보고/README.md)에 날짜별로 있습니다.
+
+## 한눈에 보기
+
 - **무엇을 하나**: 로봇이 A 를 옮기는 도중 "B 해 줘"라는 새 명령을 받으면, A 를 가까운 빈 자리에 내려놓고 B 를 한 뒤 다시 A 를 마무리하게 만듭니다.
 - **어떻게**: SmolVLA(0.45B)를 실물 PiPER 와 똑같이 만든 시뮬레이션(디지털 트윈)에서 학습시키고, 마지막 몇 cm 를 맞추는 '다듬기'를 붙였습니다.
-- **실물**: 시범 데이터를 모으려고 웹캠 두 대로 사람 손을 재서 실물 PiPER 를 움직이는 원격조종 도구를 만들었습니다. 12월부터는 두 손으로 팔 두 대를 움직이고 (시뮬에서 확인), 웹캠을 80 cm 스탠드에 올리는 중입니다.
+- **실물**: 시범 데이터를 모으려고 웹캠 두 대로 사람 손을 재서 실물 PiPER 를 움직이는 원격조종 도구를 만들었습니다. 12월부터는 두 손으로 팔 두 대를 움직입니다. 두 대는 시뮬레이션에서, 한 대는 12/18 에 실물에서 확인했습니다.
 - **논문**: 대한전자공학회 2026 추계학술대회 학부생 논문경진대회에 ACT 순차 적재 논문을 냈습니다 (포스터 발표 11/28). [논문 PDF](08_개인논문_ACT적재/논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf) · [포스터 PDF](08_개인논문_ACT적재/논문/포스터/포스터_ACT적재_90x120cm.pdf) · [아래 포스터 그림](#따로-한-것-act-순차-적재-논문-대한전자공학회-2026-추계학술대회)
 
 > [!NOTE]
@@ -96,27 +111,43 @@ flowchart LR
 
 ## 실물 PiPER 웹캠 원격조종
 
-시뮬레이션 연구와 따로, 실물 PiPER 에 가르칠 시범을 모으는 도구를 만들고 있습니다 (11/15 ~). 웹캠 두 대로 사람 손 점(MediaPipe, 12/11 부터 논문 Point Policy 처럼 손목·엄지·검지 9점)을 재서, 사람 쪽 종이 위에서 손이 움직인 만큼 로봇 집게 끝도 로봇 쪽 종이 위에서 똑같이 움직입니다.
-
-<p align="center"><img src="13_PiPER_팔2대_조종/img/손9점_웹캠2대_1216.gif" width="85%" alt="두 웹캠 화면을 나란히 놓은 움직이는 그림. 두 손의 손목, 엄지, 검지에 초록 점과 선, 엄지 끝 주황, 검지 끝 노랑"><br>
-<sub>12/16: 왼쪽은 80 cm 스탠드에 단 웹캠, 오른쪽은 모니터 위 웹캠이 찾은 두 손의 9점 (15초, 두 손을 찾은 장면 99% · 100%). 얼굴이 나오지 않게 위쪽을 잘랐습니다.</sub></p>
+실물 PiPER 에 가르칠 시범을 모으려고 11/15 부터 만들고 있는 도구입니다. 웹캠 두 대로 사람 손의 점(MediaPipe)을 재서, 사람 쪽 종이 위에서 손이 움직인 만큼 로봇 집게 끝도 로봇 쪽 종이 위에서 똑같이 움직입니다. 지금은 두 손으로 팔 두 대를 움직이는 [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md)이 기준입니다.
 
 <p align="center"><img src="09_주간보고/2026-11-20/그림_손_조종화면.png" width="60%" alt="연구실 카메라 두 대로 잰 손과 실물 팔 자세"><br>
-<sub>11/20: 카메라 두 대로 잰 손과 실물 팔 자세 (손 21점 때)</sub></p>
+<sub>11/20: 카메라 두 대로 잰 손과 실물 팔 자세 (손 점이 21개이던 때)</sub></p>
 
-| 실물에서 확인한 것 | 결과 |
+### 실물에서 확인한 것
+
+| 날짜 | 시험 | 결과 |
+|---|---|---|
+| 11/16 | 손 따라가기 80초 | 집게 끝과 목표의 차이 중간값 0.7 cm |
+| 11/20 | 처음 자세로 돌아가는 B 버튼 | 1.75초 만에 관절 차 0.2° 안으로 돌아옴 |
+| 12/18 | 정해진 움직임 (목표 앞 25 cm, 책상 위 10 cm) | 25.2 cm, 10.4 cm 에 도착. B 버튼은 1.5초, 관절 차 0.32° 안 |
+| 12/18 | 손 9점 조종 (실물 오른팔 + 가상 왼팔) | 물건을 종이 모서리의 원하는 자리에 놓음. 놓은 자리의 오차는 측정해 보지 않음 |
+
+### 시뮬레이션에서 확인한 것
+
+| 날짜 | 시험 | 결과 |
+|---|---|---|
+| 12/1 | 각본으로 만든 가짜 두 손으로 물체 동시에 옮기기, 막대 같이 들기 | 4/4, 4/4 |
+| 12/9 | 진짜 두 손으로 큐브 두 개를 판 위에 옮기기 | 해냄. 두 화면의 손 짝짓기를 고쳐 손이 잡힌 비율이 46 · 62% 에서 97 · 95% 로 오름 |
+| 12/11 | 같은 녹화에서 손 점을 21개에서 9개로 줄이기 | 잡힌 비율 96 · 94%, 손 방향이 장면마다 바뀐 크기 13.9° → 8.3° |
+| 12/11 | 사람 손 영상으로 가르치기 ([Point Policy 방식](11_실물_PiPER/point_policy/README.md)) | 각본으로 만든 가짜 손 시범으로 학습 두 번에 93/100 |
+
+### 아직 측정해 보지 않은 것
+
+- 실물 PiPER 두 대를 같이 움직이는 시험
+- 진짜 손으로 잰 위치 오차와 지연
+- 웹캠 화질을 2048×1536 으로 올려서 더 정확해졌는지
+- 진짜 손 시범으로 가르친 Point Policy
+
+### 코드와 설명서
+
+| 무엇 | 어디 |
 |---|---|
-| 따라가기 80초 (11/16) | 집게 끝과 목표의 차이 중간값 0.7 cm |
-| 처음 자세로 돌아가는 B 버튼 (11/20) | 1.75초 만에 관절 차 0.2° 안으로 돌아옴 |
-
-- 손 떨림은 원유로(1€) 필터로 줄였습니다. 가상 손에서 멈춘 손의 흔들림이 3.4 mm 에서 1.3 mm 로 줄었습니다.
-- 카메라를 책상 위 80 cm 에 두는 3D 프린트 스탠드를 설계해 출력했고 ([stand_high](11_실물_PiPER/webcam_piper/stand_high/README.md)), 12/16 첫 스탠드에 웹캠을 달았습니다. 두 번째는 출력 중입니다. 같은 날 웹캠 화질을 1280×960 에서 2048×1536 으로 올렸습니다 (보이는 넓이는 같음, 더 정확해졌는지는 아직 측정해 보지 않음). [일지 12/16](03_일지/2026-12-16.md)
-- 석사형 VR 조종(tinybc)과 합칠 수 있게, 시범 기록을 같은 형식(zarr)으로 바꾸는 변환기와 200 Hz MIT 모드 보내기를 넣었습니다 (11/26, 가상 팔로만 시험).
-- 진짜 손으로 잰 위치 오차와 지연은 아직 측정해 보지 않았습니다.
-- 교수님이 말씀하신 논문 Point Policy 방식도 따로 만들었습니다 (11/27, [point_policy](11_실물_PiPER/point_policy/README.md)). 로봇을 움직이지 않고 사람이 진짜 물체를 옮기는 영상만 찍어, 손·물체 점으로 정책을 배워 시뮬 PiPER 로 실행합니다. 각본으로 만든 가짜 손 시범 40개로 처음 보는 자리 50장면 중 47개를 성공했고, 진짜 손 시범은 아직입니다. 역기구학은 찬혁님 VR 조종과 같은 placo 를 고를 수 있습니다. 12/11 에는 논문 코드처럼 손 점을 9개(손목·엄지·검지)로 줄이고 손 점과 로봇 점을 선으로 이어 그렸습니다. 학습 두 번에 93/100 으로 11/27 방식(91)과 같은 수준입니다. 두 팔 조종이 이 논문과 무엇이 같고 다른지, 무엇을 새로 만들었는지는 [13 의 비교](13_PiPER_팔2대_조종/README.md#논문-point-policy-와-다른-점)에 모았습니다.
-- 실물 PiPER 를 석사형이 쓰는 동안은 웹캠 조종을 시뮬 PiPER 로 확인합니다 (11/30, [시뮬 팔](11_실물_PiPER/webcam_piper/README.md#실물-팔-없이-시뮬-팔-1130)). 카메라 두 대로 손을 재서 시뮬 팔을 움직이는 프로그램 하나(바탕화면 'PiPER 시뮬 조종')이고, 안전장치·기록은 실물 때와 같은 코드입니다. 각본으로 만든 가짜 손으로 정육면체를 판 위에 놓는 것이 모두 됐습니다.
-- **팔 두 대를 두 손으로** 움직이는 프로그램을 따로 만들었습니다 (12/1, [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md)). 왼손이 왼팔, 오른손이 오른팔을 움직이고 두 팔이 서로 부딪히지 않게 막습니다. 시뮬 PiPER 두 대에서 가짜 손으로 물체를 동시에 옮기는 것 4/4, 막대를 같이 드는 것 4/4 였습니다. 12/9 에는 진짜 두 손으로 시뮬 두 대를 조종해 큐브 두 개를 판 위에 옮겼고 (손이 끊기던 원인은 두 화면의 손 짝짓기였음, 잡힘 46·62% → 97·95%), 실물 두 대는 아직입니다. 12/11 부터 두 팔 조종도 손 9점이 기본입니다 (같은 녹화에서 잡힘 96·94%, 손 방향이 장면마다 바뀌는 크기 13.9° → 8.3°, 진짜 손 조종은 아직). 12/16 에는 손목을 돌리면 집게도 같은 각만큼 돌게 바꿔 가로로 놓인 물체를 잡을 수 있게 했습니다 (시뮬 각본 손 막대 4/4, 손목을 안 돌리면 0/4, [손목 돌림](13_PiPER_팔2대_조종/README.md#손목-돌림-1216)).
-- 코드와 설명: 팔 두 대 (지금 기준) [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md) · [팔 2대 사용설명서](13_PiPER_팔2대_조종/사용설명서.md) / 팔 한 대 (11/30 까지) [webcam_piper](11_실물_PiPER/webcam_piper/README.md) · [사용 설명서](11_실물_PiPER/webcam_piper/사용설명서.md) · [노트북에서 실행하기](11_실물_PiPER/webcam_piper/노트북_실행.md)
+| 팔 두 대 (지금 기준) | [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md) · [사용 설명서](13_PiPER_팔2대_조종/사용설명서.md) |
+| 팔 한 대 (11/30 까지) | [webcam_piper](11_실물_PiPER/webcam_piper/README.md) · [사용 설명서](11_실물_PiPER/webcam_piper/사용설명서.md) · [노트북에서 실행하기](11_실물_PiPER/webcam_piper/노트북_실행.md) |
+| 카메라 기둥 (3D 프린트) | [80 cm 높은 기둥](11_실물_PiPER/webcam_piper/stand_high/README.md). 12/16 에 첫 번째를 세웠고, 그날 두 번째를 출력하고 있었습니다 |
 
 ## 지금까지의 흐름
 
@@ -124,8 +155,8 @@ flowchart LR
 |:---:|:---:|:---:|:---:|
 | <img src="06_결과물/img/stage_libero_panda.png" width="190" alt="LIBERO 부엌 장면의 Panda 팔"> | <img src="06_결과물/img/stage_piper_blocks.png" width="190" alt="PiPER 와 색 블록"> | <img src="06_결과물/img/stage_piper_world.png" width="190" alt="PiPER 와 여러 모양 물체 13개"> | <img src="06_결과물/img/stage_real_piper.png" width="190" alt="웹캠으로 잰 손 키포인트 (종이 위 손)"> |
 | **LIBERO · Franka Panda** | **PiPER · 색 블록** | **PiPER · 여러 모양, N개** | **실물 PiPER** |
-| 일을 바꾸면 왜 실패하는지 찾았습니다. 실패의 80% 는 좁은 곳에서 맴도는 것이었습니다 | 블록 4개, 판 4개, 28항목. VLA + 보조 평균 94.5%, 옮기는 도중 끼어들기 90.4% | 모양 5가지, 물체 최대 14개. 지시문을 읽지 않는 다듬기로 일 1개 81% | 웹캠 손 조종으로 실물 팔 움직이기, 두 손으로 팔 두 대 (시뮬), 손 9점, 80 cm 카메라 스탠드 |
-| [LIBERO 실험](04_실습/05_libero/README.md) · [Panda 결과](06_결과물/Panda/README.md) | [PiPER 결과 2절](06_결과물/PiPER/README.md#2-색-블록-장면-104--1024) | [PiPER 결과 1절](06_결과물/PiPER/README.md#1-여러-모양n개-장면-1024--114) | [11_실물_PiPER](11_실물_PiPER/README.md) |
+| 일을 바꾸면 왜 실패하는지 찾았습니다. 실패의 80% 는 좁은 곳에서 맴도는 것이었습니다 | 블록 4개, 판 4개, 28항목. VLA + 보조 평균 94.5%, 옮기는 도중 끼어들기 90.4% | 모양 5가지, 물체 최대 14개. 지시문을 읽지 않는 다듬기로 일 1개 81% | 웹캠 손 조종으로 실물 팔 움직이기, 두 손으로 팔 두 대 (시뮬), 손 9점, 80 cm 카메라 스탠드, 돌아온 실물 한 대로 다시 시험 |
+| [LIBERO 실험](04_실습/05_libero/README.md) · [Panda 결과](06_결과물/Panda/README.md) | [PiPER 결과 2절](06_결과물/PiPER/README.md#2-색-블록-장면-104--1024) | [PiPER 결과 1절](06_결과물/PiPER/README.md#1-여러-모양n개-장면-1024--114) | [11_실물_PiPER](11_실물_PiPER/README.md) · [13_팔2대_조종](13_PiPER_팔2대_조종/README.md) |
 
 ### 따로 한 것: ACT 순차 적재 논문 (대한전자공학회 2026 추계학술대회)
 
@@ -138,6 +169,7 @@ flowchart LR
 | [논문 PDF](08_개인논문_ACT적재/논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf) | 프로시딩 게재본 3쪽 (학회 프로시딩에 실린 것과 글이 같음) |
 | [포스터 PDF](08_개인논문_ACT적재/논문/포스터/포스터_ACT적재_90x120cm.pdf) · [발표 대본](08_개인논문_ACT적재/논문/포스터/발표대본.md) | 90 × 120 cm 포스터, 2분 대본과 예상 질문 |
 | [full paper 초안](08_개인논문_ACT적재/논문/제출_1014/미리보기/3_full_paper_초안.pdf) | 그림·표를 넣은 긴 판 (논문지용 초안) |
+| [실제 시스템 사진과 영상](08_개인논문_ACT적재/실제시스템_사진영상/README.md) | 2026년 5월 실물 적재 장치, 그때의 ACT 성공률 (1층 58/93, 옆 11/50) |
 | [08_개인논문_ACT적재](08_개인논문_ACT적재/README.md) | 코드, 결과, 일지 전체 |
 
 ## 저장소 안내
@@ -159,7 +191,7 @@ flowchart LR
 | | [06_결과물](06_결과물/README.md) | 모델별 성공률, 그림, 4K GIF |
 | | [09_주간보고](09_주간보고/README.md) | 랩미팅 주간보고 슬라이드와 영어 대본 |
 | 실물 로봇 | [11_실물_PiPER](11_실물_PiPER/README.md) | 웹캠 원격조종, 시뮬에서 학습한 VLA 를 실물에 잇는 코드, 손목 카메라 마운트 STL |
-| | [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md) | 두 손으로 PiPER 두 대를 조종하고 한 파일로 기록 (시뮬 두 대, 부딪힘 막기) |
+| | [13_PiPER_팔2대_조종](13_PiPER_팔2대_조종/README.md) | 두 손으로 PiPER 두 대를 조종하고 한 파일로 기록 (시뮬 두 대, 실물 한 대로 확인. 부딪힘 막기) |
 | | [12_PiPER_조작법_및_설치법](12_PiPER_조작법_및_설치법/README.md) | 설치 (CAN 도구, piper_sdk, WeGo 플러그인), CAN 연결, 조작법, 예제 4개 |
 | | [05_로봇팔_제원](05_로봇팔_제원/README.md) | Panda 와 PiPER 제원 비교 |
 | | [07_물체](07_물체/README.md) | 색 블록 장면의 물체: 사진, 크기, 3D 프린터용 STL |
@@ -177,6 +209,7 @@ flowchart LR
 
 | 일지 | 내용 |
 |---|---|
+| [12/18](03_일지/2026-12-18.md) | 돌아온 실물 PiPER 한 대를 팔 2대 프로그램(손 9점, 손목 돌림)으로 조종. 정해진 움직임 25.2 / 10.4 cm 도착, 처음 자세로 관절 차 0.32° 안. 바탕화면 아이콘 하나로, 깃허브에서 받아 쓰기 (`setup.sh`) |
 | [12/16](03_일지/2026-12-16.md) | 첫 80 cm 스탠드에 웹캠, 두 웹캠 같이 녹화 15초 두 손 찾음 99·100% (손 9점 움짤), 웹캠 화질 1280×960 → 2048×1536 (손 갱신 초당 49 → 28번, 정확해졌는지는 아직). 오후 손목을 돌리면 집게도 돌게 (시뮬 각본 손 막대 4/4, 진짜 손은 아직) |
 | [12/11](03_일지/2026-12-11.md) | 손 점 21개 → 9개 (논문 Point Policy 코드처럼), 손 점·로봇 점을 선으로 이은 그림. point_policy 학습 두 번 93/100, 두 팔 조종도 9점이 기본 (녹화 다시 넣기: 잡힘 96·94%, 방향 흔들림 13.9° → 8.3°) |
 | [12/9](03_일지/2026-12-09.md) | 두 손이 잘 안 잡히던 까닭: 손 찾기는 97~99% 였고 짝짓기가 진짜 손을 버림 (카메라 간격 25 cm 라 손바닥 길이가 흔들림). 고친 뒤 같은 녹화 잡힘 46·62% → 97·95%, 진짜 두 손으로 시뮬 큐브 두 개 옮김 |

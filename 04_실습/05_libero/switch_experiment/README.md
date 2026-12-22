@@ -1,14 +1,27 @@
-# 첫 태스크 전환 실험 — LIBERO-Goal + SmolVLA (2026-09-14)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_switch_experiment_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_switch_experiment_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_switch_experiment_dark.svg">
+  <img src="../../../assets/readme/libero_switch_experiment_light.svg" width="100%" alt="첫 태스크 전환 실험. 지시를 바꾸는 방법 4가지를 600번 비교했습니다 (2026-09-14)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>첫 태스크 전환 실험</b><br>
+다음: <a href="../pose_sensitivity/README.md">시작 자세를 얼마나 틀면 무너지나</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **뭘 했나?** 로봇이 태스크 A(예: 그릇을 접시에)를 하던 도중 지시를 B(예: 스토브 켜기)로 바꾸고, B가 끝나면 다시 A를 시켰습니다. 지시를 바꾸는 방법 4가지를 600번 돌려 비교했습니다.
 
 **결과 한 줄**: 남은 chunk를 버리든(flush), 끝까지 쓰든(keep), 섞든(blend) **B 성공률은 20~40%로 거의 같았고**, "물체 내려놓고 처음 자세로 돌아간 뒤 전환(retreat)"만 **82~92%** 로 높았습니다. B 이후 A를 다시 하는 것도 retreat만 됐습니다(50~72% vs 0~3%).
 
 **왜?** 전환 순간 **로봇 자세가 학습 데모의 시작 자세와 달라지면** SmolVLA가 새 지시를 알아듣고도(그쪽으로 가긴 함) 제대로 수행하지 못합니다. chunk 처리 방식보다 **전환 시점의 로봇 상태**가 훨씬 큰 변수였습니다.
-
----
 
 ## 1. 설정
 
@@ -47,8 +60,6 @@
 | 낙하 | 전환 후 B 구간에서 그리퍼가 열린 순간 물체 높이 − 15스텝 뒤 높이 > 3cm |
 | 실패 유형 | 낙하 → 지시 무시(B 중 A가 완료됨) → 얼어붙음(60스텝 이동 < 3cm) → 시간 초과 순으로 자동 분류 |
 
----
-
 ## 2. 기준 점수 (전환 없음, 태스크별 10 에피소드)
 
 | id | 지시 | 성공률 |
@@ -66,8 +77,6 @@
 | **평균** | | **74%** |
 
 `n_action_steps=10`, `interrupt_resume.py` (LeRobot `select_action` 사용). 논문 LIBERO-Goal 92%보다 낮음 — LAB05에 적힌 재현 이슈(81~83%)보다도 낮은데, `n_action_steps`가 체크포인트 기본값(1)과 다른 영향일 수 있음 (미확인).
-
----
 
 ## 3. 결과
 
@@ -149,8 +158,6 @@ flush는 그릇을 든 채 스토브로 가서 내려놓지만, 손목이 틀어
 | [flush 들고 이동 중](results/videos/A1_B5_grasp20_flush_ep0.mp4) | 1→5, 들고 가는 중 전환 |
 | [retreat 들고 이동 중](results/videos/A1_B5_grasp20_retreat_ep0.mp4) | 같은 조건의 retreat |
 
----
-
 ## 4. 확인 실험 (결론이 버그나 설정 탓이 아닌지)
 
 | 확인 | 조건 | 결과 | 해석 |
@@ -159,8 +166,6 @@ flush는 그릇을 든 채 스토브로 가서 내려놓지만, 손목이 틀어
 | 자세가 원인? | 위와 같은데 **step 15** 전환 | B 성공 20%·40% | 15스텝만 움직여도 급락 → **전환 시 자세**가 핵심 |
 | chunk 개루프 탓? | flush, `n_action_steps=1`(매 스텝 재추론), step 15 / 잡은 직후, 8→7·1→5 | B 성공 합계 **25% (10/40)** vs n=10일 때 28% (11/40) | 재추론을 자주 해도 해결 안 됨. 대신 저크는 약 2배(14~27 vs 8~12) |
 | A 재개 0%는 버그? | flush, step 5 (B 100% 성공 후 A 재개) | A 재개 0/20 | 영상: 그릇을 잡긴 하나 손목이 틀어진 채 접시 위에서 헤맴 → 실제 현상 |
-
----
 
 ## 5. 알게 된 것
 

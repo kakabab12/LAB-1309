@@ -1,8 +1,20 @@
-# PiPER 조작법 및 설치법
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/12_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/12_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/12_dark.svg">
+  <img src="../assets/readme/12_light.svg" width="100%" alt="PiPER 조작법과 설치법. PC 에 설치하고 CAN 으로 연결해 팔을 움직이는 순서입니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 조작법과 설치법</b><br>
+이전: <a href="../11_실물_PiPER/README.md">실물 PiPER</a> &nbsp;·&nbsp; 다음: <a href="../13_PiPER_팔2대_조종/README.md">PiPER 팔 2대 조종</a></sub></p>
+
+<!-- readme-header:end -->
 
 > 2026-11-04 정리. 연구실 PiPER(AgileX 제품, WeGo Robotics 공급)를 PC 에서 움직이는 데 필요한 설치, 연결, 조작 방법이다.
 > 공식 자료를 읽고 정리했다: agilexrobotics/piper_sdk (10/14 판), WeGo-Robotics/lerobot_robot_piper (0.3.1).
-> 설치와 명령 확인은 연구실 PC(Ubuntu 22.04, Python 3.10)에서 직접 해 봤다. **팔을 연결한 시험은 아직 안 했다.**
+> 설치와 명령 확인은 연구실 PC(Ubuntu 22.04, Python 3.10)에서 직접 해 봤다. 실물 팔은 그 뒤 다른 프로그램으로 연결해 움직였다 (11/12 ~ 11/20, [12/18](../13_PiPER_팔2대_조종/README.md#실물-한-대로-1218)). 이 폴더의 예제 4개는 가짜 SDK 로만 확인했고, 실물에서는 아직 돌려 보지 않았다.
 
 ## 들어 있는 것
 

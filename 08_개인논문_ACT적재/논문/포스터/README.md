@@ -1,4 +1,16 @@
-# 학회 포스터 (2026 대한전자공학회 추계학술대회, 포스터 세션)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/08_poster_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/08_poster_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/08_poster_dark.svg">
+  <img src="../../../assets/readme/08_poster_light.svg" width="100%" alt="학회 포스터. 대한전자공학회 2026 추계학술대회 포스터 세션 (2026-11-28), 90 × 120 cm">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">ACT 적재 논문</a> / <b>학회 포스터</b><br>
+이전: <a href="../../실제시스템_사진영상/README.md">실제 시스템 사진과 영상</a> &nbsp;·&nbsp; 다음: <a href="../제출_1014/업로드용/README.md">학회에 올린 파일</a></sub></p>
+
+<!-- readme-header:end -->
 
 <img src="포스터_미리보기.png" width="60%">
 

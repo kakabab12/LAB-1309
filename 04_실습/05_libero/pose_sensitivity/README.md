@@ -1,12 +1,25 @@
-# 자세 민감도 — 시작 자세를 얼마나 틀면 무너지나 (2026-09-16)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_pose_sensitivity_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_pose_sensitivity_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_pose_sensitivity_dark.svg">
+  <img src="../../../assets/readme/libero_pose_sensitivity_light.svg" width="100%" alt="시작 자세를 얼마나 틀면 무너지나. 팔 10 cm 에 87% → 43%, 손목 30도에 87% → 17% (2026-09-16)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>시작 자세를 얼마나 틀면 무너지나</b><br>
+이전: <a href="../switch_experiment/README.md">첫 태스크 전환 실험</a> &nbsp;·&nbsp; 다음: <a href="../retreat_ablation/README.md">처음 자세 복귀, 무엇이 효과를 냈나</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **왜 했나?** [9/14 전환 실험](../switch_experiment/README.md)에서 "전환이 실패하는 건 전환 방식 때문이 아니라 **그 순간의 로봇 자세** 때문"이라는 결론이 나왔습니다. 근거가 "5스텝에 바꾸면 되고 15스텝에 바꾸면 안 된다" 수준이라 약해서, **전환을 아예 빼고** 자세만 틀어서 직접 쟀습니다.
 
 **결과 한 줄**: 팔 위치를 **10cm** 옮기면 성공률 87% → 43%, 손목을 **30도** 돌리면 87% → 17%. 특히 손목 회전에 훨씬 약합니다 (2개 태스크는 30도에서 **0%**).
-
----
 
 ## 방법
 

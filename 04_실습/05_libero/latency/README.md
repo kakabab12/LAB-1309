@@ -1,12 +1,25 @@
-# 추론 지연 실험 — 느린 GPU 에서도 되는가 (2026-09-18)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_latency_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_latency_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_latency_dark.svg">
+  <img src="../../../assets/readme/libero_latency_light.svg" width="100%" alt="추론이 늦으면 어떻게 되나. 0.5초만 늦어도 90% → 12% 로 떨어집니다 (2026-09-18)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>추론이 늦으면 어떻게 되나</b><br>
+이전: <a href="../lora_v2/README.md">LoRA 2차 학습</a> &nbsp;·&nbsp; 다음: <a href="../failure_mode/README.md">전환은 어떻게 실패하는가</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **왜?** [연구주제.md](../../../10_문서/연구주제.md) 2단계가 "추론 지연 0~1초로 **저사양 상황** 재현"입니다. 그리고 RTC 가 지연 없는 조건에서만 평가돼 **불공정했던 점**([RTC 노트](../../../02_논문노트/Real-Time-Chunking.md))도 바로잡아야 했습니다.
 
 **결과 한 줄**: SmolVLA 는 추론이 **0.5초만 늦어도 90% → 12% 로 무너집니다.** RTC 는 지연이 있을 때 확실히 도움이 되지만(12 → 28%), 전환 상황까지 구하지는 못했습니다.
-
----
 
 ## 지연 모사 방법 (`switch_experiment.py --latency-steps L`)
 
@@ -62,7 +75,7 @@
 
 측정: `bench_inference.py`, 워밍업 5회 후 30회, `torch.cuda.synchronize()` 포함, fp32
 
-### ⚠️ 이게 뜻하는 것
+### 이게 뜻하는 것
 
 **연구실 1080 Ti 의 실제 지연(0.56초)이 위 표에서 성능이 무너지는 구간(0.5초)과 정확히 일치합니다.**
 
@@ -97,7 +110,7 @@
 | VLM prefix 캐시 재사용 | 이미지가 크게 안 바뀌면 앞부분 재계산 생략 | 구현 필요, 정확도 영향 미지 |
 
 **우선순위**: `n_action_steps` 조정이 가장 싸고 효과가 명확합니다. 반응 지연과의 맞바꿈을 재야 합니다.
-⚠️ 단, 이건 **전환 실험과 정면으로 충돌**합니다 — 전환은 빨리 반응해야 하는데, 지연 대응은 천천히 반응하라고 합니다. **이 긴장 자체가 우리 연구의 핵심 문제**입니다.
+주의: 단, 이건 **전환 실험과 정면으로 충돌**합니다 — 전환은 빨리 반응해야 하는데, 지연 대응은 천천히 반응하라고 합니다. **이 긴장 자체가 우리 연구의 핵심 문제**입니다.
 
 ## 한계
 

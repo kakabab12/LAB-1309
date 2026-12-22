@@ -1,4 +1,19 @@
-# LoRA 2차 — 데이터 균형을 맞춘 재학습
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v2_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_lora_v2_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v2_dark.svg">
+  <img src="../../../assets/readme/libero_lora_v2_light.svg" width="100%" alt="LoRA 2차 학습. 잊어버림은 고쳤지만 전환은 32% → 31% 로 그대로였습니다">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>LoRA 2차 학습</b><br>
+이전: <a href="../training_free/README.md">학습 없이 전환할 수 있을까</a> &nbsp;·&nbsp; 다음: <a href="../latency/README.md">추론이 늦으면 어떻게 되나</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
 
 > **결론: 망각은 고쳤지만 전환은 하나도 나아지지 않았다.** 전환 B 성공률 32% → **31%** (짝 비교 7 : 9, p ≈ 0.80).
 > 자기 궤적을 다시 따라 배우는 방식(self-imitation)으로는 전환이 안 된다는 뜻입니다.
@@ -50,9 +65,9 @@
 
 | 조건 | 원본 | LoRA 1차 | **LoRA 2차** |
 |---|---|---|---|
-| 교란 없는 기본 성능 (태스크 7·1·5 평균) | 86.7% | **73.3%** ⬇ | **90.0%** ✅ |
-| 태스크 1 (bowl→stove) 교란 없음 | 100% | **60%** ⬇ | **100%** ✅ |
-| 손목 20° (태스크 7) | 60% | 70% | **90%** ✅ |
+| 교란 없는 기본 성능 (태스크 7·1·5 평균) | 86.7% | **73.3%** (내려감) | **90.0%** |
+| 태스크 1 (bowl→stove) 교란 없음 | 100% | **60%** (내려감) | **100%** |
+| 손목 20° (태스크 7) | 60% | 70% | **90%** |
 | 손목 30° (태스크 7) | 0% | 0% | **10%** |
 | 18개 교란 조건 평균 | 59.4% | 50.6% | 56.7% |
 
@@ -76,7 +91,7 @@
 2. **[Q-Planning](../../../02_논문노트/Q-Planning.md)이 예측한 그대로** — 자기 성공 궤적만 걸러 다시 배우는 filtered SFT 는 곧 한계에 부딪힙니다. 정책이 이미 할 수 있는 것 안에서만 도니까요.
 3. **전환 실패의 원인이 자세가 아니다.** [가설 검증](../hypothesis_check/README.md)에서 팔 위치 거리와 성공은 상관이 거의 없었습니다 (r = +0.14). 그래서 "교란된 자세에서 회복하기"를 가르쳐도 전환이 안 늘어납니다.
 
-## ⚠️ 2026-09-18 저녁 — 이 실패의 해석이 아직 안 끝났다
+## 2026-09-18 저녁 — 이 실패의 해석이 아직 안 끝났다
 
 그날 저녁에 [전환 난이도가 "팔이 27cm 떨어진 것"과 관련이 깊다](../boundary/README.md)는 것을 알았습니다.
 그러면 **2차가 자세 강건성을 개선했는데 왜 전환이 안 늘었을까요?**
@@ -95,7 +110,7 @@
 | 2차가 먼 교란(20~25cm)에서도 **안 좋아졌다** | 8~20cm 학습이 **27cm 로 전이되지 않았다** → 더 먼 범위로 학습해야 한다 |
 | 2차가 먼 교란에서 **좋아졌다** | 자세 강건성만으로는 전환이 안 된다 → 다른 설명이 필요하다 |
 
-⏳ `run_v2_far.sh` 로 16/20/25cm 에서 원본과 2차를 비교하도록 예약해 두었습니다.
+`run_v2_far.sh` 로 16/20/25cm 에서 원본과 2차를 비교하도록 예약해 두었습니다.
 
 또 하나: 전환 자세는 **"먼데 자연스러운"** 자세인데 2차는 **임의 교란**으로 학습했습니다.
 성질이 달라 전이가 안 됐을 수도 있습니다 → [LoRA 3차](../boundary/run_lora_v3.sh)는

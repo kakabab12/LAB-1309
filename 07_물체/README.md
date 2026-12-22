@@ -1,4 +1,16 @@
-# 물체 — 색 블록 장면 (2026-10-04~)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/07_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/07_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/07_dark.svg">
+  <img src="../assets/readme/07_light.svg" width="100%" alt="물체. 색 블록 장면의 물체 8개: 크기, 색, 3D 프린터용 STL">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>물체</b><br>
+이전: <a href="../06_결과물/README.md">결과물</a> &nbsp;·&nbsp; 다음: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a></sub></p>
+
+<!-- readme-header:end -->
 
 PiPER 본 실험에서 쓰는 물체 8개. 시뮬레이터(이번 논문대회)와 실물(다음 논문대회)을 똑같이 꾸미려고 단순한 사각형만 쓴다.
 바꾼 이유는 [10/4 일지 2절](../03_일지/2026-10-04.md): 잡을 곳이 넓고, 색으로 위치를 찾기 쉽고, 실물로 똑같이 만들 수 있다.

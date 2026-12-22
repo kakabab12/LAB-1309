@@ -1,4 +1,16 @@
-# 포스터 로고
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../../../assets/readme/08_logos_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../../../assets/readme/08_logos_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../../../assets/readme/08_logos_dark.svg">
+  <img src="../../../../../assets/readme/08_logos_light.svg" width="100%" alt="포스터 로고. 학회와 학교 로고의 출처와 만든 방법">
+</picture>
+
+<p align="center"><sub><a href="../../../../../README.md">LAB-1309</a> / <a href="../../../../README.md">ACT 적재 논문</a> / <a href="../../../README.md">시뮬레이션 코드</a> / <b>포스터 로고</b><br>
+다음: <a href="../template/README.md">포스터 템플릿</a></sub></p>
+
+<!-- readme-header:end -->
 
 | 파일 | 내용 | 출처 |
 |---|---|---|

@@ -1,11 +1,25 @@
-# 결과물
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/06_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../assets/readme/06_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/06_dark.webp">
+  <img src="../assets/readme/06_light.webp" width="100%" alt="모델별 결과. 어떤 모델이 어떤 장면에서 얼마나 성공했는지, 표와 4K 시연 GIF 로 모았습니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>결과물</b><br>
+이전: <a href="../05_로봇팔_제원/README.md">로봇팔 제원</a> &nbsp;·&nbsp; 다음: <a href="../07_물체/README.md">물체</a></sub></p>
+
+<!-- readme-header:end -->
 
 모델과 성공률을 한곳에 모았다. 실험 과정은 [03_일지](../03_일지/README.md), 코드 사본은 [04_실습/05_libero/코드](../04_실습/05_libero/코드).
 
 | 폴더 | 내용 | 상태 |
 |---|---|---|
-| [PiPER](PiPER/README.md) | 연구실 실물 팔(WeGo Robotics 공급 AgileX PiPER)의 디지털 트윈. 색 블록 장면 (10/4 ~ 10/24), 여러 모양·N개 장면 (10/24 ~) | **진행 중** (모든 설정에서 95% 가 목표) |
+| [PiPER](PiPER/README.md) | 연구실 실물 팔(WeGo Robotics 공급 AgileX PiPER)의 디지털 트윈. 색 블록 장면 (10/4 ~ 10/24), 여러 모양·N개 장면 (10/24 ~) | 11/4 까지의 결과. 일 1개 81%, 끼어들기 90.4% (색 블록). 목표는 모든 설정에서 95% 이고, 11/15 부터는 실물 시범을 모으는 도구를 만들고 있다 |
 | [Panda](Panda/README.md) | LIBERO 시뮬레이터의 Franka Panda. 모델 v1~v6c3, 항목별 성공률, 시범 프로그램 100장면 | 기록용으로 끝 (최종 모델 v6c3, 10/3) |
+| [08_개인논문_ACT적재](../08_개인논문_ACT적재/README.md) | SO-101 팔로 통을 순서대로 쌓는 ACT 논문 결과 | 끝 (연속 99.0%, 시뮬레이션 200회) |
+| [13_PiPER_팔2대_조종](../13_PiPER_팔2대_조종/README.md) | 웹캠 두 대로 두 손을 재서 팔 두 대를 움직인 시험 | 시뮬 두 대, 실물 한 대까지 확인 (12/18) |
 
 성공률은 모두 **학습에 안 쓴 새 배치**(장면 1000번대) 기준이 정식 값이다. 그 전 값(장면 20~49)은 학습 배치와 겹쳐 부풀려진 값이라 따로 표시했다.
 

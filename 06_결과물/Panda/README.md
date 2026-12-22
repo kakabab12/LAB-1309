@@ -1,4 +1,16 @@
-# Panda (LIBERO-Goal) 결과물 — 기록용
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/06_panda_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/06_panda_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/06_panda_dark.svg">
+  <img src="../../assets/readme/06_panda_light.svg" width="100%" alt="Panda 결과 (기록용). LIBERO-Goal 시뮬레이터의 Franka Panda, 마지막 모델 v6c3 (2026-10-03)">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">결과물</a> / <b>Panda</b><br>
+이전: <a href="../PiPER/README.md">PiPER</a></sub></p>
+
+<!-- readme-header:end -->
 
 > 2026-10-03 사용자 지시: "panda는 끝나는대로 바로 모델 만들어줘 / 이제 piper만 해야해".
 > Panda는 **v6c3를 마지막 모델로 기록에 남기고** 더 개선하지 않는다. 이후 개선은 [PiPER](../PiPER/README.md)에만 한다.
@@ -31,7 +43,7 @@
 |---|---|
 | 지연 없음 | 모델 계산이 0초라고 가정 (실제 로봇에서는 불가능) |
 | 지연 11스텝 (0.56초) | 연구실 GTX 1080 Ti 에서 한 번 계산에 걸리는 시간. 실제 로봇 조건 |
-| 장면 20~49 | LIBERO 고정 시작 배치. ⚠️ 10/2 에 학습 수집 장면(50~139)과 배치가 겹친 것을 발견 — v5·v6·v6b 숫자는 **좋게 나온 값** |
+| 장면 20~49 | LIBERO 고정 시작 배치. 10/2 에 학습 수집 장면(50~139)과 배치가 겹친 것을 발견 — v5·v6·v6b 숫자는 **좋게 나온 값** |
 | 장면 1000번대 | 학습에 한 번도 안 쓴 무작위 배치. 10/2 이후 정식 평가 |
 | 95% 구간 | 장면 수가 적을 때 실제 성공률이 있을 범위 (Wilson) |
 

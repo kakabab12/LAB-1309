@@ -1,4 +1,16 @@
-# PiPER 손목 카메라 마운트 — U20CAM 용 (0–70 mm형, 0–100 mm형)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_mount_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/11_mount_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_mount_dark.svg">
+  <img src="../../assets/readme/11_mount_light.svg" width="100%" alt="손목 카메라 마운트. U20CAM 을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>손목 카메라 마운트</b><br>
+이전: <a href="../real_piper/README.md">real_piper</a></sub></p>
+
+<!-- readme-header:end -->
 
 > 2026-11-05. 연구실 손목 카메라 Innomaker **U20CAM**(32×32 mm USB 보드, M12 렌즈)을 PiPER 그리퍼에 다는 3D 프린트 부품이다.
 > 그리퍼 손가락 판 옆의 탭에 M3 나사 2개로 붙인다. AgileX가 "카메라 설치 자리"로 남겨 둔 곳이고, 구멍 2개가 12 mm 간격으로 있다.

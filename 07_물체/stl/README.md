@@ -1,4 +1,15 @@
-# 색 블록 장면 실물 부품 (STL, 단위 mm)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/07_stl_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/07_stl_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/07_stl_dark.svg">
+  <img src="../../assets/readme/07_stl_light.svg" width="100%" alt="색 블록 장면의 실물 부품. 시뮬레이터와 같은 크기의 STL 파일, 단위 mm">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">물체</a> / <b>색 블록 장면의 실물 부품</b></sub></p>
+
+<!-- readme-header:end -->
 
 시뮬레이터 블록 장면(`piper_sim/blocks.py`)과 같은 크기다. 다음 논문대회 실물 실험용.
 STL 에는 색이 없으니 색 필라멘트로 뽑거나 뽑은 뒤 칠한다. 원점은 바닥 가운데(시뮬레이터와 같은 기준).

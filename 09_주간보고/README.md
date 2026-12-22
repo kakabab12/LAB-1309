@@ -1,4 +1,16 @@
-# 09 주간보고
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/09_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/09_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/09_dark.svg">
+  <img src="../assets/readme/09_light.svg" width="100%" alt="주간보고. 랩미팅 슬라이드와 영어 발표 대본을 날짜별로 모았습니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>주간보고</b><br>
+이전: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a> &nbsp;·&nbsp; 다음: <a href="../10_문서/README.md">문서</a></sub></p>
+
+<!-- readme-header:end -->
 
 연구실 랩미팅 주간보고(슬라이드)와 발표 대본을 날짜별로 모은 폴더입니다. 대본은 영어 문장 아래에 한글 해석을 달았고, 교수님이 물어보실 만한 질문과 답도 같이 적었습니다.
 

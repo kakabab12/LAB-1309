@@ -1,14 +1,27 @@
-# LoRA 1차 — 자세 강건화 self-imitation 학습 (2026-09-16)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v1_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_lora_v1_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v1_dark.svg">
+  <img src="../../../assets/readme/libero_lora_v1_light.svg" width="100%" alt="LoRA 1차 학습. 전환 성공률은 32% 그대로였고, 원인은 데이터 편향이었습니다 (2026-09-16)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>LoRA 1차 학습</b><br>
+이전: <a href="../retreat_ablation/README.md">처음 자세 복귀, 무엇이 효과를 냈나</a> &nbsp;·&nbsp; 다음: <a href="../hypothesis_check/README.md">팔 위치가 전환 성공을 가르나</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **왜 했나?** 전환이 실패하는 이유는 "팔이 학습 때 못 본 자세에 있어서"였습니다([자세 민감도](../pose_sensitivity/README.md), [ablation](../retreat_ablation/README.md)). 초기 자세로 되돌리는 건 금지라, **모델 자체가 낯선 자세에서도 일하게** 가르쳐야 합니다.
 
 **어떻게?** 모델이 **스스로 성공한 궤적**을 모아 다시 가르쳤습니다(self-imitation). 사람 시연 없이, 연구실 GTX 1080 Ti에서 LoRA로 학습했습니다.
 
 **결과 한 줄**: **실패에 가깝습니다.** 전환 성공률은 32% → 32%로 그대로였고, 원래 잘하던 태스크 하나는 100% → 60%로 떨어졌습니다. 원인은 **데이터 편향**입니다. 이 실패를 바탕으로 [LoRA 2차](../lora_v2/README.md)를 설계했습니다.
-
----
 
 ## 방법
 

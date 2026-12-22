@@ -1,4 +1,16 @@
-# 물체 — 로봇팔·실험 물체 STL 모음
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/08_stl_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/08_stl_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/08_stl_dark.svg">
+  <img src="../../assets/readme/08_stl_light.svg" width="100%" alt="로봇팔과 실험 물체 STL. SO-101 팔, 카메라 거치대, 분류 통과 큐브의 3D 프린팅 파일">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">ACT 적재 논문</a> / <b>로봇팔과 실험 물체 STL</b><br>
+이전: <a href="../코드/README.md">시뮬레이션 코드</a></sub></p>
+
+<!-- readme-header:end -->
 
 나중에 SO-101 로봇팔을 다시 구매하거나 출력해서 실물 실험을 할 때 필요한 3D 프린팅 파일 모음.
 

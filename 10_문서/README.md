@@ -1,4 +1,16 @@
-# 10 문서
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/10_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/10_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/10_dark.svg">
+  <img src="../assets/readme/10_light.svg" width="100%" alt="문서. 연구 주제와 논문 방향 초안, 이어받기 안내, 장비와 서버 설치">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>문서</b><br>
+이전: <a href="../09_주간보고/README.md">주간보고</a> &nbsp;·&nbsp; 다음: <a href="../11_실물_PiPER/README.md">실물 PiPER</a></sub></p>
+
+<!-- readme-header:end -->
 
 저장소 맨 위에 흩어져 있던 문서를 한곳에 모았습니다 (10/29). 대부분 LIBERO(Panda) 시기인 9월 말 ~ 10월 초에 쓴 것이라, 지금 어디까지 왔는지는 [README](../README.md#지금-어디까지-왔나)와 [일지 목록](../03_일지/README.md)을 먼저 보세요.
 

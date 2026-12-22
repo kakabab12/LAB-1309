@@ -1,10 +1,22 @@
-# 실습 1-2 — CNN, ResNet, ViT, 사전학습 (코랩 노트북)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/04_cnn_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/04_cnn_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/04_cnn_dark.svg">
+  <img src="../../assets/readme/04_cnn_light.svg" width="100%" alt="CNN, ResNet, ViT, 사전학습. 코랩에서 바로 여는 실습 노트북, 약 25분">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실습</a> / <b>CNN, ResNet, ViT, 사전학습</b><br>
+다음: <a href="../05_libero/README.md">LIBERO 전환 실험</a></sub></p>
+
+<!-- readme-header:end -->
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kakabab12/LAB-1309/blob/main/04_%EC%8B%A4%EC%8A%B5/03_cnn_vit/LAB-1309_1-2_CNN_ViT.ipynb)
 
 위 버튼을 누르면 코랩에서 바로 열립니다. **런타임 → 런타임 유형 변경 → T4 GPU** 로 바꾸고 위에서부터 실행하세요. 전체 약 25분.
 
-## 📌 쉬운 말 요약
+## 쉬운 말 요약
 
 [01_딥러닝기초 1-2](../../01_공부순서/01_딥러닝기초.md) 의 네 가지 주제를 코드로 직접 확인합니다.
 

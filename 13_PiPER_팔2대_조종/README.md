@@ -1,4 +1,29 @@
-# PiPER 팔 2대 조종
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/13_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../assets/readme/13_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/13_dark.webp">
+  <img src="../assets/readme/13_light.webp" width="100%" alt="두 손으로 로봇팔 두 대 조종. 왼손은 왼팔을, 오른손은 오른팔을 움직이고 두 팔이 부딪히지 않게 막습니다">
+</picture>
+
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 팔 2대 조종</b><br>
+이전: <a href="../12_PiPER_조작법_및_설치법/README.md">PiPER 조작법과 설치법</a></sub></p>
+
+<p align="center">
+<a href="사용설명서.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_13_0_dark.svg"><img src="../assets/readme/btn_13_0_light.svg" height="38" alt="사용 설명서"></picture></a>
+<a href="#실물-한-대로-1218"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_13_1_dark.svg"><img src="../assets/readme/btn_13_1_light.svg" height="38" alt="실물 한 대 시험"></picture></a>
+<a href="../12_PiPER_조작법_및_설치법/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_13_2_dark.svg"><img src="../assets/readme/btn_13_2_light.svg" height="38" alt="설치와 CAN 연결"></picture></a>
+</p>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/stats_13_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../assets/readme/stats_13_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/stats_13_dark.svg">
+  <img src="../assets/readme/stats_13_light.svg" width="100%" alt="왼손 · 오른손이 잡힌 비율 96 · 94% (두 손 녹화 366장면, 손 9점, 12/11), 막대를 두 팔로 같이 들기 4 / 4 (시뮬, 각본으로 만든 손, 12/1), 손 방향이 장면마다 바뀐 크기 13.9° → 8.3° (손 점 21개 → 9개, 12/11), 처음 자세로 돌아간 관절 차 0.32° 안 (실물 한 대, 1.5초, 12/18)">
+</picture>
+
+<!-- readme-header:end -->
 
 두 손으로 로봇팔 PiPER 두 대를 움직이고, 두 팔의 시범을 한 파일로 기록하는 프로그램입니다 (2026-12-01 ~).
 왼손이 왼팔을, 오른손이 오른팔을 움직입니다. 한 대짜리 웹캠 조종([11_실물_PiPER/webcam_piper](../11_실물_PiPER/webcam_piper/README.md))에서 갈라져 나왔고, 한 대 프로그램은 그대로 두었습니다.
@@ -6,17 +31,17 @@
 <p align="center"><img src="img/시뮬_팔2대_4k.gif" width="90%" alt="시뮬 PiPER 두 대가 물체를 각자 옮기고, 긴 막대를 같이 들어 옮기는 장면"><br>
 <sub>시뮬 PiPER 두 대. 사람 손 대신 각본으로 만든 가짜 두 손을 넣었습니다. 오른쪽 아래는 그때 기록된 두 팔의 손목 카메라입니다.</sub></p>
 
-> 12/9 에 진짜 두 손으로 시뮬 PiPER 두 대를 조종해 큐브 두 개를 판 위에 옮겼습니다 ([아래](#진짜-두-손-129)). 실물 PiPER 두 대는 아직 측정해 보지 않았습니다.
->
-> 12/11 부터 손 점을 논문 Point Policy 처럼 9개(손목·엄지·검지)만 씁니다 ([아래](#손-9점-1211)). 예전 21점은 `--points all21` 이나 TAB 으로 고릅니다.
->
-> 논문 Point Policy 와 무엇이 같고 다른지, 무엇을 새로 만들었는지는 [아래](#논문-point-policy-와-다른-점)에 모았습니다.
->
-> 12/16 첫 80 cm 스탠드에 웹캠을 달고 기본 화질을 2048×1536 으로 올렸습니다 ([아래](#스탠드-웹캠과-화질-20481536-1216)). 예전처럼 쓰려면 `--width 1280 --height 960`.
->
-> 12/16 오후부터 손목을 돌리면 집게가 똑바로 아래를 보며 같은 각만큼 돕니다. 가로로 놓인 물체를 잡을 수 있습니다 ([아래](#손목-돌림-1216)). 예전 손바닥 방식은 O 키 또는 `--orient palm`.
->
-> 12/18 실물 PiPER 한 대로 이 프로그램(손 9점, 손목 돌림)을 처음 돌렸습니다. 실물 팔이 한 대뿐이면 오른팔은 실물, 왼팔은 화면 속 가상 팔로 켭니다 ([아래](#실물-한-대로-1218)). 다른 PC 에서 받아 쓰는 법도 거기 있습니다.
+## 최근 소식
+
+| 날짜 | 바뀐 것 | 예전처럼 쓰려면 |
+|---|---|---|
+| 12/18 | 실물 PiPER 한 대로 이 프로그램을 처음 돌렸습니다. 한 대뿐이면 오른팔은 실물, 왼팔은 화면 속 가상 팔로 켭니다. 다른 PC 에서 받아 쓰는 법도 넣었습니다 ([자세히](#실물-한-대로-1218)) | |
+| 12/16 | 손목을 돌리면 집게가 똑바로 아래를 보며 같은 각만큼 돕니다. 가로로 놓인 물체를 잡을 수 있습니다 ([자세히](#손목-돌림-1216)) | O 키 또는 `--orient palm` |
+| 12/16 | 첫 80 cm 스탠드에 웹캠을 달고 기본 화질을 2048×1536 으로 올렸습니다 ([자세히](#스탠드-웹캠과-화질-20481536-1216)) | `--width 1280 --height 960` |
+| 12/11 | 손 점을 논문 Point Policy 처럼 9개(손목·엄지·검지)만 씁니다 ([자세히](#손-9점-1211)) | `--points all21` 또는 TAB |
+| 12/9 | 진짜 두 손으로 시뮬 PiPER 두 대를 조종해 큐브 두 개를 판 위에 옮겼습니다 ([자세히](#진짜-두-손-129)) | |
+
+실물 PiPER 두 대를 같이 움직이는 것은 아직 측정해 보지 않았습니다. 논문 Point Policy 와 무엇이 같고 다른지는 [아래](#논문-point-policy-와-다른-점)에 모았습니다.
 
 ## 어떻게 움직이나
 
@@ -329,7 +354,7 @@ python test_pair_e2e.py                 # 그린 손 영상으로 프로그램 �
 - 어두운 방에서 손 찾기가 얼마나 떨어지는지 측정해 보지 않았습니다
 - 실물 두 대. 12/18 에 한 대(오른팔)만 돌려 봤습니다. 두 밑동 사이는 50 cm 로 가정했고, 실물에서 이 값이 틀리면 부딪힘 막기가 맞지 않습니다
 - 실물에서 손과 집게 끝의 차이, 지연. 12/18 은 사용자가 눈으로 본 것뿐이고 기록하지 않았습니다
-- 카메라 자리. 12/16 스탠드 한 대 + 모니터 위 한 대에서 두 손 자리가 두 화면에 같이 보이는 곳이 63% / 76% 입니다. 두 대 모두 80 cm 스탠드에 올리면 99% 라는 것은 계산이고, 두 번째 스탠드는 출력 중입니다
+- 카메라 자리. 12/16 스탠드 한 대 + 모니터 위 한 대에서 두 손 자리가 두 화면에 같이 보이는 곳이 63% / 76% 입니다. 두 대 모두 80 cm 스탠드에 올리면 99% 라는 것은 계산이고, 두 번째 스탠드는 12/16 에 출력하고 있었습니다
 - 화질 2048×1536 이 1280×960 보다 손 점을 더 정확하게 재는지 (손 갱신은 초당 49 → 28번으로 줄었음)
 - 렌즈 보정의 맞춤 오차가 1.0~1.1 px 로 목표(1 px)보다 조금 큽니다. 종이가 손에서 휜 탓으로 짐작하지만 측정해 보지 않았습니다
 - 학습 형식. `to_tinybc.py` 가 두 팔 기록을 14칸(왼팔 7 + 오른팔 7)으로 바꾸지만, 이 순서는 우리가 정한 것입니다
@@ -359,4 +384,4 @@ python test_pair_e2e.py                 # 그린 손 영상으로 프로그램 �
 | `piper_pair/test_res.py` | 해상도를 바꿔도 렌즈 값·두 화면 어긋남이 맞는지 (카메라 없이) |
 | 그 밖의 `piper_pair/*.py`, `point_policy/` | 한 대짜리 프로그램에서 가져온 부품 |
 
-일지: [2026-12-01](../03_일지/2026-12-01.md), [2026-12-03](../03_일지/2026-12-03.md), [2026-12-09](../03_일지/2026-12-09.md), [2026-12-11](../03_일지/2026-12-11.md), [2026-12-16](../03_일지/2026-12-16.md)
+일지: [2026-12-01](../03_일지/2026-12-01.md), [2026-12-03](../03_일지/2026-12-03.md), [2026-12-09](../03_일지/2026-12-09.md), [2026-12-11](../03_일지/2026-12-11.md), [2026-12-16](../03_일지/2026-12-16.md), [2026-12-18](../03_일지/2026-12-18.md)

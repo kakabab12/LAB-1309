@@ -1,4 +1,19 @@
-# 실제 로봇 조건 실험 (2026-10-02 ~)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_realtime_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_realtime_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_realtime_dark.svg">
+  <img src="../../../assets/readme/libero_realtime_light.svg" width="100%" alt="실제 로봇 조건 실험. 계산 지연 0.56초를 넣고 쟀습니다 (2026-10-02 ~)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>실제 로봇 조건 실험</b><br>
+이전: <a href="../expert/README.md">모델에게 무엇을 가르치면 되는가</a> &nbsp;·&nbsp; 다음: <a href="../코드/README.md">실험 코드 사본</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
 
 1080 Ti 계산 지연(0.56초, 11스텝)을 넣고 재는 실험 모음. 자세한 이야기는 [10/2 일지](../../../03_일지/2026-10-02.md), [10/3 일지](../../../03_일지/2026-10-03.md).
 

@@ -16,9 +16,7 @@ from itertools import groupby
 from pathlib import Path
 
 HERE = Path(__file__).parent
-HEAD = """# 일지
-
-두 가지로 나눠 씁니다.
+HEAD = """두 가지로 나눠 씁니다.
 
 - 연구 일지 (`03_일지/YYYY-MM-DD.md`): 전환 실험, 학습, 분석
 - 공부 일지 (`03_일지/공부/YYYY-MM-DD.md`): 코랩 실습, 공부 순서 진도
@@ -34,7 +32,8 @@ HEAD = """# 일지
 |---|---|---|
 | 9/14 ~ 10/3 | LIBERO 시뮬레이터, Franka Panda 팔 | 일을 바꾸면 왜 실패하는지 찾기, 시범 프로그램, 실제 로봇과 같은 지연 넣기 |
 | 10/4 ~ 10/24 | PiPER 디지털 트윈, 색 블록 4개 · 색 판 4개 | 28개 항목 (혼자 10, 일 바꾸기 12, 돌아오기 6), VLA + 보조, 옮기는 도중 끼어들기 |
-| 10/24 ~ | PiPER 디지털 트윈, 모양 5가지 · 물체 최대 14개 · 로봇 둘레 | 설정 파일로 만드는 장면, 물체 찾기, DAgger, 지시문을 읽지 않는 다듬기 |
+| 10/24 ~ 11/4 | PiPER 디지털 트윈, 모양 5가지 · 물체 최대 14개 · 로봇 둘레 | 설정 파일로 만드는 장면, 물체 찾기, DAgger, 지시문을 읽지 않는 다듬기 |
+| 11/12 ~ | 실물 PiPER 와 시뮬 PiPER 두 대 | 웹캠으로 손을 재서 팔 움직이기, 사람 손 영상으로 가르치기, 두 손으로 팔 두 대, 80 cm 카메라 기둥, 12/18 실물 한 대로 다시 시험 |
 """
 
 
@@ -94,7 +93,11 @@ def main():
             out.append(f"- {r['date']}")
             out += [f"  - {n}" for n in r["nums"]]
         out.append("\n</details>\n")
-    (HERE / "README.md").write_text("\n".join(out) + "\n")
+    # 맨 위 배너(assets/readme/build.py 가 만든 부분)는 그대로 둔다
+    f, end = HERE / "README.md", "<!-- readme-header:end -->"
+    old = f.read_text() if f.exists() else ""
+    top = old[:old.index(end) + len(end)] + "\n\n" if end in old else "# 일지\n\n"
+    f.write_text(top + "\n".join(out) + "\n")
     print(f"연구 일지 {len(research)}개, 공부 일지 {len(study)}개로 README.md 갱신")
 
 

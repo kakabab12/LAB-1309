@@ -1,4 +1,19 @@
-# 스크립트 전문가: 무엇을 가르치면 되는가 (2026-09-28)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_expert_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_expert_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_expert_dark.svg">
+  <img src="../../../assets/readme/libero_expert_light.svg" width="100%" alt="모델에게 무엇을 가르치면 되는가. 내려놓기와 다음 일 근처로 가기, 두 동작이었습니다 (2026-09-28)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>모델에게 무엇을 가르치면 되는가</b><br>
+이전: <a href="../b_effect/README.md">전환의 난이도는 무엇을 새로 시키느냐가 정한다</a> &nbsp;·&nbsp; 다음: <a href="../realtime/README.md">실제 로봇 조건 실험</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
 
 > 한 줄 요약: 그릇을 쥔 채 새 지시를 받았을 때, 스크립트가 "그릇을 바로 세워 내려놓고 다음 작업 근처로 데려가기"만 해 주면 나머지는 원래 SmolVLA가 해낸다. 모델에게 가르칠 것은 이 두 동작뿐이다.
 
@@ -7,8 +22,6 @@
 그릇을 접시로 옮기다가, 그릇을 집은 직후 "위 서랍을 열고 그릇을 넣어라"로 바꿨다. 같은 장면, 같은 순간이다. 왼쪽은 SmolVLA 혼자라 실패한다. 오른쪽은 보라색 구간만 스크립트가 그릇을 내려놓고 서랍 앞으로 옮겨 주고, 나머지는 SmolVLA가 스스로 서랍을 열고 그릇을 넣는다.
 
 스크립트는 시뮬레이터가 알려주는 물체 위치로 움직이므로 실제 로봇에서는 쓸 수 없다. 그래서 아래 결과는 모델 성능이 아니라 "무엇을 가르치면 되는가"를 정하기 위한 진단이다. 실제 모델은 LoRA 5차에서 이 동작을 카메라만 보고 스스로 하도록 학습한다.
-
----
 
 ## 1. 결과
 

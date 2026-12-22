@@ -1,4 +1,16 @@
-# PiPER 결과물
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/06_piper_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/06_piper_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/06_piper_dark.webp">
+  <img src="../../assets/readme/06_piper_light.webp" width="100%" alt="PiPER 결과. 실물 팔을 그대로 옮긴 시뮬레이션에서 물체를 집어 판에 놓은 성공률입니다">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">결과물</a> / <b>PiPER</b><br>
+다음: <a href="../Panda/README.md">Panda</a></sub></p>
+
+<!-- readme-header:end -->
 
 연구실 실물 팔인 AgileX PiPER(WeGo Robotics 공급)를 시뮬레이터에 그대로 옮긴 디지털 트윈에서 얻은 결과입니다. 10/3 부터는 PiPER 만 개선하고 있습니다. 팔·카메라·제어 방식은 [05_로봇팔_제원/PiPER.md](../../05_로봇팔_제원/PiPER.md)에 있습니다.
 

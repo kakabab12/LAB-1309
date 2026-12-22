@@ -1,7 +1,20 @@
-# 실물 PiPER 에서 VLA 돌리기 (real_piper)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_real_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/11_real_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_real_dark.svg">
+  <img src="../../assets/readme/11_real_light.svg" width="100%" alt="실물 PiPER 에서 VLA 돌리기. 시뮬에서 학습한 모델을 실물 팔에 잇는 코드입니다. 실물에서는 아직 돌려 보지 않았습니다">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>real_piper</b><br>
+이전: <a href="../point_policy/README.md">point_policy</a> &nbsp;·&nbsp; 다음: <a href="../손목카메라_마운트_U20CAM/README.md">손목 카메라 마운트</a></sub></p>
+
+<!-- readme-header:end -->
 
 시뮬레이터에서 학습한 VLA (SmolVLA + LoRA, w11m·w12m) 를 연구실 실물 PiPER (AgileX, WeGo Robotics 공급) 에 그대로 연결하는 코드다.
 시뮬 평가와 **같은 입력, 같은 추론 지연 처리, 같은 동작 변환**을 쓰고, 팔에는 관절 각도로 내보낸다.
+손목 카메라는 [3D 프린트 마운트 (U20CAM)](../손목카메라_마운트_U20CAM/README.md)로 단다 (나사형, 끼우는 형).
 
 > 2026-11-04 기준: 코드 길 전체를 시뮬레이터 팔·카메라에 붙여 시험했다 (아래 "확인한 것"). **실물 팔·카메라에는 아직 한 번도 돌려 보지 않았다.**
 > 시뮬 그림으로만 학습한 모델이라, 실물 사진에서는 처음에 잘 안 될 가능성이 크다 ("한계" 절). 이 코드는 그 다음 단계(실물에서 재기·실물 시범 모으기·실물 데이터로 더 학습)를 할 수 있게 하는 바탕이다.

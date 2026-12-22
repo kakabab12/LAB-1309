@@ -1,6 +1,21 @@
-# 자연스러움 지표 — 전환이 얼마나 사람처럼 이어지나 (2026-09-17)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_naturalness_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_naturalness_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_naturalness_dark.svg">
+  <img src="../../../assets/readme/libero_naturalness_light.svg" width="100%" alt="움직임이 얼마나 자연스러운가. 돌아간 거리, 멈춘 횟수, 덜컹거림으로 잽니다 (2026-09-17)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>움직임이 얼마나 자연스러운가</b><br>
+이전: <a href="../hypothesis_check/README.md">팔 위치가 전환 성공을 가르나</a> &nbsp;·&nbsp; 다음: <a href="../training_free/README.md">학습 없이 전환할 수 있을까</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **왜?** 연구 제약이 "사람처럼 자연스럽게"입니다([연구주제.md](../../../10_문서/연구주제.md)). 느낌으로는 비교가 안 되니 숫자로 바꿨습니다.
 
@@ -44,23 +59,23 @@
 - keep 이 flush 보다 조금 더 돌아간다 (1.72 vs 1.52). 남은 chunk 를 다 쓰는 동안 A 방향으로 가다가 꺾기 때문
 - **되돌아감 지표는 구분력이 없었다.** 모든 전략에서 1cm 안팎. 전환 직후 1초는 너무 짧거나, B 목표까지 거리가 커서 차이가 안 드러나는 것 같다. 다른 정의가 필요
 
-## ⭐ 2026-09-21 추가 — jerk 하나로는 "자연스러움"을 못 잰다
+## 2026-09-21 추가 — jerk 하나로는 "자연스러움"을 못 잰다
 
 전략 13개의 jerk 중앙값을 모아 보니 **거꾸로**였습니다.
 
 | 전략 | jerk 중앙값 | 제약 |
 |---|---|---|
-| **retreat** (초기 자세 복귀) | **3.63** ← 가장 부드러움 | ⚠️ **제약 위반** |
-| ret_pos | 3.67 | ⚠️ 위반 |
-| release | 4.24 | ⚠️ 위반 |
-| ret_rot | 5.12 | ⚠️ 위반 |
-| rtc | 5.95 | ✅ 준수 |
-| none | 7.45 | ✅ 준수 |
-| blend | 8.32 | ✅ 준수 |
-| keep | 9.30 | ✅ 준수 |
-| **flush** (그 자리 전환) | **9.59** | ✅ 준수 |
-| bon | 10.43 | ✅ 준수 |
-| rollback | 10.54 | ✅ 준수 |
+| **retreat** (초기 자세 복귀) | **3.63** ← 가장 부드러움 | **제약 위반** |
+| ret_pos | 3.67 | 위반 |
+| release | 4.24 | 위반 |
+| ret_rot | 5.12 | 위반 |
+| rtc | 5.95 | 준수 |
+| none | 7.45 | 준수 |
+| blend | 8.32 | 준수 |
+| keep | 9.30 | 준수 |
+| **flush** (그 자리 전환) | **9.59** | 준수 |
+| bon | 10.43 | 준수 |
+| rollback | 10.54 | 준수 |
 
 **제약을 위반하는 리셋 계열이 가장 부드럽습니다.**
 
@@ -77,9 +92,9 @@ chunk 마다 재추론하면서 덜컹거립니다.
 
 | 지표 | 무엇을 잡나 | 혼자 쓰면 |
 |---|---|---|
-| **jerk** | 동작이 덜컹거리는가 | ❌ 리셋이 가장 좋아 보인다 |
-| **초기 자세까지의 거리** | 리셋을 했는가 | ✅ 제약 위반을 직접 잡는다 |
-| **경로 길이** | 쓸데없이 돌아갔는가 | ✅ 보조 |
+| **jerk** | 동작이 덜컹거리는가 | 못 잡음: 리셋이 가장 좋아 보인다 |
+| **초기 자세까지의 거리** | 리셋을 했는가 | 잡음: 제약 위반을 직접 잡는다 |
+| **경로 길이** | 쓸데없이 돌아갔는가 | 보조 |
 
 **세 개를 같이 봐야 합니다.** jerk 만으로 "자연스럽다"고 주장하면
 리셋이 최고라는 결론이 나옵니다 — 우리 연구가 부정하려는 바로 그 결론입니다.

@@ -1,24 +1,37 @@
-# retreat ablation — 무엇이 효과의 핵심인가 (2026-09-16)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-## 📌 쉬운 말 요약
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_retreat_ablation_m_dark.svg">
+  <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_retreat_ablation_m_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_retreat_ablation_dark.svg">
+  <img src="../../../assets/readme/libero_retreat_ablation_light.svg" width="100%" alt="처음 자세 복귀, 무엇이 효과를 냈나. 회전만 복구 12%, 위치만 64%, 둘 다 89% (2026-09-16)">
+</picture>
+
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>처음 자세 복귀, 무엇이 효과를 냈나</b><br>
+이전: <a href="../pose_sensitivity/README.md">시작 자세를 얼마나 틀면 무너지나</a> &nbsp;·&nbsp; 다음: <a href="../lora_v1/README.md">LoRA 1차 학습</a></sub></p>
+
+> [!NOTE]
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+
+<!-- readme-header:end -->
+
+## 쉬운 말 요약
 
 **왜 했나?** 9/14 전환 실험에서 `retreat`(물체 내려놓기 + 초기 자세 복귀)만 성공률이 높았습니다. 그런데 retreat은 여러 동작을 한꺼번에 합니다. **그중 뭐가 진짜 효과를 내는지** 하나씩 빼보며 확인했습니다.
 
 **결과 한 줄**: 핵심은 **위치 복구**입니다. 회전만 복구하면 12%로 효과가 거의 없고, 위치만 복구하면 64%, 둘 다 하면 89%입니다. 그리고 **내려놓기만 하면 오히려 더 나빠집니다** (32% → 8%).
 
-> ⚠️ retreat 계열은 **초기 자세로 되돌리는 스크립트**라 연구 제약([연구주제.md](../../../10_문서/연구주제.md))상 최종 방법이 될 수 없습니다. 원인을 밝히는 **진단 도구**로만 씁니다.
-
----
+> 주의: retreat 계열은 **초기 자세로 되돌리는 스크립트**라 연구 제약([연구주제.md](../../../10_문서/연구주제.md))상 최종 방법이 될 수 없습니다. 원인을 밝히는 **진단 도구**로만 씁니다.
 
 ## 비교한 전략
 
 | 전략 | 내려놓기·그리퍼 열기 | 위치 복구 | 회전 복구 |
 |---|---|---|---|
-| `flush` | ✗ | ✗ | ✗ |
-| `release` | ✅ | ✗ | ✗ |
-| `ret_rot` | ✅ | ✗ | ✅ |
-| `ret_pos` | ✅ | ✅ | ✗ |
-| `retreat` | ✅ | ✅ | ✅ |
+| `flush` | 안 함 | 안 함 | 안 함 |
+| `release` | 함 | 안 함 | 안 함 |
+| `ret_rot` | 함 | 안 함 | 함 |
+| `ret_pos` | 함 | 함 | 안 함 |
+| `retreat` | 함 | 함 | 함 |
 
 한 번에 하나씩만 다르게 해서 각 요소의 기여를 봅니다 ([06_실험방법론 6-5](../../../01_공부순서/06_실험방법론.md)).
 
@@ -70,7 +83,7 @@ python analyze.py
 
 `release`(8%) < `flush`(32%). 물체를 놓은 **그 자리, 테이블 근처 낮은 위치**에 팔이 머물러서 오히려 더 낯선 상태가 됩니다.
 
-> ⚠️ **2026-09-17 수정**: 이후 [가설 검증](../hypothesis_check/README.md)에서, 실제 전환 112회를 보니 **전환 순간의 위치 거리로는 성공이 예측되지 않았습니다** (r = +0.14). 이 문서의 "위치가 핵심"은 **"초기 위치로 되돌리는 동작이 효과적"** 까지만 맞고, "위치가 멀어서 실패한다"는 인과는 확인되지 않았습니다. 되돌리기에는 물체 내려놓기·정지·장면 정리 효과도 섞여 있습니다.
+> **주의: 2026-09-17 수정**: 이후 [가설 검증](../hypothesis_check/README.md)에서, 실제 전환 112회를 보니 **전환 순간의 위치 거리로는 성공이 예측되지 않았습니다** (r = +0.14). 이 문서의 "위치가 핵심"은 **"초기 위치로 되돌리는 동작이 효과적"** 까지만 맞고, "위치가 멀어서 실패한다"는 인과는 확인되지 않았습니다. 되돌리기에는 물체 내려놓기·정지·장면 정리 효과도 섞여 있습니다.
 
 ### 4. 다음 방향에 주는 의미
 

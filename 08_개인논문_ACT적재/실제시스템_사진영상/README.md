@@ -1,4 +1,16 @@
-# 실제 시스템 사진과 영상 (2026년 5월)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/08_photo_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/08_photo_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/08_photo_dark.webp">
+  <img src="../../assets/readme/08_photo_light.webp" width="100%" alt="실제 시스템 사진과 영상. 시뮬레이션으로 다시 만들기 전, 2026년 5월 실물 적재 장치의 기록입니다">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">ACT 적재 논문</a> / <b>실제 시스템 사진과 영상</b><br>
+다음: <a href="../논문/포스터/README.md">학회 포스터</a></sub></p>
+
+<!-- readme-header:end -->
 
 논문에서 시뮬레이션으로 다시 만든 적재 셀의 실물 기록이다. 12/22 에 사용자가 찾은 자료(사진·영상 135개) 가운데 논문과 관련된 것만 골랐다.
 사람이 나온 부분은 잘라 냈고 소리와 위치 정보는 지웠다. 캡스톤 전체 사진과 주간 발표 자료는 [My_portfolio 03. 캡스톤](https://github.com/kakabab12/My_portfolio/tree/main/2026/03.%20%EC%BA%A1%EC%8A%A4%ED%86%A4%20-%20%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A9%ED%86%A0%EB%A6%AC%20%EB%B9%84%EC%A0%84%EA%B2%80%EC%82%AC)에 있다.

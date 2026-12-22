@@ -1,4 +1,16 @@
-# 사람 손 시범으로 PiPER 가르치기 (Point Policy 방식)
+<!-- readme-header:start (assets/readme/build.py 가 만듦) -->
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_m_dark.webp">
+  <source media="(max-width: 600px)" srcset="../../assets/readme/11_point_m_light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_dark.webp">
+  <img src="../../assets/readme/11_point_light.webp" width="100%" alt="사람 손 영상으로 로봇 가르치기. 논문 Point Policy 방식을 PiPER 에 맞춰 시뮬레이션으로 확인했습니다">
+</picture>
+
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>point_policy</b><br>
+이전: <a href="../webcam_piper/README.md">webcam_piper</a> &nbsp;·&nbsp; 다음: <a href="../real_piper/README.md">real_piper</a></sub></p>
+
+<!-- readme-header:end -->
 
 > 교수님이 말씀하신 논문 **Point Policy** (Haldar·Pinto, 뉴욕대, [arXiv 2502.20391](https://arxiv.org/abs/2502.20391))를 PiPER 에 맞춘 것이다.
 > 사람이 진짜 물체를 손으로 옮기는 모습을 카메라 두 대로 찍고, 영상에서 뽑은 **점 몇 개만으로** 로봇 정책을 학습한다.
