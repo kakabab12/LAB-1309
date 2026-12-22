@@ -53,7 +53,7 @@
 ## 순서
 
 ### 0. 준비물
-- GPU 가 있는 PC (연구실 1080 Ti 로 추론 한 번 0.4~0.6초 — 지연 9~12스텝). `~/smolVLA` 폴더 (코드 + 모델 `outputs/piper_w12m_model/merged`) 와 같은 가상환경
+- GPU 가 있는 PC (연구실 1080 Ti 로 추론 한 번 0.4\~0.6초 — 지연 9\~12스텝). `~/smolVLA` 폴더 (코드 + 모델 `outputs/piper_w12m_model/merged`) 와 같은 가상환경
 - PiPER + CAN-USB 어댑터, `pip install piper_sdk python-can` (원격 조종·기록은 WeGo 플러그인 `pip install lerobot_robot_wego_piper`). 펌웨어가 S-V1.8-8 이상이면 `pip install "piper_sdk>=0.7.0a1"` 과 설정 `sdk_interface: "v3"`. 설치·CAN·조작법 자세히: LAB-1309 `12_PiPER_조작법_및_설치법`
 - 위 카메라: 책상 윗면에서 **0.85 m 위, 로봇 밑동 바로 위**, 똑바로 아래를 보고, 사진 위쪽 = 로봇 앞. 잘라서 **세로 시야각 75°** 가 나와야 한다 (그보다 좁으면 cameras.py 가 멈춤)
 - 손목 카메라: 시뮬과 같은 자리 (손 끝판, RealSense D405 크기, 시야각 75° 정사각형) — `reference/wrist_view.png` 와 비슷하게 보이도록

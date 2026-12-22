@@ -97,7 +97,9 @@ def main():
     f, end = HERE / "README.md", "<!-- readme-header:end -->"
     old = f.read_text() if f.exists() else ""
     top = old[:old.index(end) + len(end)] + "\n\n" if end in old else "# 일지\n\n"
-    f.write_text(top + "\n".join(out) + "\n")
+    # 깃허브는 한 줄에 물결표가 둘이면 사이에 취소선을 긋는다 → 앞에 \\ 를 붙인다 (12/23)
+    body = "\n".join(l if len(re.findall(r"(?<![~\\\\])~(?!~)", l)) < 2 else re.sub(r"(?<![~\\\\])~(?!~)", r"\\~", l) for l in "\n".join(out).split("\n"))
+    f.write_text(top + body + "\n")
     print(f"연구 일지 {len(research)}개, 공부 일지 {len(study)}개로 README.md 갱신")
 
 

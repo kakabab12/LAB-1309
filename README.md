@@ -171,7 +171,7 @@ flowchart LR
 
 ## 지금까지의 흐름
 
-| 9/14 ~ 10/3 | 10/4 ~ 10/24 | 10/24 ~ 11/4 | 11/15 ~ 지금 |
+| 9/14 \~ 10/3 | 10/4 \~ 10/24 | 10/24 \~ 11/4 | 11/15 \~ 지금 |
 |:---:|:---:|:---:|:---:|
 | <img src="06_결과물/img/stage_libero_panda.png" width="190" alt="LIBERO 부엌 장면의 Panda 팔"> | <img src="06_결과물/img/stage_piper_blocks.png" width="190" alt="PiPER 와 색 블록"> | <img src="06_결과물/img/stage_piper_world.png" width="190" alt="PiPER 와 여러 모양 물체 13개"> | <img src="06_결과물/img/stage_real_piper.png" width="190" alt="웹캠으로 잰 손 키포인트 (종이 위 손)"> |
 | **LIBERO · Franka Panda** | **PiPER · 색 블록** | **PiPER · 여러 모양, N개** | **실물 PiPER** |

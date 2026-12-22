@@ -31,11 +31,11 @@
 ## 11/02 00:25 — 사용자 "계속 진행해 정확도는 몇이야?"
 
 - **08:30 끼어들기 문제**: w11m + RC 일 2개 기본 **0/20** (일별 12/40, w10m RA 1/20). VLA 혼자 일 1개 기본 18/50·흔든 16/50.
-  w10m + RB(= RC − mocc) 많음 29/50 = RC 와 같음 (mocc 손해 아님). 기록상 B 지시로 바뀐 뒤 A 를 B 의 놓을 곳 쪽으로 가져가 옆(6~7cm)에 놓는 장면 (1000).
+  w10m + RB(= RC − mocc) 많음 29/50 = RC 와 같음 (mocc 손해 아님). 기록상 B 지시로 바뀐 뒤 A 를 B 의 놓을 곳 쪽으로 가져가 옆(6\~7cm)에 놓는 장면 (1000).
   CPU 따라가기 k2 1011 은 CPU 에서 성공 (A 를 가까운 제 판에 내려놓고 B) — 끼어들기는 매번 크게 다름.
   → DAgger 에 --stop-wrong-carry <cm> (world_dagger.StopWrongCarry/Guards): 지시한 물체가 아닌 것을 쥔 채 지시한 놓을 곳 cm 안 → 이어받기.
   run_world12m.sh 고침 (piper-w12m 다시 띄움, 아직 w11mc 끝을 기다림): x1/x2/x3 모두 --stop-wrong-carry 12, 깊이 2 × 100 먼저, 일 1개 × 120, 깊이 3 × 30.
-  CPU 시험 piper-dagcpu (scratchpad dagcpu_n.log, 29300~29301).
+  CPU 시험 piper-dagcpu (scratchpad dagcpu_n.log, 29300\~29301).
 - **06:20 w11m + RC 일 1개 세 설정 끝: 기본 42·흔든 40·많음 40 /50 = 122/150 (81%)** (w10m RC 101) — 짝 27:6 (p 0.0003), 판 105/117, 먼 판 18/20, 쌓기 19/33.
 - **06:05 w11m (쥔 물체 따라가기 입력 + w10m DAgger) + RC 첫 결과**: 기본 42/50 (84%, w10m 38). 흔든 33/40·많음 27/36 (중간).
   같은 장면 127: w11m 만 성공 20 / w10m 만 5 (부호 검정 p 0.004). 먼 판 15/17 (w10m 10/17), 쌓기 18/30 (10/30).
@@ -49,11 +49,11 @@
   끄기: systemctl --user stop piper-w11mc piper-w12m piper-abl1102 (자물쇠 outputs/piper/gpu_launch.lock 확인).
   일지 11/2 (LAB-1309 03_일지/2026-11-02.md) 올림.
 - 02:40 새로 찾은 것: **놓을 곳이 밑동에서 40cm 넘으면 성공률이 뚝** (RC 150장면: 판 40cm 안 80/97 vs 넘음 11/20, 쌓기 7/19 vs 3/14).
-  '목표 10cm 앞에서 폄' 세 장면 모두 손이 밑동 36~37cm 에서 멈춤 (목표 39~46cm), 많음 1047 CPU 따라가기도 쥐는 높이에서 손 36cm (물체 42cm).
-  시범 프로그램은 46cm 까지 손목 ~20° 로 닿음 → 팔 한계가 아니라 VLA 가 덜 뻗음 (까닭은 모름). 쥔 물체 따라가기 가설과 함께 w11m 에서 거리별로 볼 것.
+  '목표 10cm 앞에서 폄' 세 장면 모두 손이 밑동 36\~37cm 에서 멈춤 (목표 39\~46cm), 많음 1047 CPU 따라가기도 쥐는 높이에서 손 36cm (물체 42cm).
+  시범 프로그램은 46cm 까지 손목 \~20° 로 닿음 → 팔 한계가 아니라 VLA 가 덜 뻗음 (까닭은 모름). 쥔 물체 따라가기 가설과 함께 w11m 에서 거리별로 볼 것.
   VLA 혼자 (w10mM 72장면): 놓을 곳 40cm 안 19/57, 넘음 1/15. RA 58% vs 41%, RC 75% vs 41% — 새 다듬기는 가까운 곳만 올림.
   역기구학 (ik.ArmIK, z 0.96, 각도 −22°): 처음 손 방향(이미 42° 기움) 그대로 0.48m 까지 풀림 → 팔 한계 아님.
-  학습 데이터 손 자리: 반지름 0.40~0.50 이 장의 21% (드물지 않음), 상태 정규화 x 는 |z|>3 이 29% (예전 LIBERO 통계 그대로 — 바꾸지는 않음).
+  학습 데이터 손 자리: 반지름 0.40\~0.50 이 장의 21% (드물지 않음), 상태 정규화 x 는 |z|>3 이 29% (예전 LIBERO 통계 그대로 — 바꾸지는 않음).
   CPU 따라가기 trcpu_w10mrc_default_{1048,1047,1042}: 1048·1042 는 CPU 에서는 성공 (그때그때 다름), 1047 만 같은 실패.
 - 다듬기 부품 두 개 (기본 꺼짐): stk3 = 쌓을 물체 반경을 판과 같게 11.4cm (1021·1028: 10.4cm 앞에서 폄), gq2 = VLA 가 빈손으로 오므리는 중이면
   쥐는 자세 계산을 물체 고르는 거리(바닥 크기 반 + 5cm)까지 (많음 1047: 6~7cm 앞에서 오므림). 백업 outputs/piper/world_{refine_before_stk3,gplan_before_gq2}.py.
@@ -68,14 +68,14 @@
 - 새 유닛 piper-w11mb (run_world11m_b.sh, 로그 outputs/piper/world11mb.log): ⓐ 2판 나머지·3판 (00:22 끝) ⓑ w10m + RC 흔든(이어서)·많음
   → ③ w11m 학습 (자물쇠를 쥔 채, 3시간 20분쯤) → ④ RC 다듬기 12항목 (GPU 일꾼 셋). 끄기는 systemctl --user stop piper-w11mb 로만.
 - RC 기본 남은 실패 12 (VLA 몫): 물체와 놓을 곳을 맞게 고르면 32/32 성공. 실패 = 놓을 곳 대신 목표 물체를 집음 (1006·1043),
-  다른 물체 (1011·1018·1020), 쌓기에서 들고 가 목표 10~11cm 옆 책상에 내려놓음 (1021·1028)·끝까지 들고 있음 (1035),
-  3~7cm 앞에서 안 내려감 (1042·1047·1048), 육각기둥 넘어져 굴러감 (1004).
+  다른 물체 (1011·1018·1020), 쌓기에서 들고 가 목표 10\~11cm 옆 책상에 내려놓음 (1021·1028)·끝까지 들고 있음 (1035),
+  3\~7cm 앞에서 안 내려감 (1042·1047·1048), 육각기둥 넘어져 굴러감 (1004).
 - 따라가기 (GPU, outputs/media/trace/tr_w10mrc_default_{1006,1021,1028}, world_trace 에 VLA 위치 입력 wf 기록 추가):
   셋 다 VLA 가 지시한 물체를 쥐고 쌓을 목표 10~20cm 앞에서 멈춰 내려가 손을 폄. 위치 입력은 목표까지 9.6cm 로 맞음 (오차 1cm),
   손목 화면에 목표가 앞에 보임, 다듬기는 손대지 않음 (lock 없음) → VLA 몫 (가설: 쌓기 마무리 시범 부족).
 - 새 DAgger 옵션 --stop-release <cm> (world_dagger·_nested·_deep): VLA 가 지시한 물체를 쥔 채 놓을 곳에서 그 cm 밖에서 펴려는 스텝에
   '쥐고 멈춤'으로 바꾸고 시범 프로그램이 그 자리에서 이어받음 (HG-DAgger 처럼 실수 순간 끼어들기). 백업 outputs/piper/world_dagger*_before_stoprel.py.
-  시험: scratchpad dagtest (쌓기 100%, 29000~29005) — VLA 혼자면 3장면 모두 230~337스텝 동안 물체를 못 쥐어 멈춤이 안 걸림
+  시험: scratchpad dagtest (쌓기 100%, 29000\~29005) — VLA 혼자면 3장면 모두 230\~337스텝 동안 물체를 못 쥐어 멈춤이 안 걸림
   (옮기는 단계의 실수가 DAgger 데이터에 거의 안 담기는 까닭). → --refine <부품> 추가 (세 DAgger 모두): VLA 구간에 평가와 같은 다듬기를 켬
   (저장은 선생 구간만, world_dagger.Chain = 다듬기 → 멈춤). 시험 dagtest2: 29000·29001 은 VLA + 다듬기가 스스로 끝냄 (저장 없음).
 - dagtest2 (다듬기 켬, 쌓기 6장면): VLA + 다듬기가 끝냄 3, 실수 순간 멈춤 2 (29005 이어받아 성공 44스텝, 29004 선생이 놓기 실패 — 저장 안 함).
@@ -101,7 +101,7 @@
 ## 10/31 09:30 — 사용자 "오늘은 여기까지 하자"
 
 - 새로 띄우는 일은 멈춤. 저절로 도는 것 셋만 남김 (사용자가 끄라면: systemctl --user stop piper-w11m piper-rcguard2 piper-rc1031b piper-gpugate3c):
-  ① piper-w11m: ② 사진 특징·위치 입력 (08:55~) → ③ w11m 학습 15000스텝 (3시간 반, 13~14시쯤 끝) → ④ RC 다듬기로 일 1개 세 설정·혼자·일 2·3개 12항목.
+  ① piper-w11m: ② 사진 특징·위치 입력 (08:55\~) → ③ w11m 학습 15000스텝 (3시간 반, 13\~14시쯤 끝) → ④ RC 다듬기로 일 1개 세 설정·혼자·일 2·3개 12항목.
   ② piper-rcguard2: ④ 가 시작되면 w10m + RC 흔든·많음 평가를 piper-rc1031b 로 이어서 (outputs/world_w10mrcM_*).
   ③ piper-gpugate3c: GPU 작업 3개로 묶는 문지기 (④·RC 가 다 끝나면 끌 것).
 - 다시 시작하면: world11m.log 의 ③ 검증 손실·④ SUMMARY, outputs/world_w10mrcM_{random,many} 를 보고, w10m RC vs w11m RC 를 같은 장면 짝으로
@@ -123,8 +123,8 @@
 
 - 새 다듬기 RB (RA + stk,q2,gq) 기본 50장면: 31/50 (RA 28), 판 안 33 (29), 판 일 27/38 그대로, 쌓기 4/12 (1/12). RB 흔든·많음은 재지 않고
   RC (RB + mocc) 로 넘어감: piper-rc1031 (run_rc_1031.sh, GPU 하나씩 기본 → 흔든 → 많음, outputs/world_w10mrcM_*, 꺼지면 자물쇠 놓음).
-- mocc 확인 (CPU 따라가기 trcpu_w10mrc_random_1004): 다듬기 기억 오차 끝까지 0.1~0.2cm, gplan 이 물체 가운데 0.1cm 에서 쥠 (예전 1.3cm 비껴).
-  그 장면은 VLA 가 판 1.8cm 위를 지나쳐 19cm 에 놓아 실패 (VLA 몫). 기본 1026 CPU 따라가기도 같은 꼴 (손 10.5~12cm 앞에서 0.5 → 1.4cm 틀림).
+- mocc 확인 (CPU 따라가기 trcpu_w10mrc_random_1004): 다듬기 기억 오차 끝까지 0.1\~0.2cm, gplan 이 물체 가운데 0.1cm 에서 쥠 (예전 1.3cm 비껴).
+  그 장면은 VLA 가 판 1.8cm 위를 지나쳐 19cm 에 놓아 실패 (VLA 몫). 기본 1026 CPU 따라가기도 같은 꼴 (손 10.5\~12cm 앞에서 0.5 → 1.4cm 틀림).
 - piper-rcguard2 (run_rc_guard.sh): w11m ② 가 시작되면 (자물쇠 없이 GPU 를 꽉 씀, ③ 학습 7GB) piper-rc1031 을 멈추고, ④ 가 시작되면
   piper-rc1031b 로 이어서 띄움. ④ 다듬기는 RC 기본 결과를 보고 outputs/piper/ra_choice.txt 에 적을 것 (④ 시작 전에).
 - 4K GIF (piper-gif1031): 많음 1011 다시 돌리니 실패 → 많음 1017 → 기본 1015 순서로 시도 중.
@@ -157,11 +157,11 @@
 
 - stk (쌓기 놓을 곳 넓힘) 효과 있음: w10m 쌓기 33장면 2 → 7 (같은 장면 짝, outputs/world_w10mrasM_*/k1s.json). 아직 21%.
 - 따라가기 8장면 (outputs/media/trace/tr_w10mra_*, 정리 scratchpad motion/trace_sum.py) 에서 다듬기 탓 셋:
-  ① 쥔 것을 빈손으로 봄: '쥠' 판단이 손가락 1 값만 보고 상한 0.028 인데 쥔 물체가 0.0255~0.0273 (시범 프로그램이 가운데 쥘 때) →
+  ① 쥔 것을 빈손으로 봄: '쥠' 판단이 손가락 1 값만 보고 상한 0.028 인데 쥔 물체가 0.0255\~0.0273 (시범 프로그램이 가운데 쥘 때) →
      비껴 쥐거나 무거우면 넘어 빈손 → 놓기 다듬기 안 붙고, 빈손 쥐기 다듬기가 그리퍼를 열어 떨어뜨림 (기본 1001: 153스텝 중 111, 3번 떨굼).
      고침 "q2" (기본 꺼짐): 다듬기 안에서만 두 손가락 평균 − 3mm (상한 실제 0.031). 시범 + 가짜 손가락 값 시험: 0.031 까지 쥔 것 유지.
-  ② 쥐는 자세 계산(gplan)이 안 켜짐: 활짝 벌렸을 때만 켜는데 지연 9~12 에서 VLA 가 물체 위 1.6~4cm 에서 먼저 오므리며 내려감,
-     막대는 끝 쪽(가운데 3.4~4.3cm)을 노려 3cm 밖. 다듬기는 벌린 채 천천히 내리는 사이 VLA 는 쥐었다고 보고 빈손으로 떠남
+  ② 쥐는 자세 계산(gplan)이 안 켜짐: 활짝 벌렸을 때만 켜는데 지연 9\~12 에서 VLA 가 물체 위 1.6\~4cm 에서 먼저 오므리며 내려감,
+     막대는 끝 쪽(가운데 3.4\~4.3cm)을 노려 3cm 밖. 다듬기는 벌린 채 천천히 내리는 사이 VLA 는 쥐었다고 보고 빈손으로 떠남
      (기본 1005·1026, 흔든 1004). 고침 "gq" (기본 꺼짐): 오므리는 중에도 (빈손으로 다 닫히기 전) 켜고, 거리는 바닥 반지름 − 1cm (막대 3.9cm).
   ③ 흔든 1014: 다듬기 기억 속 청록 원기둥이 실제와 27cm (조명 탓 다른 덩어리) → 쥔 것을 끝내 못 알아봄. 아직 안 고침.
   VLA 탓: 흔든 1017 검은 정육면체로 못 감 (떠돎), 흔든 1019 판 14.5cm 앞에서 폄 (들고 가며 그리퍼 명령이 한 스텝씩 열고 닫기 오감).
@@ -185,8 +185,8 @@
 
 - w10m + 다듬기 새 기준 일 1개 중간 (같은 장면 104개, w9 + 다듬기와 짝): 3cm 52 vs 50, 판 안 56 vs 52, 쌓기 3/26 vs 0/26.
   실패 꼴이 바뀜: w9 는 '지시한 물체를 안 쥠' 52/77, w10m 은 '쥐었지만 엉뚱한 곳' 26/52 + '6cm 안 3cm 밖' 10.
-  판 일 지시문 틀별 (w10m): put 10/14, place 10/11, move…onto 23/33, pick up…and put it on 4/10, set…down on 11/20. 위치 입력 오차는 0.1~2.7cm 로 작다.
-  지연(6~12)·속도·손가락 마찰별로는 뚜렷한 줄이 없음 (w9 150장면도 들쭉날쭉).
+  판 일 지시문 틀별 (w10m): put 10/14, place 10/11, move…onto 23/33, pick up…and put it on 4/10, set…down on 11/20. 위치 입력 오차는 0.1\~2.7cm 로 작다.
+  지연(6\~12)·속도·손가락 마찰별로는 뚜렷한 줄이 없음 (w9 150장면도 들쭉날쭉).
 - 쌓기 실패 26개 중 8개: 지시한 물체 옆 2.5~8.5cm 에서 펴는데 다듬기 쌓기 반경이 2cm 라 못 알아봄 → world_refine 에 "stk" (기본 꺼짐) 추가
   (쌓을 물체도 판처럼 바닥 반지름 + 5cm, 든 물체 바닥이 그 윗면 1.5cm 아래보다 높을 때만, pfine 에서 낮으면 먼저 듦). 백업 outputs/piper/world_refine_before_stk.py.
 - 지시한 물체 3cm 안까지 가고 600스텝 동안 안 쥔 장면 11/105 — 원인 모름 → piper_sim/world_trace.py (스텝마다 손·VLA 그리퍼·다듬기 상태 + 960×540 영상).
@@ -224,8 +224,8 @@
 - world_dagger_nested·world_dagger_deep 에 --ret-p (B 를 마친 뒤 그 비율만큼 VLA 가 돌아오기를 먼저 T2 스텝 해 보고 시범이 이어받음, 기록)
   + 돌아오다 다른 물체를 쥐었으면 내려놓기. 백업 outputs/piper/world_dagger_nested_before_ret.py, world_dagger_deep_before_ret.py. 역시 GPU 로 아직 안 돌림.
 - 22:37 piper-co11 (run_collect_w11.sh): ④ 시작 10분 뒤 시범 세 설정 × 80 (24000~, PIPER_STACK_P=0.5) → data/world_motion2_*.
-- 22:45 piper-w11m (run_world11m.sh, 기록 outputs/piper/world11m.log): ④ 시작 15분 뒤부터 w10m 으로 DAgger (일 1개 --fix-wrong 21000~ ×100,
-  깊이 2 --ret-p 0.6 22000~ ×60, 깊이 3 23000~ ×20 — 세 설정, w10m 평가와 자물쇠를 나눔) → co11 기다림 → w10m 파이프라인 '끝' 뒤 ② → ③ w11m (w10m 에서 15000,
+- 22:45 piper-w11m (run_world11m.sh, 기록 outputs/piper/world11m.log): ④ 시작 15분 뒤부터 w10m 으로 DAgger (일 1개 --fix-wrong 21000\~ ×100,
+  깊이 2 --ret-p 0.6 22000\~ ×60, 깊이 3 23000\~ ×20 — 세 설정, w10m 평가와 자물쇠를 나눔) → co11 기다림 → w10m 파이프라인 '끝' 뒤 ② → ③ w11m (w10m 에서 15000,
   train_override obj_frac 0.15) → ④ (다듬기는 outputs/piper/ra_choice.txt 가 있으면 그 내용 — amb 비교 뒤 써 둘 것). claim 폴더 outputs/piper/claim_w11m.
   w10m 이 w9 보다 나쁘면: systemctl --user stop piper-w11m → claim_w11m 지우고 CD=outputs/piper_w9_model/merged 로 다시.
   첫 DAgger 항목 로그 (outputs/piper/w11m_d1_*.log) 에서 '예외' 가 줄줄이 나오면 바로 멈추고 고칠 것.
@@ -237,8 +237,8 @@
   (골라 줌: 끼어드는 때·일 종류·지시문·지연·속도 + '더 좋은 게 있으면 추가'), '지금 하드코딩으로 하는건가?', '동작 하나당 몇 스텝?' (시범 단계표 답함, VLA 는 재는 중).
 - 고친 것 (백업 outputs/piper/*_before_npads.py, *_before_motion.py, world_refine_before_pfine2.py, fastinfer_before_lru.py, worlds/*_before_motion.json):
   · world.pick_n_pads: 판 개수 = 설정 n_pads 범위 (일 개수 이상). world_eval --n-pads 로 예전처럼 고정 가능. DAgger 셋도 설정에서.
-  · 설정 motion (세 설정 모두 켬): switch.phase_p (reach 0.2·grasp 0.2·carry 0.4·place 0.2, 값 범위 reach_cm 3~10·grasp_steps 1~10·carry_steps 20~80·place_cm 3~8, fallback),
-    task_p (쌓기 25%), latency_steps 6~12, speed 0.8~1.2, action_noise [0.015, 0.0075], friction 0.6~1.4, grip_friction 0.6~1.0, mass 0.5~2.0.
+  · 설정 motion (세 설정 모두 켬): switch.phase_p (reach 0.2·grasp 0.2·carry 0.4·place 0.2, 값 범위 reach_cm 3\~10·grasp_steps 1\~10·carry_steps 20\~80·place_cm 3\~8, fallback),
+    task_p (쌓기 25%), latency_steps 6\~12, speed 0.8\~1.2, action_noise [0.015, 0.0075], friction 0.6\~1.4, grip_friction 0.6\~1.0, mass 0.5\~2.0.
     instruction 틀: 판 5개·쌓기 4개 (첫 틀 = 예전). PIPER_MOTION=0 이면 모두 끔 (예전 장면 그대로 — 단계 측정에서 확인 중).
   · world: templates/instruction(rng)/rephrase/motion/sample_motion/vary_physics(place 안에서). chain 이 task_p·틀을 씀.
   · world_eval: make_trigger (네 가지 때), fallback (때가 안 오면 끝난 뒤 다음 지시), 장면마다 지연, release_wait 에도 다듬기 (--no-release-refine 로 예전),
@@ -260,7 +260,7 @@
 - 14:32 새 기준 w9 혼자 기본 9/50 (18%, 판 안 15) — 같은 장면 다 켬 27/50 (다듬기만 성공 20, 혼자만 2). 판 일 익숙한 꼴: 혼자 4/13 → 다 켬 13/13.
   동작 변수(지연·속도·잡음·마찰)는 VLA 혼자에게 크게 불리하고 다듬기가 거의 다 메움 (논문: 보조의 몫). 흔든 다 켬 24/50, 익숙한 꼴 13/13, 쌓기 0/12.
 - 13:18 새 기준 w9 + 다 켬 기본 50장면 27/50 (54%, 판 안 28): 쌓기 0/12 (모두 지시한 물체를 안 쥠), 판 일 27/38 (71%).
-  판 일만: 지시문 put/place 꼴 13/13, move 9/13, set…down 3/7, pick up…and put 2/5 · 지연 11~12 59% (6~10 81%) · 속도 1.07~ 62% · 손가락 마찰 낮음 64%.
+  판 일만: 지시문 put/place 꼴 13/13, move 9/13, set…down 3/7, pick up…and put 2/5 · 지연 11\~12 59% (6\~10 81%) · 속도 1.07\~ 62% · 손가락 마찰 낮음 64%.
   분석 스크립트: scratchpad/motion/by_var.py, fail_kind.py.
 - 12:35 새 기준 w9 + 다 켬 기본 19장면 10/19: 쌓기 0/4 (VLA 가 지시한 물체를 아예 안 쥠 — 쌓기·새 지시문 꼴을 못 배움), 판 10/15.
   → train_lora --obj-frac (balance 와 함께 쌓기 일 몫), outputs/train_override.json 에 piper_w10m_model: obj_frac 0.15 (파이프라인은 그대로, 학습 때 덮어씀).
@@ -280,7 +280,7 @@
 - 15:34 새 기준 w9 + 다 켬 일 1개 세 설정 끝: 73/150 (49%) — 기본 27·흔든 24·많음 22 /50. 판 일 익숙한 꼴 34/38 (89%), 낯선 꼴 39/79 (49%), 쌓기 0/33.
   많음 익숙한 꼴 실패 4 중 3 은 다른 물체를 쥠 (같은 모양 다른 색 둘) — VLA 의 물체 고르기. 판 N개 DAgger 깊이 2: 기본 42/60, 흔든 43/60.
 - 15:10 시범 수집 6줄 끝 (300장면 278 성공, 883구간, 쌓기 148구간). 쌓기를 더: piper-costack-default/-many (PIPER_STACK_P=0.7 → 실제 쌓기 42%,
-  seeds 20600~20649 / 20800~20849, 같은 data/world_motion_* 폴더에 — 파이프라인 ② 가 그대로 특징 계산). world.motion() 에 PIPER_STACK_P 덮어쓰기 추가.
+  seeds 20600\~20649 / 20800\~20849, 같은 data/world_motion_* 폴더에 — 파이프라인 ② 가 그대로 특징 계산). world.motion() 에 PIPER_STACK_P 덮어쓰기 추가.
 - 14:57 GPU 문지기를 piper-gpugate2 로 다시 띄움: python 만 센다 (RustDesk 원격 접속이 GPU 계산 프로세스로 잡혀 python 2개만 돌았음).
   GIF world_w9ra_s1024 (4K, 성공) 일지에 넣음 (0f48f6a).
 - 12:04 piper-gpugate (run_gpu_gate.sh): 시범 수집(world_collect)이 도는 동안 GPU 작업이 3개 이상이면 GPU 자물쇠를 대신 쥠 → 3개까지. 수집이 끝나면 스스로 끝.
@@ -295,8 +295,8 @@
   piper-idlera (run_idle_ra.sh: w8 + 다듬기 다 켬 일 1개 물체 많음→기본→흔든 → outputs/world_w8ra_*, 같은 조건에 끔, 다시 띄우면 이어서),
   piper-w9side (run_w9_side.sh: w9 일 1개 평가 단계 동안만 w9ra, 일 2개 단계로 넘어가면 끄고 그만),
   piper-w10wait (run_w10_wait.sh: piper-w9·piper-w9side 가 끝나면 run_world10.sh 를 piper-w10 유닛으로).
-- run_world10.sh: ⓪ w9r 과 w8rm 중 나은 모델 C, w9ra 남은 장면 3 + 깊이 3 DAgger 기본 (15000~15039) ① 끼어들기 DAgger 깊이 2 세 설정 × 120 (14000~, data/world_daggerN2_*)
-  → 깊이 3 흔든·많음 (15100~, 15200~, data/world_daggerK3_*) ② 사진 특징·wfeat2sc·wfeat3sc ③ w10 학습 (C 에서 15000, + 새 DAgger)
+- run_world10.sh: ⓪ w9r 과 w8rm 중 나은 모델 C, w9ra 남은 장면 3 + 깊이 3 DAgger 기본 (15000\~15039) ① 끼어들기 DAgger 깊이 2 세 설정 × 120 (14000\~, data/world_daggerN2_*)
+  → 깊이 3 흔든·많음 (15100\~, 15200\~, data/world_daggerK3_*) ② 사진 특징·wfeat2sc·wfeat3sc ③ w10 학습 (C 에서 15000, + 새 DAgger)
   ④ w10 + 다 켬 일 1개 150, 예전 다듬기·혼자 150, 다 켬 일 2개·3개 20×3. GPU 는 DAgger·끼어들기 평가 3개까지 (2.9GB씩).
 
 ## 10/30 00:45
@@ -324,15 +324,15 @@
 
 ## 10/29 23:20
 
-- 돌고 있는 것: `piper-w9` (② 위치 입력 다시 계산 — dagger3~N 남음, 00:30쯤 끝 → wfeat3sc → w9 학습 ~3시간 → w9 평가),
+- 돌고 있는 것: `piper-w9` (② 위치 입력 다시 계산 — dagger3\~N 남음, 00:30쯤 끝 → wfeat3sc → w9 학습 \~3시간 → w9 평가),
   `piper-idle9d` (run_idle_w9.sh: w8rmg = w8 + gplan 기본·물체 많음, diag_bar/diag_place 추적, 깊이 3 DAgger 시험 — '[②] 끝' 이면 스스로 끔),
   `piper-idlefs` (run_idle_fs.sh: w8 + grasp,place,fmask,settle 일 1개 기본→흔든→많음 → outputs/world_w8rfs_*, 같은 조건에 스스로 끔. 다시 띄우면 이어서).
   끄기는 PID 나 systemctl --user stop 만.
 - **막대 못 쥠 원인 (diag_bar 추적, 손목 사진 scratchpad/yawt/diag_wrist.py → yawt/wrist_*)**:
   ① 검은 막대가 손목 사진에서 검은 그리퍼 손가락과 한 덩어리 → 손목 맞추기가 −90° 로 읽고 반대로 돌리며 내려가기를 막음 (기본 1004)
-  ② VLA 가 쥐는 높이(0.8cm)·방향 0.8° 로 내려와 오므리며 같은 스텝에 손을 듦 → 그리퍼(다 닫히는 데 5~6스텝)가 허공에서 닫힘 (기본 1024).
+  ② VLA 가 쥐는 높이(0.8cm)·방향 0.8° 로 내려와 오므리며 같은 스텝에 손을 듦 → 그리퍼(다 닫히는 데 5\~6스텝)가 허공에서 닫힘 (기본 1024).
      grasp_assist._descend 의 ⑩' (close=False 일 때 VLA 가 오므리면 dmode 끄고 VLA 동작 그대로) 탓
-  ③ 다듬기 기억 자리가 3.3~4.3cm 틀림 (위 카메라가 팔에 가려 덜 보일 때 잰 값, 손 8cm 안이면 안 고침) → 엉뚱한 곳에 맞춤 (기본 1022·1024, 흔든 1015·1022)
+  ③ 다듬기 기억 자리가 3.3\~4.3cm 틀림 (위 카메라가 팔에 가려 덜 보일 때 잰 값, 손 8cm 안이면 안 고침) → 엉뚱한 곳에 맞춤 (기본 1022·1024, 흔든 1015·1022)
   ④ VLA 가 옆으로 미는데 다듬기가 맞추기·오므림 미루기로 버팀 → 1cm 어긋난 채 교착, VLA 가 포기 (기본 1036)
   ⑤ 다듬기가 붙으면 못 쥠: 150장면 중 혼자는 20스텝+ 쥐었는데 다듬기는 0 인 장면 10, 반대 18 (scratchpad 계산)
 - **새 다듬기 부품 (기본 꺼짐, w9 평가 영향 없음, 백업 outputs/piper/{world_detect,world_assist,world_refine}_before_fingermask.py)**:
@@ -413,34 +413,34 @@
 - **끼어들기 DAgger piper_sim/world_dagger_nested.py (18시)**: 일 2개, VLA 가 A 를 30스텝 쥐면 B 지시 (못 쥐면 시범 프로그램이 쥐어 옮기는 도중까지, 기록 안 함) → VLA 가 B 지시로 0~300스텝 → 시범 프로그램이 A 를 들고 있으면 가까운 빈 자리에 내려놓기 → B → A 지시로 돌아가 A. 선생 구간만 지시문별 N{seed}_t{T}_s{i}.npz. 시험 3장면 2 성공
 - `piper-w8` (run_world8.sh, log outputs/piper/world8.log): piper-w7 끝나면 끼어들기 DAgger (w7, 세 설정 × 200, 11000~11599, data/world_daggerN_{cfg}) ‖ w7r 일 2개 default 20 → wfeat2s·wfeat3s·사진 특징 → w8 학습 (w7 에서 15000) → w8 일 1개 혼자·다듬기 50, 일 2개 다듬기 20 (세 설정). 내일 아침
 - 일지 10/28 push (6b8d805): 그림 outputs/media/world_w6_progress.png (scratchpad fig_w6.py), 4K outputs/media/world_w6r_s1020.{mp4,gif} (default 물체 8개, 개입 9/239)
-- `piper-w7` (run_world7.sh, log outputs/piper/world7.log, 11:50): DAgger 5차 (w6, 세 설정 × 200, 10350~10949, data/world_dagger5_{cfg}) → 사진 특징 ‖ wfeat2s → wfeat3s → w7 학습 (w6 에서 15000) → 혼자·다듬기 50장면 → 표. 밤 9~10시 끝 예상
+- `piper-w7` (run_world7.sh, log outputs/piper/world7.log, 11:50): DAgger 5차 (w6, 세 설정 × 200, 10350\~10949, data/world_dagger5_{cfg}) → 사진 특징 ‖ wfeat2s → wfeat3s → w7 학습 (w6 에서 15000) → 혼자·다듬기 50장면 → 표. 밤 9\~10시 끝 예상
 
 ## 10/27 22:00 (가장 최신, 이것부터)
 - **w5 (w4 에서 15000, wfeat3 가까이 보기, val 0.0944)**: 혼자 default 12/50 · random 5/50 · many 10/50 = 27/150 (18%, 13~25%; w4 20/150). 다듬기 29/50 (58%, 개입 18.4%) · 19/50 (38%, 14.2%) · 22/50 (44%, 26.8%) = **70/150 (47%)** (w4r 64/150). 차이는 우연 범위. 표 outputs/piper/world5.log 끝
-- 놓기 분석 (w5, 판 20cm 안에 놓은 82개): 놓은 손이 판에서 로봇 쪽으로 평균 3.1cm (사분 −7~+1.7cm) — 한쪽 치우침보다 흩어짐. 판 기억 오차 0~0.7cm (입력은 맞음)
+- 놓기 분석 (w5, 판 20cm 안에 놓은 82개): 놓은 손이 판에서 로봇 쪽으로 평균 3.1cm (사분 −7\~+1.7cm) — 한쪽 치우침보다 흩어짐. 판 기억 오차 0\~0.7cm (입력은 맞음)
 - **w5r 실패 나누기**: many 못 쥔 17장면 중 11장면은 손이 물체에 가장 가까울 때 옮길 물체 기억이 17~57cm 틀림 (다른 물체 쥠 11). 첫 사진에서는 VLA 길 찾기가 13/14 맞음 (scratchpad vladet/diag.py; 1028 만 분홍 막대 → 분홍 정육면체). → 팔이 가리면 world_detect 의 지시문 물체 fallback (짝을 못 얻으면 남은/쓴 덩어리 중 그 이름 점수 가장 좋은 것) 이 같은 색 다른 모양을 고르고, 손에서 10cm 밖이라 world_feat 기억을 덮어씀
 - **고침 시험 중 (21:55)**: world_detect.detect 가 fallback 으로 채운 이름을 self.fallback 에 남김 (동작 같음), world_feat.SURE (환경 변수 PIPER_WF_SURE=1) 이면 fallback 찾기는 이미 있는 기억을 덮지 않음. 기본은 꺼짐 (학습 데이터와 같은 길). 백업 outputs/piper/{world_detect_before_fallbackflag,world_feat_before_sure}.py. `piper-sure`: w5 혼자 many 실패 10장면 (outputs/world_w5sure_many_t)
 - `piper-d4` DAgger 4차: default 200 끝 (이어받아 성공 139, VLA 가 혼자 끝냄 21), random 끝 (149, 12), many 진행 중
-- **SURE 시험 결과 (w5 혼자, many 실패 10장면)**: 손이 가장 가까울 때 옮길 물체 기억 오차 16~72cm → 9/10 이 0.1~2.5cm, 다른 물체 쥠 0. 쥔 장면 0 → 4, 성공 0 (어려운 장면들). → SURE 를 학습 데이터에도: WorldFeat(sure=), world_feat_cache --sure (*.wfeat2s / *.wfeat3s), train_lora --feat wfeat3s → worldfeat_sure 표시 → Runner 가 sure 로 (없으면 PIPER_WF_SURE). 백업 outputs/piper/{train_lora,switch_experiment,world_feat_cache}_before_sure.py. many 시범 49개 표본: 옮길 물체 기억이 3cm 넘게 달라지는 프레임 쥐기 전 13%, 쥔 뒤 38% (쥔 뒤에는 옛 길이 다른 물체를, SURE 는 집기 전 자리를 기억)
+- **SURE 시험 결과 (w5 혼자, many 실패 10장면)**: 손이 가장 가까울 때 옮길 물체 기억 오차 16\~72cm → 9/10 이 0.1\~2.5cm, 다른 물체 쥠 0. 쥔 장면 0 → 4, 성공 0 (어려운 장면들). → SURE 를 학습 데이터에도: WorldFeat(sure=), world_feat_cache --sure (*.wfeat2s / *.wfeat3s), train_lora --feat wfeat3s → worldfeat_sure 표시 → Runner 가 sure 로 (없으면 PIPER_WF_SURE). 백업 outputs/piper/{train_lora,switch_experiment,world_feat_cache}_before_sure.py. many 시범 49개 표본: 옮길 물체 기억이 3cm 넘게 달라지는 프레임 쥐기 전 13%, 쥔 뒤 38% (쥔 뒤에는 옛 길이 다른 물체를, SURE 는 집기 전 자리를 기억)
 - `piper-w6` (run_world6.sh, log outputs/piper/world6.log, MemoryMax 24G): ① w5 + SURE 혼자 50장면 (outputs/world_w5s_{cfg}) → piper-d4 끝나면 다듬기 (world_w5sr_{cfg}) ‖ 학습 데이터 wfeat2s (CPU 3줄, nice) ② d4 끝나면 d4 wfeat2s ③ wfeat3s ④ w6 학습 (w5 에서 15000, wfeat3s, + d4) ⑤ w6 혼자·다듬기 50장면 ⑥ 표. 아침 8~9시쯤 끝 예상
 
 ## 10/27 17:50
-- **빼보기 (w4, default 50장면, outputs/world_w4{rg,rp,a}_default)**: 혼자 8/50 (16%) · 다듬기 쥐기만 10/50 (20%, 11~33%, 개입 17.1%) · **놓기만 17/50 (34%, 22~48%, 개입 1.0%)** · 쥐기+놓기 27/50 (54%, 40~67%, 16.8%) · 예전 보조 (지시문 읽음) 24/50 (48%, 35~61%, **55.9%**). → 놓기 다듬기는 동작 1% 만 바꿔 두 배, 다듬기가 예전 보조보다 개입 1/3 로 같거나 높음
+- **빼보기 (w4, default 50장면, outputs/world_w4{rg,rp,a}_default)**: 혼자 8/50 (16%) · 다듬기 쥐기만 10/50 (20%, 11\~33%, 개입 17.1%) · **놓기만 17/50 (34%, 22\~48%, 개입 1.0%)** · 쥐기+놓기 27/50 (54%, 40\~67%, 16.8%) · 예전 보조 (지시문 읽음) 24/50 (48%, 35\~61%, **55.9%**). → 놓기 다듬기는 동작 1% 만 바꿔 두 배, 다듬기가 예전 보조보다 개입 1/3 로 같거나 높음
 - w5 학습 14000스텝 (val 5k 0.0961, 10k 0.0973) → 18:30쯤 평가
-- `piper-d4` (run_world_d4.sh, log outputs/piper/world_d4.log, MemoryMax 10G): w5 평가가 시작되면 DAgger 4차 1줄 (w5, --t 80 450, default 9750~9949 → random 9950~10149 → many 10150~10349, data/world_dagger4_{cfg}) → wfeat2 → wfeat3 → piper-w5 끝난 뒤 사진 특징. 다음 학습 (w6) 은 w5 성적 보고 정하기
+- `piper-d4` (run_world_d4.sh, log outputs/piper/world_d4.log, MemoryMax 10G): w5 평가가 시작되면 DAgger 4차 1줄 (w5, --t 80 450, default 9750\~9949 → random 9950\~10149 → many 10150\~10349, data/world_dagger4_{cfg}) → wfeat2 → wfeat3 → piper-w5 끝난 뒤 사진 특징. 다음 학습 (w6) 은 w5 성적 보고 정하기
 
 ## 10/27 14:00
-- **w4 + 다듬기 50장면 (outputs/world_w4r_{cfg})**: default 27/50 (54%, 40~67%, 판 안 29, 개입 16.8%) · random 16/50 (32%, 21~46%, 18, 13.5%) · many 21/50 (42%, 29~56%, 22, 18.6%) = **64/150 (43%, 35~51%)**. 혼자 20/150. 실패: 쥐었지만 못 놓음 49 (그중 34개는 끝 자리가 판에서 20cm 넘음 — VLA 가 판 아닌 곳에 놓거나 들고 끝남, 대부분 first_dest None), 다가갔지만 못 쥠 24
+- **w4 + 다듬기 50장면 (outputs/world_w4r_{cfg})**: default 27/50 (54%, 40\~67%, 판 안 29, 개입 16.8%) · random 16/50 (32%, 21\~46%, 18, 13.5%) · many 21/50 (42%, 29\~56%, 22, 18.6%) = **64/150 (43%, 35\~51%)**. 혼자 20/150. 실패: 쥐었지만 못 놓음 49 (그중 34개는 끝 자리가 판에서 20cm 넘음 — VLA 가 판 아닌 곳에 놓거나 들고 끝남, 대부분 first_dest None), 다가갔지만 못 쥠 24
 - 그림 outputs/media/world_w4_refine.png (scratchpad fig_w4.py), 4K outputs/media/world_w4r_s1046.{mp4,gif} (default 빨간 막대, 개입 32/320). **일지 10/27 3·4절 push (caef0ed)**
 - `piper-w5` 학습 13:44 시작 (학습 9878 / 검증 1097 구간, 3판 칸 [11:15] 통계 std 0.80~0.88). 17시쯤 끝 → 50장면 혼자·다듬기
 - `piper-w4abl` (run_w4_ablation.sh, log outputs/piper/w4_ablation.log, 평가 1줄씩 — 학습과 GPU 나눔): w4 default 50장면 다듬기 쥐기만 (world_w4rg_default) → 놓기만 (world_w4rp_default) → 예전 보조 (world_w4a_default) → 표
 
 ## 10/27 12:20
-- **w4 (w3 에서 15000, DAgger d3 583구간 더함, val 0.0950) 일 1개 단독 50장면 (1000~1049)**: default 8/50 (16%, 95% 8~29%, 판 안 9) · random 5/50 (10%, 4~21%, 판 안 9) · many 7/50 (14%, 7~26%, 판 안 13) = 20/150 (13%, 9~20%). 같은 20장면 (1000~1019) 은 w3 와 똑같음 (2·2·1)
+- **w4 (w3 에서 15000, DAgger d3 583구간 더함, val 0.0950) 일 1개 단독 50장면 (1000\~1049)**: default 8/50 (16%, 95% 8\~29%, 판 안 9) · random 5/50 (10%, 4\~21%, 판 안 9) · many 7/50 (14%, 7\~26%, 판 안 13) = 20/150 (13%, 9\~20%). 같은 20장면 (1000\~1019) 은 w3 와 똑같음 (2·2·1)
 - 실패 나누기 (world_fail): 쥐었지만 못 놓음 54·60·54%, 다가갔지만 못 쥠 16·20·18%. **지시한 물체를 쥠 42·40·40/50 (w3 random 10/20 → w4 random 17/20)** — 이제 쥐기는 되고 놓기가 문제. 쥐고 실패한 것의 끝 거리 중앙 8.1·11.9·20.5cm, 15cm 넘음 13·17·17 (다른 판에 놓았는지 아직 모름)
 - **world_eval 기록 추가 (12:10, 백업 outputs/piper/world_eval_before_release.py)**: 일마다 end_pad·end_pad_cm (끝난 물체에서 가장 가까운 판), release (그 물체를 놓은 손 xy, 5개까지), release_pad (놓은 자리에서 가장 가까운 판·거리). 동작은 그대로. 시험 1003: 놓은 손은 판 6.3cm, 물체는 2.7cm (손목 기울여 쥐어 손-물체 xy 가 다름)
 - `piper-w4rel` (12:15): w4 단독 many 1000~1019 다시 (새 기록으로, outputs/world_w4rel_many) — 놓기 실패가 판 고르기인지 마지막 몇 cm 인지
-- **w4rel many 1000~1019 (새 기록)**: 1/20, 판 안 4. 쥐고 놓은 12장면 중 맞는 판 쪽으로 가서 판 가운데에서 3~14cm 에서 폄이 대부분. 놓을 때 VLA 의 놓을 판 위치 입력(기억) 오차 0.1·2.1cm (1001·1002) → 위치 입력은 맞고 VLA 가 마지막 몇 cm 를 못 맞춤. world_eval 에 feat_err_cm (obj: 쥐기 전 손이 가장 가까울 때 물체 기억 오차, dest: 놓을 때 판 기억 오차, dest_end), dest_xy·obj_xy 도 남김
+- **w4rel many 1000\~1019 (새 기록)**: 1/20, 판 안 4. 쥐고 놓은 12장면 중 맞는 판 쪽으로 가서 판 가운데에서 3\~14cm 에서 폄이 대부분. 놓을 때 VLA 의 놓을 판 위치 입력(기억) 오차 0.1·2.1cm (1001·1002) → 위치 입력은 맞고 VLA 가 마지막 몇 cm 를 못 맞춤. world_eval 에 feat_err_cm (obj: 쥐기 전 손이 가장 가까울 때 물체 기억 오차, dest: 놓을 때 판 기억 오차, dest_end), dest_xy·obj_xy 도 남김
 - **위치 입력 3판 (12:40, 백업 outputs/piper/{world_feat,train_lora,switch_experiment,world_feat_cache}_before_v3.py)**: world_feat.derive_v3 — [11:15] = tanh((옮길 물체·놓을 곳 − 손) / 판 크기 절반 0.045). [0:4] 는 ±60cm 라 정규화하면 1cm ≈ 표준편차 0.05 → 가까이 보기 칸. 사진 없이 2판에서 바로 (world_feat_cache --version 3 --from-v2, 10975 파일 10초). train_lora --feat wfeat3 → worldfeat_v2·worldfeat_v3 표시 → Runner WorldFeat(version=3). w4 state_proj 의 [11:15] 열은 0 (시작 때 그대로), state_suffix_proj 는 0 아님 (작은 흔들림)
 - `piper-w5` (run_world5.sh, log outputs/piper/world5.log, MemoryMax 24G): piper-w4 끝나면 w5 학습 (w4 에서 15000, wfeat3, 데이터 w4 와 같음 — 3판 효과만) → 일 1개 단독·다듬기 50장면 (outputs/world_w5_{cfg}, world_w5r_{cfg}) → 표 (w4, w4r, w5, w5r)
 - `piper-w4` ⑥ 다듬기 50장면 진행 중 (outputs/world_w4r_{cfg}; 12:35 default 11/23, random 4/15, many 4/15) → world_table (w3, w3r2, w4, w4r)
@@ -454,7 +454,7 @@
 - 4K: outputs/media/world_w3r_many_s1006.{mp4,gif} (w3 + 새 다듬기, many 물체 13개, 개입 9/145). 일지 10/27 push (fe97f35), 그림 outputs/media/world_w3_refine_fix.png
 - **보조 기억 가림 고침 (09:30, world_assist._update, 백업 outputs/piper/world_assist_before_occl.py)**: 손 가까이에서 팔에 일부 가린 덩어리는 가운데가 틀어져 기억이 1.7~4cm 틀림 (random 1011 쥐기 실패). 이 장면에서 그 물체가 가장 크게 보인 픽셀 수의 85% 보다 작고 손 10cm 안이면 fresh·기억에 안 씀. 1011 쥠 (0 → 74스텝), default 5장면 3/5 (전과 같음). 예전 보조·다듬기 둘 다 적용 → **w4 평가부터 이 판**
 - w4 학습 07:33 시작 (w3 에서 15000, DAgger d3 583구간 더함) → 50장면 평가
-- `piper-w4` (run_world4.sh, log outputs/piper/world4.log): piper-w3 (일 2개 단독 평가 중) 끝나면 w3 + 고친 다듬기 일 1개 다시 (outputs/world_w3r2_{cfg}) → DAgger d3 (w3, 9000~9749) → wfeat2·사진 특징 → w4 학습 (w3 에서 15000) → 일 1개 단독·다듬기 50장면 (1000~1049)
+- `piper-w4` (run_world4.sh, log outputs/piper/world4.log): piper-w3 (일 2개 단독 평가 중) 끝나면 w3 + 고친 다듬기 일 1개 다시 (outputs/world_w3r2_{cfg}) → DAgger d3 (w3, 9000\~9749) → wfeat2·사진 특징 → w4 학습 (w3 에서 15000) → 일 1개 단독·다듬기 50장면 (1000\~1049)
 
 ## 10/26 15:00
 - **w2 일 1개 (장면 1000~1019), piper_sim/world_table.py 로 표**: 기본 단독 1/20 · 예전 보조 6/20 · **다듬기 7/20 (개입 9.9%)** · 다듬기 쥐기만 2/20 · 놓기만 3/20 / 흔든 환경 단독 0 · 예전 보조 2/20 (개입 61.5%) · 다듬기 3/20 (5.3%) / 물체 많음 단독 0 · 예전 보조 2/20 (66.4%) · 다듬기 1/20 (13.9%). 지시한 물체를 쥠: 다듬기 16·12·12/20, 예전 보조 10·10·5/20. 막대는 다 0
@@ -468,15 +468,15 @@
 - **w2 학습 끝 (08:12)**: outputs/piper_w2_model/merged, val 0.1003 (5k) → 0.0933 → 0.0892 → 0.0917 → 0.0866 → 0.0853 (30k). 데이터 학습 8794 / 검증 977 구간 (default_t + random + many + DAgger d1 290 + r1 274)
 - piper-world2p 가 평가 4줄에서 08:17 **OOM (단위 MemoryMax 10G)** → 평가만 `piper-w2eval` (run_world2_eval.sh, MemoryMax 22G, log outputs/piper/world2_eval.log) 로 다시. 세 설정 × k=1~4 × (단독, + 보조) → outputs/world_w2_{cfg}, outputs/world_w2a_{cfg}, 성적표 outputs/piper/world_board_w2_{alone,assist}_{cfg}.md
 
-- **w2 단독 default (10:00)**: k=1 1/20 (판 안 3/20), k=2~4 0/20 (일별 1/40, 3/60, 2/80). 실패 나누기 200개: 쥐었지만 못 놓음 66, 다가갔지만 못 쥠 38, 다가가지도 못함 7 (w1b 는 다가가지도 못함이 대부분 → 이제 놓기가 문제). k=1: 20/20 손이 3.5cm 안, 15/20 쥠, 쥔 것의 끝 거리 0.5~17cm
-- **w2 + 예전 보조 default**: k=1 6/20 (30%, 판 안 6), k=2 1/11·k=3 0/6·k=4 0/10 (멈춤). 단독 random k=1~4 0 (판 안 2/20), many k=1~4 0 (판 안 1/20). 성공 6장면은 원기둥·삼각기둥, 막대는 단독·보조 모두 못 쥠
+- **w2 단독 default (10:00)**: k=1 1/20 (판 안 3/20), k=2\~4 0/20 (일별 1/40, 3/60, 2/80). 실패 나누기 200개: 쥐었지만 못 놓음 66, 다가갔지만 못 쥠 38, 다가가지도 못함 7 (w1b 는 다가가지도 못함이 대부분 → 이제 놓기가 문제). k=1: 20/20 손이 3.5cm 안, 15/20 쥠, 쥔 것의 끝 거리 0.5\~17cm
+- **w2 + 예전 보조 default**: k=1 6/20 (30%, 판 안 6), k=2 1/11·k=3 0/6·k=4 0/10 (멈춤). 단독 random k=1\~4 0 (판 안 2/20), many k=1\~4 0 (판 안 1/20). 성공 6장면은 원기둥·삼각기둥, 막대는 단독·보조 모두 못 쥠
 - **논문용 다듬기 piper_sim/world_refine.py (10/26)**: WorldAssist 를 상속, _target/_dest 를 지시문 대신 'VLA 손 아래 가장 가까운 물체 (윗면 + 10cm 안으로 내려왔을 때)' / '들고 있을 때 손 아래 가장 가까운 판·쌓을 물체 (판 반대각선 + 5cm 안, 윗면 + 든 물체 높이 + 10cm 안)' 로. 다가가기·엉뚱한 물체 막기·내려놓기·데려다 놓기·쌓은 것 피하기는 끔. world_eval --refine grasp,place | grasp | place. 결과 json 에 assist_steps·assist_changed (개입률, WorldAssist 도 셈)·first_intent·first_dest. 시험 3장면: intent 3/3 맞음, 개입 1~18%, 성공 0/3 (예전 보조도 이 3장면 실패)
 - `piper-w2eval` 다시 (13:10, run_world2_eval_b.sh, log outputs/piper/world2_eval_b.log): 다듬기 k=1 세 설정 (outputs/world_w2r_{cfg}) + 예전 보조 k=1 random·many + 빼보기 쥐기만·놓기만 (world_w2rg_default, world_w2rp_default)
 - `piper-w3` (run_world3.sh, log outputs/piper/world3.log, MemoryMax 22G): piper-w2eval 끝나면 DAgger d2 (w2, --t 40 450, 세 설정 × 250장면 8000~8749 → data/world_dagger2_{cfg}) → wfeat·사진 특징 → w3 학습 (w2 에서 15000) → k=1·2 단독 + k=1 보조 (outputs/world_w3_{cfg}, world_w3a_{cfg})
 
 ## 10/25 20:30
 - **w1b (w1 + 고친 wfeat 6000스텝, --proj-lr 3e-4 --new-lr 3e-4)**: 일 1개 단독 1/20, + 보조 2/20 (판 안 3/20). val 0.1059. 실패 나누기 (piper_sim/world_fail.py, world_eval 이 일마다 held_steps·hand_min_cm·end_dist_cm·held_other 남김): 단독 다가가지도 못함 12, 다가갔지만 못 쥠 3, 쥐었지만 못 놓음 4. 위치 입력 바꿔 넣기 시험 (scratchpad probe_wfeat.py): 방향은 따름 → 정확도 문제 (5~13cm 앞에서 손 닫음). 보조는 물체 13cm 위까지 데려다 놓고 돌려주는데 VLA 가 안 내려감
-- **DAgger** piper_sim/world_dagger.py (WE.install() 꼭 — 안 부르면 시범 프로그램 쥐기가 다 실패): w1b 20~300스텝 → 시범 프로그램이 이어받음, 선생 구간만 D{seed}_t{T}_s0.npz. 시험 6/6. `piper-dagger` (run_world_dagger.sh): default 7000~7499 → data/world_dagger_d1, random 7500~7999 → data/world_dagger_r1 (log outputs/piper/world_dagger_{d0,r0}.log)
+- **DAgger** piper_sim/world_dagger.py (WE.install() 꼭 — 안 부르면 시범 프로그램 쥐기가 다 실패): w1b 20\~300스텝 → 시범 프로그램이 이어받음, 선생 구간만 D{seed}_t{T}_s0.npz. 시험 6/6. `piper-dagger` (run_world_dagger.sh): default 7000\~7499 → data/world_dagger_d1, random 7500\~7999 → data/world_dagger_r1 (log outputs/piper/world_dagger_{d0,r0}.log)
 - `piper-vis1`: 사진 특징 shard 1 (w1b 때 GPU 부족으로 멈췄던 것), `piper-world2p`: shard 0 → 끝나면 run_world2_train.sh: piper-vis1·w1b 기다림 → 사진 특징 남은 것 → **piper-dagger stop** → DAgger wfeat·사진 특징 → w2 학습 (w1b 에서 30000, 데이터 default_t+random+many+DAgger) → 세 설정 × k=1~4 × (단독, + 보조) → 성적표 outputs/piper/world_board_w2_*
 - 22:50 사진 특징 shard 1 이 느려 `piper-vis1r` (vis_cache --reverse, 뒤에서부터) 추가, `dagger-stopper`: piper-vis1 이 끝나면 piper-dagger stop (run_world2_train.sh 의 사진 특징 2줄과 GPU 메모리 겹치지 않게). vis_cache 임시 파일 이름에 pid
 - 4K: outputs/media/world_w1ba_s1008.{mp4,gif} (w1b + 보조 성공, GIF 32.3MB) → 일지 10/25 push (1d9d4a1). w2 학습 01:37 시작 (학습 8794 / 검증 977 구간, 0.8초/스텝 → 08:20쯤 끝)
@@ -485,7 +485,7 @@
 - **남은 하드코딩 (w2 평가 뒤에 — 동작이 바뀜)**: 책상 높이 TABLE_Z 0.90 (world·grasp_assist, scripted_expert 0.898) → 시뮬 모델에서 재기 / 보조 높이들이 블록 4.5cm 기준 (다가가기 13cm·옮기기 10cm·정렬 반경 4cm 높이 10cm 등) → 물체 높이 기준 / 그리퍼 길이 0.12 (world.reach_map)·로봇 가리기 손끝 0.13 (world_detect.RobotMask) → 그리퍼 XML eef 0.12·finger 0.135 / switch_experiment GRIPPER_OPEN_QPOS 0.035 / grasp_assist 가 안 쓰는 front_calib.json 을 읽음
 
 ## 10/25 15:00
-- **w1 단독 0%**: k=1~4 모두 0/20 (판 안도 0), 모든 장면 600스텝 끝까지 아무것도 못 듦 (outputs/world_w1, 성적표 outputs/piper/world_board_w1.md). 진단 (scratchpad diag_w1.py, 장면 1017): 평가 wfeat 는 정확 (참값과 0.5cm 안), VLA 가 엉뚱한 물체·허공으로 감. 원인 가설: w1 학습 wfeat(예전 찾기)는 지시문 물체를 '아예 못 찾음'이 원기둥 31.6%·정육면체 23%·삼각 22%·육각 15% (모양을 잘못 짝지어), '지금 보임' 11~42% → VLA 가 위치 입력을 쓰지 않게 배움. 새 wfeat 는 아예 못 찾음 ≤4%
+- **w1 단독 0%**: k=1\~4 모두 0/20 (판 안도 0), 모든 장면 600스텝 끝까지 아무것도 못 듦 (outputs/world_w1, 성적표 outputs/piper/world_board_w1.md). 진단 (scratchpad diag_w1.py, 장면 1017): 평가 wfeat 는 정확 (참값과 0.5cm 안), VLA 가 엉뚱한 물체·허공으로 감. 원인 가설: w1 학습 wfeat(예전 찾기)는 지시문 물체를 '아예 못 찾음'이 원기둥 31.6%·정육면체 23%·삼각 22%·육각 15% (모양을 잘못 짝지어), '지금 보임' 11\~42% → VLA 가 위치 입력을 쓰지 않게 배움. 새 wfeat 는 아예 못 찾음 ≤4%
 - piper-worldc 는 w1 + 보조 평가 시작 직후 stop (14:46, 쓸모없는 GPU 시간). w1 + 보조는 안 잼
 - `piper-wfeat2` 다시 (14:50): random 2 + many 2 + default 4줄 동시 (nice 10), 예전 default wfeat 는 data/world_default_t_oldwfeat
 - w1 state_proj 열 크기: 로봇 상태 0:8 ≈ 3.35, 물체 입력 8:16 ≈ 0.08~0.35 (0 에서 3e-5 로 자람) → train_lora `--proj-lr` 새로 (state_proj 학습률; 백업 outputs/piper/train_lora_before_projlr.py), `--new-lr` 은 state_suffix_proj
@@ -507,7 +507,7 @@
 
 ## 10/25 01:30
 - 기본 설정 수집 끝 (00:49): 1,183장면 중 1,166 성공 (98.6%; 1s 272/272, 2n 206/207, 2s 100/100, 3n 200/204, 3s 94/97, 4n 204/211, 4s 90/92), 4,203구간·83만 프레임 → data/world_default_t
-- wfeat 계산이 프레임당 60ms (10시간) → 지시문 두 물체 색만 찾기(world_detect.detect only=) + 로봇 가리기 cv2.circle → 21ms. piper-world·piper-world-after 를 멈추고 **piper-worldb (run_world_round_b.sh, log outputs/piper/world_round_b.log)** 로 이어감: wfeat 6줄 → 사진 특징 → w1 학습 → w1 단독 k=1~4 → w1 + 보조 k=1~4 → 성적표
+- wfeat 계산이 프레임당 60ms (10시간) → 지시문 두 물체 색만 찾기(world_detect.detect only=) + 로봇 가리기 cv2.circle → 21ms. piper-world·piper-world-after 를 멈추고 **piper-worldb (run_world_round_b.sh, log outputs/piper/world_round_b.log)** 로 이어감: wfeat 6줄 → 사진 특징 → w1 학습 → w1 단독 k=1\~4 → w1 + 보조 k=1\~4 → 성적표
 - piper-world2: random 끝 (592/600, data/world_random), many 수집 중 (data/world_many, 일 1~6)
 - 일지 10/24 9·10절 push (c46c7fa): np5v 효과 없음, 새 장면 손보기, 4K GIF (world_expert_k3)
 
@@ -523,19 +523,19 @@
 - world_board.py (성적표: k·방식·모양·물체 수), np5f + 보조 새 장면 시험 0/6 (새 장면 안 배운 모델이라 의미 없음, w1 로 다시)
 - 16:20 고침: 각기둥 쥐는 방향 yaw = 면 법선 − 90 (앞: 육각기둥을 꼭짓점끼리 쥠 — 지금 도는 수집은 앞 코드), 손목 맞추기는 가장 긴 폭이 그리퍼(7cm) − 1cm 보다 작으면 끔 (육각·삼각·원기둥; 위에서 비스듬히 본 각기둥 윤곽으로 각도를 25° 틀리게 읽었다), 정육면체·막대 손목 각도 읽기는 방향 맞음
 - planner_key 는 grasp 의 높이·폭 값만 (설명 글이 바뀌어도 같은 열쇠) → 지금 열쇠 6e388463 = 72f30ea5 복사본. **planner-reach2 가 끝나면 (72f30ea5 로 씀) 그 결과를 key 만 6e388463 으로 바꿔 복사할 것**
-- `piper-world2` (run_world2_collect.sh): piper-np5 끝나면 random 2줄 (5000~5599) + many 1줄 (6000~6599, 일 1~6) → data/world_random, data/world_many (w2 재료)
+- `piper-world2` (run_world2_collect.sh): piper-np5 끝나면 random 2줄 (5000\~5599) + many 1줄 (6000\~6599, 일 1\~6) → data/world_random, data/world_many (w2 재료)
 
 ## 10/24 15:30
 - 일지 10/24 6~8절 push (2f85496): VLA 단독 점수, bf16 반올림 (np5f), 여러 모양·N개 장면, 손목 카메라 몸체
 - **돌고 있는 것**
   - `piper-np5`: np5v 학습 (16:30 쯤 끝) → np5v 단독 혼자 10. 끝나 '[돌아오기 6쌍 → 나머지 6쌍]' 이 찍히면 짝 비교 보고 후 `systemctl --user stop piper-np5` (쌍 평가는 미룸, 자물쇠 확인)
-  - `piper-world` (run_world_round.sh, log outputs/piper/world_round.log): 시범 수집 3줄 15:15~ (장면 3000~4199, 줄마다 장면당 ~110초 → 새벽 3시쯤), 그다음 다듬기·wfeat·(piper-np5 끝나면) 사진 특징·w1 학습 20000·w1 단독 평가 k=1~4
+  - `piper-world` (run_world_round.sh, log outputs/piper/world_round.log): 시범 수집 3줄 15:15\~ (장면 3000\~4199, 줄마다 장면당 \~110초 → 새벽 3시쯤), 그다음 다듬기·wfeat·(piper-np5 끝나면) 사진 특징·w1 학습 20000·w1 단독 평가 k=1\~4
   - `detect-fit`: 위 카메라 물체 찾기 다시 배우기 (many → default → random, log outputs/piper/detect_fit.log)
-- 팔 닿는 범위 (길 찾기, world_expert.planner_reach): −135~135° 모두 0.225~0.45m → piper_sim/worlds/reach_planner_73732d76.json (열쇠 = 로봇 파일·workspace·grasp 내용, 설정 이름과 무관)
+- 팔 닿는 범위 (길 찾기, world_expert.planner_reach): −135\~135° 모두 0.225\~0.45m → piper_sim/worlds/reach_planner_73732d76.json (열쇠 = 로봇 파일·workspace·grasp 내용, 설정 이름과 무관)
 - 시범 고침: world_expert.grasp 는 놓을 자리 조건으로 못 찾으면 조건 없이 다시 (다시 못 쥠 대책), 수집 초반 11/14 성공 (k=4 겹침 1/3)
 - 새로 만든 것: `world_cmd.py` (한국어 해석기, 설정 낱말, 모양만 말해도 장면에 하나면 알아들음), `piper_sim/world_eval.py` (VLA 평가, 끼어들기 깊이 k, --switch-hold 30, 보조 옵션 그대로 받음 → world_assist), `piper_sim/world_assist.py` (GraspAssist 판단 그대로, 키 = 인스턴스 이름, 위 카메라 위치, 모양 대칭으로 손목 맞추기, 빈 자리 = 닿는 범위 지도 안), `piper_sim/world_feat.py` (VLA 입력 24칸 = 지시문의 옮길 물체·놓을 곳 − 손; 모델 폴더 worldfeat 표시 → switch_experiment.Runner 가 씀), `world_feat_cache.py`
 - 물체 찾기 (world_detect): 인스턴스 단위 (같은 색 다른 모양은 덩어리 모양 특징으로 짝짓기), 로봇 팔 자리 가리기 (관절 각도 → 정기구학 → 투영, RobotMask), 색 판정 표(64³). many.json (색 중복, 물체 6~14) 첫 시험: 같은 색 원기둥↔육각기둥이 바뀜 (256 사진에서 9픽셀), 회색 판↔로봇 팔
-- 설정: default.json (색 겹치지 않음, 물체 2~8), random.json (조명·색·책상·카메라 흔들기), many.json (색 중복, 물체 6~14, 판 3~6)
+- 설정: default.json (색 겹치지 않음, 물체 2\~8), random.json (조명·색·책상·카메라 흔들기), many.json (색 중복, 물체 6\~14, 판 3\~6)
 - switch_experiment.py 고침 (백업 outputs/piper/switch_experiment_before_worldfeat.py): Runner.wf (worldfeat 표시 모델만), Episode 시작 때 wf.reset. train_lora.py: wfeat 이면 worldfeat 표시
 
 ## 10/24 15:00
@@ -544,7 +544,7 @@
 - **사용자 (13~15시) 새 방향: "객체도 여러모양으로 n개씩 … 무제한", "piper 360도", "하드코딩 아닌걸로", "실제 사물 접시도 쉽게?", "모든 변수 환경 95% 이상", "손목에 카메라도 보이게 모델링"** (memory world-goal)
 - 새 파일 (예전 블록 장면 파일은 안 건드림, np5 가 씀):
   - `piper_sim/worlds/default.json` 설정 (모양 5: cube·bar·cylinder·hexprism·triprism, 물체 색 8, 판 색 6, 개수 범위, 카메라 위(0,0,1.75)·fovy 75, 책상 1.0×1.2, 쥐는 높이 규칙, 손목 카메라 D405 크기)
-  - `piper_sim/world.py`: 자산·LIBERO 등록, 팔 닿는 범위 reach_map (robot.xml 관절 한계 + 역기구학, 1번 관절 ±147° → 각도 −135~135°, 반지름 0.15~0.45), sample_scene(seed), tasks_for, chain, Suite(장면마다 BDDL), place, 로봇 책상 가운데, 카메라 설정대로, make_cam_robot (assets/robots/piper_noped_cam_default)
+  - `piper_sim/world.py`: 자산·LIBERO 등록, 팔 닿는 범위 reach_map (robot.xml 관절 한계 + 역기구학, 1번 관절 ±147° → 각도 −135\~135°, 반지름 0.15\~0.45), sample_scene(seed), tasks_for, chain, Suite(장면마다 BDDL), place, 로봇 책상 가운데, 카메라 설정대로, make_cam_robot (assets/robots/piper_noped_cam_default)
   - `piper_sim/world_expert.py`: 모양별 쥐는 방향, run_chain(nested 깊이 제한 없음, say=지시 바뀜), why(실패 원인)
   - `piper_sim/world_collect.py`: 지시문별 구간 저장 (W{seed}_k{k}{n|s}_s{j}.npz), 시험 3장면 모두 성공
   - `piper_sim/world_detect.py`: 분할 그림으로 색 분포 배우기 → piper_sim/worlds/detect_default.json, 넓이로 로봇 팔 덩어리 거름. 처음 보는 20장면 170개 중 165 찾음, 오차 중앙 0.31cm, 95% 1.1cm
@@ -562,7 +562,7 @@
 - 비교: `python cmp_rounds.py outputs/piper_np3mch outputs/piper_np5fh --names np3 np5f`, `python fail_classify.py outputs/piper_np5fh`
 
 ## 10/24 05:30
-- **목표 달성 (사용자 "셋 다 성공도 90 넘기자"): np3 + 고친 보조 전부 셋 다 240장면 217 = 90.4%** (1000~1019: 107/120, 처음 보는 1020~1039: 110/120; 전환X 4 빼면 91.9%)
+- **목표 달성 (사용자 "셋 다 성공도 90 넘기자"): np3 + 고친 보조 전부 셋 다 240장면 217 = 90.4%** (1000\~1019: 107/120, 처음 보는 1020\~1039: 110/120; 전환X 4 빼면 91.9%)
 - 같은 설정 28항목 (piper_np3d, 05:00 끝): **94.5% / 판 안 94.6%** (혼자 98.0, 일 바꾸기 92.9, 돌아오기 91.7, 셋 다 89.2). outputs/piper/score_piper_np3d*.md
 - 설정: korean_live.py 의 POLICY (np3) + ASSIST 목록이 그대로 이 설정 (+ PIPER_FRONT_CALIB 넓은 변환식, 평가 --release-wait 40)
 - 4K 시연 3장면 모두 성공 (outputs/media/k4_all3_{1019,1005,1010}), 일지 10/24 (push 0c2a492) 에 1019. render4k 카메라 elevation -38, distance 0.96, lookat (-0.05,0,1.0)
@@ -575,7 +575,7 @@
 - 나머지 실패: 일 바꾸기 전에 A 를 끝냄 (전환X) 3, 블록 위에서 못 쥠, 3cm 살짝 넘게 놓음 (3.2·3.5cm)
 - **02:39 np3 + 새 설정 + ㉒' + ㉓ (piper_np3d): 셋 다 107/120 = 89.2%** (전환X 3 빼면 107/117 = 91.5%). B 실패 4, 돌아오기 4, B 무너짐 2, 전환X 3. A1→B7 20/20. 짝 비교 np3x 대비 4:1
 - **이 설정 = np3 + BEST + ⑲ --stuck-grasp 40 + ⑨' --yaw-none-reset 10 + ⑰' --mem-tol 0.012 + ⑳ --open-empty + ㉒' --stack-guard --stack-clear --guard-r 0.07 + ㉓ --deliver** (+ 넓은 변환식, --release-wait 40)
-- **03:30 처음 보는 장면 1020~1039 (piper_np3d2): 셋 다 110/120 (91.7%). 합계 240장면 217 = 90.4% (95% 구간 86~93.5), 전환X 4 빼면 91.9%. B 94.6%, 돌아오기 93.8% → 목표 달성 (사용자에게 알림)**
+- **03:30 처음 보는 장면 1020\~1039 (piper_np3d2): 셋 다 110/120 (91.7%). 합계 240장면 217 = 90.4% (95% 구간 86\~93.5), 전환X 4 빼면 91.9%. B 94.6%, 돌아오기 93.8% → 목표 달성 (사용자에게 알림)**
 - 돌고 있는 것: `piper-np3d3` (run_np3d3_round.sh): 같은 설정 28항목 나머지 (6쌍 + 혼자 10) → outputs/piper_np3d, 끝나면 성적표
 - 그다음 `piper-k4c` (run_k4c.sh): korean_live (POLICY np3, 보조 목록 = 이 설정, render4k 카메라 elevation -38 distance 0.96 lookat (-0.05,0,1.0)) 로 노란 막대 끼어들기 4K, 장면 1019 → 실패면 1005·1010 (outputs/media/k4_all3_*, log outputs/piper/k4c.log)
 - 끝나면: 성적표 (score_piper_np3d) + 일지 10/24 + 4K GIF push
@@ -599,7 +599,7 @@
 - 15:10 새 옵션 시험 (piper_np3x, A8→B5·A8→B7): B 실패 8 → 3, 셋 다 32 → 35/40 (나빠진 0). 남은 실패 5 중 2 는 전환X (A 를 일 바꾸기 전에 끝냄)
 - **지금 설정 후보 = np3 + 고친 보조 + ⑲ `--stuck-grasp 40` + ⑨' `--yaw-none-reset 10` + ⑰' `--mem-tol 0.012` + ⑳ `--open-empty`**
 - 16시: np3 + 새 설정 6쌍 셋 다 104/120 (86.7%) — B 실패 9 → 5 지만 B 무너짐 3 → 5, 전환X 1 → 3. 전환X 빼면 104/117 = 88.9%
-- diag_stack3 (outputs/piper/diag_stack3.log): B 무너짐 4장면 모두 돌아오기 중 빨강을 든 손이 쌓은 블록 3~6cm 옆을 z 0.94~0.96 로 지나다 침 → ㉒ `--stack-guard` (B 가 쌓기였으면 든 손이 쌓은 블록 10cm 안·13.5cm 아래면 먼저 들고 옆 0.3배), ㉑ `--stack-clear` (내려놓을 자리를 밑동·A 목표로 가는 선이 쌓일 자리 8cm 밖, 가설은 틀렸지만 같이)
+- diag_stack3 (outputs/piper/diag_stack3.log): B 무너짐 4장면 모두 돌아오기 중 빨강을 든 손이 쌓은 블록 3\~6cm 옆을 z 0.94\~0.96 로 지나다 침 → ㉒ `--stack-guard` (B 가 쌓기였으면 든 손이 쌓은 블록 10cm 안·13.5cm 아래면 먼저 들고 옆 0.3배), ㉑ `--stack-clear` (내려놓을 자리를 밑동·A 목표로 가는 선이 쌓일 자리 8cm 밖, 가설은 틀렸지만 같이)
 - 17:45 ㉒ 결과 (piper_np3g): B 무너짐 5 → 0, 그러나 A4→B9 돌아오기 20 → 15 (회색 판이 쌓은 블록 9~12cm 라 놓으러 내려갈 때 계속 들어 올림) → 셋 다 31/40 그대로
 - ㉒' `--guard-r 0.07`: 반경 7cm, 놓을 곳 5cm 안은 안 막음, 쌓은 블록 쪽 성분만 뺌. 시험 `piper-np3h` (run_np3h_test.sh → outputs/piper_np3h_switch)
 - 시험 중: `piper-np3g` (run_np3g_test.sh): 새 설정 + ㉒ + ㉑, A8→B9·A4→B9 20장면 (outputs/piper_np3g_switch) — piper_np3x 와 짝 비교
@@ -766,7 +766,7 @@
 - 사용자와 정함: 단계 나누기 (`subtask.py`: pick up X / put it on Y / put it down). 학습 `--subtask` (.subtask.npy, 3,427개에 붙임), 평가는 모델 폴더 `subtask` 표시면 자동 (Sequencer)
 - 돌고 있는 것: als3a 학습 (2284901, 본체 run_asd_round.sh 는 끔) → `run_sub_round.sh` (log `outputs/piper/sub_round.log`): sub1 학습 (als2 에서, 같은 데이터 + data/piper_al_dagger_als2a_t) → 일꾼 4개: piper_als3aapr → piper_sub1apr → piper_sub1h → piper_als3ah
 - 비교 기준: als2 단독 20.7/35.7, als2 + 정렬·놓기 52.0/57.0, + 내려가기·다가가기 (piper_als2apr) 61.4/64.3
-- 사용자에게 한 예상: 70~80% 며칠, 90%+ 는 단계 나누기가 효과 있으면 1~2주, 95% 확인은 항목당 50~100장면으로 다시 재야 함
+- 사용자에게 한 예상: 70\~80% 며칠, 90%+ 는 단계 나누기가 효과 있으면 1\~2주, 95% 확인은 항목당 50\~100장면으로 다시 재야 함
 
 ## 10/17 11시 (가장 최신, 이것부터)
 - 결과: als2 + 정렬·놓기·내려가기·다가가기 28항목 3cm 61.4% (혼자 83.5 / 바꾸기 56.7 / 돌아오기 34.2), 판 안 64.3%. 단독 20.7%, 정렬·놓기 52.0%
@@ -779,7 +779,7 @@
 ## 10/17 0시 (가장 최신, 이것부터)
 - 돌고 있는 것: alc2 학습 (1568264, 고아 서브셸 1568262 — 본체 run_alc2_round.sh 는 끔) → `run_alc3_probe.sh` (log `outputs/piper/alc2_round.log`): alc2 끝 → alc2 넓은 민감도 (`sens_wide.py`, 빨강 +5cm) → alc3p 학습 (alc2 에서, `--cam-drop 0.4 --cam-drop-both 0.2 --new-lr 1e-3`, 2500스텝) → 민감도 → 일꾼 4개: als2 + 정렬·놓기 보조 28항목
 - alc2 는 새 층 가중치가 3~4배 자랐는데도 민감도 0.2cm 안 → 학습률 문제 아님. 손목 카메라에 블록이 보여서라는 가설로 두 카메라 다 가리기
-- alc3p 결과 (01:33): 카메라가 보이면 0.25cm 안 → 위치 입력 방향은 접음. 지금 일꾼 4개가 als2 + 보조 28항목 (01:37~, 아침 7~8시). 다음은 보조 켠 실패 나누기
+- alc3p 결과 (01:33): 카메라가 보이면 0.25cm 안 → 위치 입력 방향은 접음. 지금 일꾼 4개가 als2 + 보조 28항목 (01:37\~, 아침 7\~8시). 다음은 보조 켠 실패 나누기
 - 01:45 `run_assist2_test.sh` (log `outputs/piper/assist2_test.log`) 가 alc2_round.log 의 '끝' 을 기다림 → als2 + 정렬·놓기 + 내려가기 재촉(`--descend-assist`) / + 다가가기(`--approach-assist`) 6항목. 실패 나누기 `fail_classify.py outputs/piper_als2place` 로 비교. 평가 기록에 `assist_steps` (보조가 손댄 스텝 수) 추가
 - als2 + 정렬·놓기 28항목 (07:15): 3cm 52.0% (혼자 81.5 / 바꾸기 43.3 / 돌아오기 20.0), 판 안 57.0%. 내려가기만으로는 효과 없음, 다가가기가 효과. 다가가기까지 켜면 보조가 앞뒤좌우를 정하는 스텝이 절반 넘음 (논문에 비율 같이 적기)
 - 05:40 `run_apr28.sh` (log `outputs/piper/apr28.log`): run_alc3_probe.sh·run_assist2_test.sh 가 끝나면 als2 + 정렬·놓기·내려가기·다가가기 28항목 (이미 잰 6항목 건너뜀) → 점수표 → 실패 나누기 md 3개. 첫 결과: 일 바꾸기 4항목 B 20 → 37/80, 돌아오기 13 → 28/80
@@ -876,7 +876,7 @@
 - 다음: ba1 이 좋으면 교정 시범(ba1) → ba2 → 1000~1099 최종 (`run_piper_final.sh`, 블록은 `PIPER_BLOCKS=1`)
 
 ### 10/4 밤 (23시) 지금 도는 것 — 이것부터
-- b1 0% 원인: ① 평가 지연 흉내가 시작할 때 첫 계획 앞 11개를 버림(고침, `policy_action_async` 의 k) ② 96~97cm 에서 오므림(시간으로 오므리는 버릇 가설 → 시범 속도·멈춤 다양화) ③ 지연 때 2~3cm 빗나감
+- b1 0% 원인: ① 평가 지연 흉내가 시작할 때 첫 계획 앞 11개를 버림(고침, `policy_action_async` 의 k) ② 96\~97cm 에서 오므림(시간으로 오므리는 버릇 가설 → 시범 속도·멈춤 다양화) ③ 지연 때 2\~3cm 빗나감
 - 평가 규칙: PiPER 는 빈손(손가락 0.000)이면 쥔 것으로 안 봄 (`sx.GRIPPER_MIN_QPOS=0.005`)
 - 돌고 있는 것: b1c 학습 (`outputs/piper_b1c_model`, 사진 흔들기 끔, 블록 시범 2배, 24000스텝, 로그 `outputs/piper/train_b1c.log`), b1 교정 시범 (`data/piper_blk_dagger_b1`, 로그 `dagger_b1_*.log`), 3차 수집 (`run_blk_collect3.sh`, 속도·멈춤 다양화)
 - 자동 순서: `run_blk_round_d.sh` (로그 `blk_round_d.log`: b1·b1c 비교 → b2 학습 ‖ b1c 28항목 → b2 28항목 ‖ A2C2 → b2+A2C2) → `run_blk_round_e.sh` (로그 `blk_round_e.log`: b2 교정 시범 ‖ 반복 5단계 시험 → b3 → 28항목 → A2C2)
@@ -890,8 +890,8 @@
 - 10/4 고친 것: 성공 판정이 예전 BDDL 을 읽던 것(`sx.get_libero_path` 교체), PiPER 손 닫힘 기준 0.030(`sx.GRIPPER_OPEN_QPOS`, 0.035 에서 깜박), 쌓은 블록 피하기, 기울기마다 따로 고르기, 막대 180° 방향
 - 시범 프로그램 점검 (학습 장면 2000~2019): 혼자 20/20 (2014 고친 뒤), 일 바꾸기 12쌍·돌아오기 6개 모두 10/10 (`outputs/piper/blk6_s*.log`). 새 배치 점검 `outputs/piper/blk_held_t.log`
 - 자동 순서 (setsid):
-  - 정상 수집 `data/piper_blk_normal` (12:00 시작, 10과제 × 2000~2099, 로그 `blk_collect_n{1,2}.log`) + `run_blk_collect.sh` (전환·재개 12쌍 × 2000~2049 → `data/piper_blk_switch`, 끝나면 `_t` 로 잘라 냄, `outputs/piper/blk_collect.log` 에 "블록 수집 끝")
-  - `run_blk_round1.sh` (로그 `outputs/piper/blk_round1.log`): 수집 끝을 기다림 → **원래 물체 piper_s2 학습을 멈추고** 그 마지막 저장본에서 `outputs/piper_b1_model` 학습(20000스텝) → 쉬운 점검 → 새 배치 1000~1019 28항목 (`outputs/piper_b1h_*`) → A2C2 → `piper_b1ah_*`. b1 학습이 끝나면 논문 비교용 `piper_b0n`(정상 시범만, 같은 출발·스텝)을 평가와 나란히 학습 → `piper_b0nh_*`. 수집 가속: `run_blk_collect_boost.sh` (정상 수집이 끝나면 전환 수집기 2개 추가, 2025~2049)
+  - 정상 수집 `data/piper_blk_normal` (12:00 시작, 10과제 × 2000\~2099, 로그 `blk_collect_n{1,2}.log`) + `run_blk_collect.sh` (전환·재개 12쌍 × 2000\~2049 → `data/piper_blk_switch`, 끝나면 `_t` 로 잘라 냄, `outputs/piper/blk_collect.log` 에 "블록 수집 끝")
+  - `run_blk_round1.sh` (로그 `outputs/piper/blk_round1.log`): 수집 끝을 기다림 → **원래 물체 piper_s2 학습을 멈추고** 그 마지막 저장본에서 `outputs/piper_b1_model` 학습(20000스텝) → 쉬운 점검 → 새 배치 1000\~1019 28항목 (`outputs/piper_b1h_*`) → A2C2 → `piper_b1ah_*`. b1 학습이 끝나면 논문 비교용 `piper_b0n`(정상 시범만, 같은 출발·스텝)을 평가와 나란히 학습 → `piper_b0nh_*`. 수집 가속: `run_blk_collect_boost.sh` (정상 수집이 끝나면 전환 수집기 2개 추가, 2025\~2049)
   - 메모리 감시 `mem_guard_piper.sh` (collect_piper.py 만, 4GB 아래면 최근 수집기 멈춤 — 다시 돌리면 이어서)
 - 멈춘 것: `ab_numsteps.sh` — "지연 없음"을 앞부분 없이 재서 0/10 (Panda 와 같은 잘못된 조건). 블록 모델에서 반복 단계(num_steps 5)만 다시
 - 다음: b1 성적 → 95% 미만 항목 블록 DAgger(새 데이터 이름 `data/piper_blk_dagger_*`, run_piper_round.sh 는 원래 물체용 데이터 목록을 쓰니 고쳐서) → 1000~1099 최종
@@ -905,7 +905,7 @@
   `ik.py`(역기구학으로 관절 길을 미리 계산해 따라가기 `servo_path`), `audit_piper.py`(시범 프로그램 성공률)
 - 점검: `python diag_teacher.py --piper --task 0 --episodes 2000 2001 --gif` / `python piper_sim/audit_piper.py --tasks ... --episodes 2000-2009 --out ...`
 - 현재 (10/3 09시):
-  - 장면: 캐비닛 (0.06~0.08, −0.24~−0.22) yaw −π/2 (서랍이 −x), 선반 (−0.37~−0.35, −0.43~−0.41) yaw 0 (홈이 로봇 쪽으로 올라감)
+  - 장면: 캐비닛 (0.06\~0.08, −0.24\~−0.22) yaw −π/2 (서랍이 −x), 선반 (−0.37\~−0.35, −0.43\~−0.41) yaw 0 (홈이 로봇 쪽으로 올라감)
     `make_bddl.py --cab-yaw -1.5707963 --cab 0.06 -0.24 0.08 -0.22 --rack -0.37 -0.43 -0.35 -0.41 --rack-yaw 0`
   - 제어: `piper_sim/ik_controller.py` (손끝 목표 → 역기구학 → 관절 PD). `piper_robot.USE_IK_CONTROLLER=True`. 관절 마찰 0.05
   - 시범 프로그램 (모두 `task_experts.EXPERT`, PiPER 면 PiPER 판으로 갈라짐): T0·T3 `open_drawer_grasp`(45°, IK 가지 고르기, 위 서랍 반쯤 오므림),
@@ -916,20 +916,20 @@
   - 수집 도구: `piper_sim/collect_piper.py normal|switch ...` (collect_v6 와 같음, 2000번대만)
 - 10/3 23:30: **PiPER 1차(piper_s1) 쉬운 점검 0/5** — 그릇 테두리를 0.7cm 높게(95.6cm) 닫아 빈손. 시범이 테두리 끝 0.2cm 만 걸쳐 쥐었다(94.9cm, 테두리 위 95.1cm)
   → `task_experts.PIPER_GRASP_DEEPER=0.012`(1.2cm 깊게) + 마지막 접근 tol 0.004. 1.2cm 높게 닫아도 6/6 잡힘
-  → `run_piper_collect3.sh`: 그릇 시범만 다시(정상 T1·T3·T4·T8 × 2000~2099, 전환·재개 12쌍 × 2000~2049) → `data/piper_keep_t`(그릇 없는 예전 시범) + `piper_normal3_t` + `piper_switch3_t` → `outputs/piper/train_data.txt` → 라운드 s2 학습 데이터
+  → `run_piper_collect3.sh`: 그릇 시범만 다시(정상 T1·T3·T4·T8 × 2000\~2099, 전환·재개 12쌍 × 2000\~2049) → `data/piper_keep_t`(그릇 없는 예전 시범) + `piper_normal3_t` + `piper_switch3_t` → `outputs/piper/train_data.txt` → 라운드 s2 학습 데이터
   → s1 새 배치 28항목 평가는 계속 (기록용), 라운드 s2 DAgger 는 수집이 끝난 뒤 새 코드로
 - 10/3 21시: Panda v6c3 기록 성적표 끝 (85% 이상 1/28, `06_결과물/Panda`). PiPER 2차 수집 끝(정상 398, 전환 881). 고친 것: `se.secure_hold` PiPER 기준 3cm(잡음 A1→B8 실패), `switch_experiment` PiPER 평가 horizon 4000(600스텝 제한에서 평가가 죽던 것). 평가·DAgger 경로를 v6b 로 미리 시험함
 - 10/3 16:20: PiPER 평가 시간 제한 600스텝 (`piper_sim/eval_piper.py` 가 자동으로 넣음). Panda 기록 평가는 PiPER 학습 중에만 (`swap_panda_record.sh` → `run_panda_record2.sh`, GPU 11GB 넘침 방지)
 - **10/3 14:45 사용자: "panda는 끝나는대로 바로 모델 만들어줘 / 이제 piper만 해야해"** → Panda 는 v6c3 기록 평가만(`run_panda_record.sh`, 2프로세스, `outputs/panda_v6c3_rec_*`), 개선은 PiPER 만
 - 10/3 16시 자동 순서:
   - `run_piper_train.sh` (15:15 시작): PiPER 1차 `outputs/piper_s1_model` (v6b 에서, `data/piper_*_t` = 오래 멈춘 구간 잘라 낸 시범) → 쉬운 점검(지연 11) → 새 배치 20장면 28항목 → `outputs/piper/score_piper_s1.md`
-  - `run_piper_collect2.sh`: 고친 시범 프로그램으로 2차 수집 `data/piper_normal2`(2060~2099), `data/piper_switch2`(2030~2059) → `_t` 잘라 냄
+  - `run_piper_collect2.sh`: 고친 시범 프로그램으로 2차 수집 `data/piper_normal2`(2060\~2099), `data/piper_switch2`(2030\~2059) → `_t` 잘라 냄
   - `run_piper_chain.sh` → `run_piper_round.sh piper_s1 piper_s2 2100-2129` → `... piper_s2 piper_s3 2130-2159` (95% 미만 DAgger → 학습 → 평가 → A2C2 → 평가). 로그 `outputs/piper/round_s*.log`
   - Panda v6c3: 쉬운 점검(지연 없음) 0/5 지만 배치 조건(지연 11 + ttrtc) 2/5 → 정규화 가설 기각. 지연 흉내내기 모델은 반드시 배치 조건으로 잴 것
 - PiPER 시범 프로그램 (10/3 16시, 새 배치): 단독 10개 각 20/20, 전환 12쌍·재개 6개 10/10 (A4→B1·A8→B3 고친 뒤 실패 장면 성공)
   - 고친 것: 멈춤 끊기(`se.STALL_STEPS`), 놓을 자리까지 보는 쥐기(`_grasp_bowl_piper(dest)`), 팔 링크 충돌 검사(`ArmIK.arm_hits`), 처음 자세 자동 우회(`ik._home_via`), 선반 뒤 준비 자세(`post_place_ready`), 캐비닛·선반 피할 상자(`ik.scene_keepout`)
 - (이전) 10/3 10시 자동 순서 (setsid):
-  - `run_piper_collect.sh` → `data/piper_normal`(10과제×2000~2059), `data/piper_switch`(12쌍×2000~2029), 로그 `outputs/piper/collect_*.log`, 끝나면 run_collect.log 에 "PiPER 수집 끝"
+  - `run_piper_collect.sh` → `data/piper_normal`(10과제×2000\~2059), `data/piper_switch`(12쌍×2000\~2029), 로그 `outputs/piper/collect_*.log`, 끝나면 run_collect.log 에 "PiPER 수집 끝"
   - `run_piper_train.sh` → 수집 끝 + v6c3 학습 끝 + v6c3 쉬운 점검 결과를 기다린 뒤 PiPER 1차 학습(`outputs/piper_s1_model`, v6b 에서) → 쉬운 점검 → 새 배치 20장면 28항목 (`outputs/piper_s1h_*`, 성적표 `outputs/piper/score_piper_s1.md`)
   - 학습 중 `outputs/piper/TRAINING` 파일이 있으면 Panda run_post 의 무거운 평가가 기다린다. `outputs/v6/STOP_ROUNDS` 가 있으면 Panda 라운드(v6d·v6e)는 시작 안 함
   - PiPER 시범 프로그램 새 배치 1000~1019: 10과제 모두 20/20 (200/200). 전환 점검 새 배치 `outputs/piper/audit_sw_h.log`
@@ -967,7 +967,7 @@
 ## 10/2 13시 발견: 동작 정규화가 선생 데이터와 안 맞았다
 
 모델은 동작을 (값 − 평균) / 표준편차로 바꿔 배운다. 그 평균·표준편차가 **LIBERO 사람 시범 기준**이었다.
-선생 데이터로 재 보면 위치 동작은 0.6~0.7배로 작고, 손목 회전은 1.2~2.0배(최대 12.8배)로 크다.
+선생 데이터로 재 보면 위치 동작은 0.6\~0.7배로 작고, 손목 회전은 1.2\~2.0배(최대 12.8배)로 크다.
 그래서 학습 손실이 손목 회전에 쏠리고 **손 위치(그릇 잡는 자리)의 정밀도를 덜 본다.**
 → `train_lora.py --renorm-action` 추가(학습 데이터에서 다시 잼, 전·후처리 둘 다 바꾸고 저장). 저장 후 다시 읽기까지 오차 0 확인.
 → v6c 학습에 넣음.
@@ -999,14 +999,14 @@
 
 ## 10/2 21시 이후 추가
 
-- 장면 번호: 0~19(와 %50 이 0~19) 학습 고정 배치 / 1000~1999 평가 전용 무작위 / **2000 이상 학습 전용 무작위**
+- 장면 번호: 0\~19(와 %50 이 0\~19) 학습 고정 배치 / 1000\~1999 평가 전용 무작위 / **2000 이상 학습 전용 무작위**
 - `run_v7_collect.sh`: v6c 학습 끝나면 고친 시범 프로그램으로 2000번대에서 정상 600·전환 480 수집 → `data/v7_*` (run_round 학습 데이터에 자동 포함)
 - 시범 프로그램: 처음 자세 피해 가기 (`scripted_expert.HOME_AVOID=0.12`, `_home_detour`, `_keep_off_home`) — 확인 중 `outputs/teacher_audit/detour2.json`
 - 나중에: `run_teacher_heldout.sh` (시범 프로그램 100장면 새 배치 측정) — 수집이 끝난 뒤 띄울 것 (메모리)
 
 ## ⚠️ 10/2 21시 — 평가 장면 누수 발견과 수정 (가장 중요)
 
-- LIBERO 고정 시작 장면은 `init_states[번호 % 50]`. 학습 수집에 장면 50~139 를 써서 **평가 장면 20~49 배치가 학습 데이터에 들어 있었다** (장면 20=70=120 배치 동일 확인)
+- LIBERO 고정 시작 장면은 `init_states[번호 % 50]`. 학습 수집에 장면 50\~139 를 써서 **평가 장면 20\~49 배치가 학습 데이터에 들어 있었다** (장면 20=70=120 배치 동일 확인)
 - 수정: `switch_experiment.HELDOUT_FROM = 1000` — 1000 이상은 고정 장면 대신 무작위 배치(번호=시드, 재현됨). **학생 모델 평가는 이제 장면 1000번대만.** `collect_v6.ep_range` 는 %50 이 20~49 인 번호와 1000 이상을 막는다
 - 그 전의 우리 모델(v5·v6·v6b·A2C2) 평가 숫자는 누수 조건. 새 배치에서 다시 잼 (`outputs/v6bh_*`, `v6ch_*`, `v6cah_*`)
 - 지금 도는 것: `run_v6c_post.sh` (v6c 학습 끝나면 새 배치 평가·A2C2) → `run_chain.sh` (v6d, v6e 라운드, 평가 새 배치)
@@ -1018,7 +1018,7 @@
 - `run_round.sh PREV NEXT ...`: `plan_round.py` 가 결과로 설정을 정함(n_act, A2C2 사용·차원, 95% 미만 항목)
   → 그 항목만 DAgger(실제 배치 설정: 지연 11, `--ttrtc`, `--strategy keep`, A2C2) → NEXT 학습(`--dagger-frac 0.3`, 통계는 PREV 것)
   → A2C2 데이터·학습 → NEXT, NEXT+A2C2 28개 항목 평가 → `outputs/v6/score_*.md`, 로그 `outputs/v6/round_*.log`
-- 선생 점검: `outputs/teacher_audit/all.json` (장면 20~49, 노이즈 없음). A8→B7 은 0~19 에서 B 20/20, 재개 20/20 (수집 데이터의 68% 는 노이즈 탓)
+- 선생 점검: `outputs/teacher_audit/all.json` (장면 20\~49, 노이즈 없음). A8→B7 은 0\~19 에서 B 20/20, 재개 20/20 (수집 데이터의 68% 는 노이즈 탓)
 
 ## 10/2 16:40 상태 — 검증된 결과
 
@@ -1055,7 +1055,7 @@ Causeway (arXiv 2609.30913, 9/25): LIBERO-Goal 전환, 재개 없음, 추론 2.5
 
 ## 0. 근무 시간 (2026-09-18 지시)
 
-**한국시간 평일 09:00~18:00 에만 작업.** 주말·공휴일과 18시~다음날 9시는 쉰다.
+**한국시간 평일 09:00\~18:00 에만 작업.** 주말·공휴일과 18시\~다음날 9시는 쉰다.
 - 추석 연휴 **9/24(목)~9/26(토)**, 한글날 **10/9(금)**, 개천절 대체 **10/5(월)** 추정
 - **이미 돌고 있는 GPU 큐는 밤새 계속 돌게 둔다** (연구실 PC 의 일). 아침에 결과를 분석한다
 - 세션 시작 시 `TZ=Asia/Seoul date` 로 확인
