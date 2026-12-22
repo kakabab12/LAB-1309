@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/07_stl_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/07_stl_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/07_stl_dark.svg">
   <img src="../../assets/readme/07_stl_light.svg" width="100%" alt="색 블록 장면의 실물 부품. 시뮬레이터와 같은 크기의 STL 파일, 단위 mm">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">물체</a> / <b>색 블록 장면의 실물 부품</b></sub></p>
 

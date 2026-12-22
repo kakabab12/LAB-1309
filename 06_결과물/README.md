@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/06_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../assets/readme/06_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/06_dark.webp">
   <img src="../assets/readme/06_light.webp" width="100%" alt="모델별 결과. 어떤 모델이 어떤 장면에서 얼마나 성공했는지, 표와 4K 시연 GIF 로 모았습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>결과물</b><br>
 이전: <a href="../05_로봇팔_제원/README.md">로봇팔 제원</a> &nbsp;·&nbsp; 다음: <a href="../07_물체/README.md">물체</a></sub></p>

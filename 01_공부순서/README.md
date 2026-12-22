@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/01_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/01_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/01_dark.svg">
   <img src="../assets/readme/01_light.svg" width="100%" alt="공부 순서. 딥러닝 기초부터 VLA 논문, 시뮬레이션, 실험 방법까지 14주로 나눴습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>공부 순서</b><br>
 다음: <a href="../02_논문노트/README.md">논문 노트</a></sub></p>

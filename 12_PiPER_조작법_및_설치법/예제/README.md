@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/12_ex_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/12_ex_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/12_ex_dark.svg">
   <img src="../../assets/readme/12_ex_light.svg" width="100%" alt="예제 4개. 상태 읽기, 관절 하나 움직이기, 그리퍼, 멈추기">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 조작법과 설치법</a> / <b>예제 4개</b></sub></p>
 

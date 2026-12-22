@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_code_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_code_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_code_dark.svg">
   <img src="../../../assets/readme/libero_code_light.svg" width="100%" alt="실험 코드 사본. 연구실 PC ~/smolVLA 에 있는 실험 코드를 옮겨 둔 것입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>실험 코드 사본</b><br>
 이전: <a href="../realtime/README.md">실제 로봇 조건 실험</a></sub></p>

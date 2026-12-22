@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/03_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/03_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/03_dark.svg">
   <img src="../assets/readme/03_light.svg" width="100%" alt="연구 일지. 날짜별로 무엇을 했고, 무엇이 되고 안 됐는지 적었습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>연구 일지</b><br>
 이전: <a href="../02_논문노트/README.md">논문 노트</a> &nbsp;·&nbsp; 다음: <a href="../04_실습/README.md">실습</a></sub></p>

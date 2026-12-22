@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/04_libero_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/04_libero_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/04_libero_dark.svg">
   <img src="../../assets/readme/04_libero_light.svg" width="100%" alt="LIBERO 전환 실험. 물체를 쥔 채 새 지시를 받으면 왜 실패하는지 찾은 9월 실험 요약입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실습</a> / <b>LIBERO 전환 실험</b><br>
 이전: <a href="../03_cnn_vit/README.md">CNN, ResNet, ViT, 사전학습</a></sub></p>

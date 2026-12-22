@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_pose_sensitivity_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_pose_sensitivity_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_pose_sensitivity_dark.svg">
   <img src="../../../assets/readme/libero_pose_sensitivity_light.svg" width="100%" alt="시작 자세를 얼마나 틀면 무너지나. 팔 10 cm 에 87% → 43%, 손목 30도에 87% → 17% (2026-09-16)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>시작 자세를 얼마나 틀면 무너지나</b><br>
 이전: <a href="../switch_experiment/README.md">첫 태스크 전환 실험</a> &nbsp;·&nbsp; 다음: <a href="../retreat_ablation/README.md">처음 자세 복귀, 무엇이 효과를 냈나</a></sub></p>

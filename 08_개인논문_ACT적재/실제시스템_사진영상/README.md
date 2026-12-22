@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/08_photo_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../assets/readme/08_photo_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/08_photo_dark.webp">
   <img src="../../assets/readme/08_photo_light.webp" width="100%" alt="실제 시스템 사진과 영상. 시뮬레이션으로 다시 만들기 전, 2026년 5월 실물 적재 장치의 기록입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">ACT 적재 논문</a> / <b>실제 시스템 사진과 영상</b><br>
 다음: <a href="../논문/포스터/README.md">학회 포스터</a></sub></p>

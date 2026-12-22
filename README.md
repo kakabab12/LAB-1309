@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/home_m_dark.webp">
   <source media="(max-width: 600px)" srcset="assets/readme/home_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/home_dark.webp">
   <img src="assets/readme/home_light.webp" width="100%" alt="일하는 도중 새 명령도 해내는 로봇팔. A를 옮기다가 B를 시켜도 처음으로 돌아가지 않고 이어서 끝내는 로봇팔 AI를 연구합니다">
-</picture>
+</picture></p>
 
 <p align="center">
 <a href="https://www.youtube.com/shorts/RBSCCwu8Yuc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_0_dark.svg"><img src="assets/readme/btn_home_0_light.svg" height="38" alt="실물 시연 영상"></picture></a>
@@ -16,12 +16,12 @@
 <a href="https://github.com/kakabab12/My_portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_home_5_dark.svg"><img src="assets/readme/btn_home_5_light.svg" height="38" alt="포트폴리오"></picture></a>
 </p>
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/stats_home_m_dark.svg">
   <source media="(max-width: 600px)" srcset="assets/readme/stats_home_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats_home_dark.svg">
   <img src="assets/readme/stats_home_light.svg" width="100%" alt="시뮬레이션 일 1개 성공률 81% (VLA + 다듬기, 150장면, 11/3), 옮기는 도중 끼어들기 90.4% (VLA + 보조, 색 블록 240장면, 10/24), 실물 팔이 목표를 따라간 오차 0.7 cm (중간값, 80초 시험, 11/16), 통 순차 적재 (논문) 99.0% (시뮬레이션 기본 장면, 200회)">
-</picture>
+</picture></p>
 
 <!-- readme-header:end -->
 

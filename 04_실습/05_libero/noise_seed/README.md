@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_noise_seed_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_noise_seed_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_noise_seed_dark.svg">
   <img src="../../../assets/readme/libero_noise_seed_light.svg" width="100%" alt="생성 노이즈가 결과를 가른다. 다만 좋은 노이즈는 장면마다 다릅니다 (2026-09-18)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>생성 노이즈가 결과를 가른다</b><br>
 이전: <a href="../recovery/README.md">무엇이 정책을 회복시키는가</a> &nbsp;·&nbsp; 다음: <a href="../oracle_bon/README.md">좋은 후보가 있기는 한가</a></sub></p>

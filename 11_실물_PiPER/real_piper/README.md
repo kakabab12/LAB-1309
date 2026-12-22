@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_real_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/11_real_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_real_dark.svg">
   <img src="../../assets/readme/11_real_light.svg" width="100%" alt="실물 PiPER 에서 VLA 돌리기. 시뮬에서 학습한 모델을 실물 팔에 잇는 코드입니다. 실물에서는 아직 돌려 보지 않았습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>real_piper</b><br>
 이전: <a href="../point_policy/README.md">point_policy</a> &nbsp;·&nbsp; 다음: <a href="../손목카메라_마운트_U20CAM/README.md">손목 카메라 마운트</a></sub></p>

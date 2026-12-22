@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/12_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/12_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/12_dark.svg">
   <img src="../assets/readme/12_light.svg" width="100%" alt="PiPER 조작법과 설치법. PC 에 설치하고 CAN 으로 연결해 팔을 움직이는 순서입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 조작법과 설치법</b><br>
 이전: <a href="../11_실물_PiPER/README.md">실물 PiPER</a> &nbsp;·&nbsp; 다음: <a href="../13_PiPER_팔2대_조종/README.md">PiPER 팔 2대 조종</a></sub></p>

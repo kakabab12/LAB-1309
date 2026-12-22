@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/11_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../assets/readme/11_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/11_dark.webp">
   <img src="../assets/readme/11_light.webp" width="100%" alt="실물 PiPER. 웹캠 원격조종, 사람 손 영상으로 가르치기, 학습한 VLA 를 실물에 잇는 코드를 모았습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>실물 PiPER</b><br>
 이전: <a href="../10_문서/README.md">문서</a> &nbsp;·&nbsp; 다음: <a href="../12_PiPER_조작법_및_설치법/README.md">PiPER 조작법과 설치법</a></sub></p>

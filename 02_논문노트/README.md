@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/02_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/02_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/02_dark.svg">
   <img src="../assets/readme/02_light.svg" width="100%" alt="논문 노트. 읽은 논문을 요약하고, 이 연구 어디에 썼는지 적었습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>논문 노트</b><br>
 이전: <a href="../01_공부순서/README.md">공부 순서</a> &nbsp;·&nbsp; 다음: <a href="../03_일지/README.md">연구 일지</a></sub></p>

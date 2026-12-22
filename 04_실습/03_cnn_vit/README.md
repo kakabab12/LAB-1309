@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/04_cnn_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/04_cnn_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/04_cnn_dark.svg">
   <img src="../../assets/readme/04_cnn_light.svg" width="100%" alt="CNN, ResNet, ViT, 사전학습. 코랩에서 바로 여는 실습 노트북, 약 25분">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실습</a> / <b>CNN, ResNet, ViT, 사전학습</b><br>
 다음: <a href="../05_libero/README.md">LIBERO 전환 실험</a></sub></p>

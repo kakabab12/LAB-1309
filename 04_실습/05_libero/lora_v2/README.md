@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v2_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_lora_v2_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_lora_v2_dark.svg">
   <img src="../../../assets/readme/libero_lora_v2_light.svg" width="100%" alt="LoRA 2차 학습. 잊어버림은 고쳤지만 전환은 32% → 31% 로 그대로였습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>LoRA 2차 학습</b><br>
 이전: <a href="../training_free/README.md">학습 없이 전환할 수 있을까</a> &nbsp;·&nbsp; 다음: <a href="../latency/README.md">추론이 늦으면 어떻게 되나</a></sub></p>

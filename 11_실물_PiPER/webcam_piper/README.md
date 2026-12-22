@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_webcam_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../assets/readme/11_webcam_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_webcam_dark.webp">
   <img src="../../assets/readme/11_webcam_light.webp" width="100%" alt="웹캠으로 PiPER 한 대 조종. 카메라로 손을 재고 연구실 PC 가 팔을 움직여 시범을 기록합니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>webcam_piper</b><br>
 다음: <a href="../point_policy/README.md">point_policy</a></sub></p>

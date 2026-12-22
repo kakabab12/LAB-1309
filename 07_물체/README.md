@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/07_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/07_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/07_dark.svg">
   <img src="../assets/readme/07_light.svg" width="100%" alt="물체. 색 블록 장면의 물체 8개: 크기, 색, 3D 프린터용 STL">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>물체</b><br>
 이전: <a href="../06_결과물/README.md">결과물</a> &nbsp;·&nbsp; 다음: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a></sub></p>

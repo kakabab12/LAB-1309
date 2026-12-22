@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/08_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../assets/readme/08_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/08_dark.webp">
   <img src="../assets/readme/08_light.webp" width="100%" alt="ACT 로 통을 순서대로 쌓기. 시연을 일정하게 만들면 얼마나 좋아지는지 시뮬레이션으로 다시 재서 논문으로 냈습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>ACT 적재 논문</b><br>
 이전: <a href="../07_물체/README.md">물체</a> &nbsp;·&nbsp; 다음: <a href="../09_주간보고/README.md">주간보고</a></sub></p>

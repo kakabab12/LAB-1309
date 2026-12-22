@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/09_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/09_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/09_dark.svg">
   <img src="../assets/readme/09_light.svg" width="100%" alt="주간보고. 랩미팅 슬라이드와 영어 발표 대본을 날짜별로 모았습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>주간보고</b><br>
 이전: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a> &nbsp;·&nbsp; 다음: <a href="../10_문서/README.md">문서</a></sub></p>

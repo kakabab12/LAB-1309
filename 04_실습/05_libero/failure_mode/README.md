@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_failure_mode_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_failure_mode_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_failure_mode_dark.svg">
   <img src="../../../assets/readme/libero_failure_mode_light.svg" width="100%" alt="전환은 어떻게 실패하는가. 물체는 잘 놓지만, 6 cm 안에서 왔다 갔다 하다 시간이 끝납니다 (2026-09-18)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>전환은 어떻게 실패하는가</b><br>
 이전: <a href="../latency/README.md">추론이 늦으면 어떻게 되나</a> &nbsp;·&nbsp; 다음: <a href="../boundary/README.md">어디까지 흔들어도 작동하나</a></sub></p>

@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_hypothesis_check_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_hypothesis_check_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_hypothesis_check_dark.svg">
   <img src="../../../assets/readme/libero_hypothesis_check_light.svg" width="100%" alt="팔 위치가 전환 성공을 가르나. 에피소드 112개를 보니 아니었습니다 (2026-09-17)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>팔 위치가 전환 성공을 가르나</b><br>
 이전: <a href="../lora_v1/README.md">LoRA 1차 학습</a> &nbsp;·&nbsp; 다음: <a href="../naturalness/README.md">움직임이 얼마나 자연스러운가</a></sub></p>

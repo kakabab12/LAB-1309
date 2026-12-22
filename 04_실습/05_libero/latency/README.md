@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_latency_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_latency_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_latency_dark.svg">
   <img src="../../../assets/readme/libero_latency_light.svg" width="100%" alt="추론이 늦으면 어떻게 되나. 0.5초만 늦어도 90% → 12% 로 떨어집니다 (2026-09-18)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>추론이 늦으면 어떻게 되나</b><br>
 이전: <a href="../lora_v2/README.md">LoRA 2차 학습</a> &nbsp;·&nbsp; 다음: <a href="../failure_mode/README.md">전환은 어떻게 실패하는가</a></sub></p>

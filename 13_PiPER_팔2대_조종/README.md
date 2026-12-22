@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/13_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../assets/readme/13_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/13_dark.webp">
   <img src="../assets/readme/13_light.webp" width="100%" alt="두 손으로 로봇팔 두 대 조종. 왼손은 왼팔을, 오른손은 오른팔을 움직이고 두 팔이 부딪히지 않게 막습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 팔 2대 조종</b><br>
 이전: <a href="../12_PiPER_조작법_및_설치법/README.md">PiPER 조작법과 설치법</a></sub></p>
@@ -16,12 +16,12 @@
 <a href="../12_PiPER_조작법_및_설치법/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_13_2_dark.svg"><img src="../assets/readme/btn_13_2_light.svg" height="38" alt="설치와 CAN 연결"></picture></a>
 </p>
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/stats_13_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/stats_13_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/stats_13_dark.svg">
   <img src="../assets/readme/stats_13_light.svg" width="100%" alt="왼손 · 오른손이 잡힌 비율 96 · 94% (두 손 녹화 366장면, 손 9점, 12/11), 막대를 두 팔로 같이 들기 4 / 4 (시뮬, 각본으로 만든 손, 12/1), 손 방향이 장면마다 바뀐 크기 13.9° → 8.3° (손 점 21개 → 9개, 12/11), 처음 자세로 돌아간 관절 차 0.32° 안 (실물 한 대, 1.5초, 12/18)">
-</picture>
+</picture></p>
 
 <!-- readme-header:end -->
 

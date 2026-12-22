@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../../assets/readme/08_upload_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../../assets/readme/08_upload_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../../assets/readme/08_upload_dark.svg">
   <img src="../../../../assets/readme/08_upload_light.svg" width="100%" alt="학회에 올린 파일. 2026-10-14 최종본, 프로시딩 게재용과 서면 심사용">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">ACT 적재 논문</a> / <b>학회에 올린 파일</b><br>
 이전: <a href="../../포스터/README.md">학회 포스터</a> &nbsp;·&nbsp; 다음: <a href="../../../코드/README.md">시뮬레이션 코드</a></sub></p>

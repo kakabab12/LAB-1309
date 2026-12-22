@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/04_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../assets/readme/04_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/04_dark.svg">
   <img src="../assets/readme/04_light.svg" width="100%" alt="실습. 직접 돌리고 수치를 남긴 실습과, LIBERO 시기의 본 실험입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>실습</b><br>
 이전: <a href="../03_일지/README.md">연구 일지</a> &nbsp;·&nbsp; 다음: <a href="../05_로봇팔_제원/README.md">로봇팔 제원</a></sub></p>

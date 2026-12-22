@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_retreat_ablation_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_retreat_ablation_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_retreat_ablation_dark.svg">
   <img src="../../../assets/readme/libero_retreat_ablation_light.svg" width="100%" alt="처음 자세 복귀, 무엇이 효과를 냈나. 회전만 복구 12%, 위치만 64%, 둘 다 89% (2026-09-16)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>처음 자세 복귀, 무엇이 효과를 냈나</b><br>
 이전: <a href="../pose_sensitivity/README.md">시작 자세를 얼마나 틀면 무너지나</a> &nbsp;·&nbsp; 다음: <a href="../lora_v1/README.md">LoRA 1차 학습</a></sub></p>

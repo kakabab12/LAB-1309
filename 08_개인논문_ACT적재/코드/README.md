@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/08_code_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/08_code_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/08_code_dark.svg">
   <img src="../../assets/readme/08_code_light.svg" width="100%" alt="시뮬레이션 코드. 장면 만들기, 시연 만들기, ACT 학습과 평가">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">ACT 적재 논문</a> / <b>시뮬레이션 코드</b><br>
 이전: <a href="../논문/제출_1014/업로드용/README.md">학회에 올린 파일</a> &nbsp;·&nbsp; 다음: <a href="../물체/README.md">로봇팔과 실험 물체 STL</a></sub></p>

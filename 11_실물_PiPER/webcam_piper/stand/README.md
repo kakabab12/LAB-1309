@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/11_stand_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/11_stand_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/11_stand_dark.svg">
   <img src="../../../assets/readme/11_stand_light.svg" width="100%" alt="C920 스탠드. 나사 없이 끼워 맞추는 높이 60 cm 카메라 기둥">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실물 PiPER</a> / <a href="../README.md">webcam_piper</a> / <b>C920 스탠드</b><br>
 다음: <a href="../stand_high/README.md">APC930 높은 기둥</a></sub></p>

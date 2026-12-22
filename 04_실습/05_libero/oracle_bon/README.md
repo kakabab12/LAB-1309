@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_oracle_bon_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_oracle_bon_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_oracle_bon_dark.svg">
   <img src="../../../assets/readme/libero_oracle_bon_light.svg" width="100%" alt="좋은 후보가 있기는 한가. 같은 상태에서 노이즈만 바꿔 8번씩 끝까지 해 봤습니다 (2026-09-18)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>좋은 후보가 있기는 한가</b><br>
 이전: <a href="../noise_seed/README.md">생성 노이즈가 결과를 가른다</a> &nbsp;·&nbsp; 다음: <a href="../steerability/README.md">물체를 쥐면 지시문이 덜 들린다</a></sub></p>

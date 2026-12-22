@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../assets/readme/11_point_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_dark.webp">
   <img src="../../assets/readme/11_point_light.webp" width="100%" alt="사람 손 영상으로 로봇 가르치기. 논문 Point Policy 방식을 PiPER 에 맞춰 시뮬레이션으로 확인했습니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>point_policy</b><br>
 이전: <a href="../webcam_piper/README.md">webcam_piper</a> &nbsp;·&nbsp; 다음: <a href="../real_piper/README.md">real_piper</a></sub></p>

@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_steerability_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/libero_steerability_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/libero_steerability_dark.svg">
   <img src="../../../assets/readme/libero_steerability_light.svg" width="100%" alt="물체를 쥐면 지시문이 덜 들린다. 쥔 직후 지시문의 영향력이 61% 떨어집니다 (2026-09-21)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">실습</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>물체를 쥐면 지시문이 덜 들린다</b><br>
 이전: <a href="../oracle_bon/README.md">좋은 후보가 있기는 한가</a> &nbsp;·&nbsp; 다음: <a href="../b_effect/README.md">전환의 난이도는 무엇을 새로 시키느냐가 정한다</a></sub></p>

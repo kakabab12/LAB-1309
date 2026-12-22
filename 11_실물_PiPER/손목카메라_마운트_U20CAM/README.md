@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_mount_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/11_mount_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_mount_dark.svg">
   <img src="../../assets/readme/11_mount_light.svg" width="100%" alt="손목 카메라 마운트. U20CAM 을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>손목 카메라 마운트</b><br>
 이전: <a href="../real_piper/README.md">real_piper</a></sub></p>

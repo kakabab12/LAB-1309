@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/06_piper_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../assets/readme/06_piper_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/06_piper_dark.webp">
   <img src="../../assets/readme/06_piper_light.webp" width="100%" alt="PiPER 결과. 실물 팔을 그대로 옮긴 시뮬레이션에서 물체를 집어 판에 놓은 성공률입니다">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">결과물</a> / <b>PiPER</b><br>
 다음: <a href="../Panda/README.md">Panda</a></sub></p>

@@ -1,11 +1,11 @@
 <!-- readme-header:start (assets/readme/build.py 가 만듦) -->
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/06_panda_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/06_panda_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/06_panda_dark.svg">
   <img src="../../assets/readme/06_panda_light.svg" width="100%" alt="Panda 결과 (기록용). LIBERO-Goal 시뮬레이터의 Franka Panda, 마지막 모델 v6c3 (2026-10-03)">
-</picture>
+</picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">결과물</a> / <b>Panda</b><br>
 이전: <a href="../PiPER/README.md">PiPER</a></sub></p>
