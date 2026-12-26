@@ -20,7 +20,7 @@ import numpy as np
 
 import common
 from common import load_task
-from episode_io import list_episodes, load_meta, proj_matrices
+from episode_io import err_limit, flat_px, list_episodes, load_meta, proj_matrices
 from geometry import triangulate
 from piper_kin import HOME_Q, PiperKin
 from points import HAND_IDS, HandToRobot, desk_to_robot, rot_angle_deg, robot_points
@@ -79,8 +79,9 @@ def process(ep, task, kin, max_err=25.0, smooth_k=5, solver=None, kind="v1m", ro
     hands = np.load(ep / "hands2d.npz")
     objs = np.load(ep / "objects2d.npz")
     ids = list(range(21)) if rot == "palm5" else list(HAND_IDS)
-    H, herr = tri_track(Ps, hands["cam0"][:, ids], hands["cam1"][:, ids], max_err)
-    O, oerr = tri_track(Ps, objs["cam0"], objs["cam1"], max_err)
+    max_err = err_limit(meta, max_err)
+    H, herr = tri_track(Ps, *flat_px(meta, [hands["cam0"][:, ids], hands["cam1"][:, ids]]), max_err)     # 12/23 렌즈 휨을 편 점으로
+    O, oerr = tri_track(Ps, *flat_px(meta, [objs["cam0"], objs["cam1"]]), max_err)
     # 손을 처음·마지막으로 찾은 장면 사이만 쓴다
     hand_ok = ~np.isnan(H).any(axis=(1, 2))
     if hand_ok.sum() < 10:

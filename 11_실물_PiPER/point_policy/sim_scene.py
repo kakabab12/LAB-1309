@@ -51,13 +51,48 @@ def look_at(pos, target, up=(0, 0, 1)):
 
 
 def cv_camera(calib, task):
-    """webcam_piper TableCalib (책상 → 카메라, OpenCV) → 시뮬 카메라 자리 (로봇 좌표 위치, 사원수, 세로 시야각, 크기)."""
+    """webcam_piper TableCalib (책상 → 카메라, OpenCV) → 시뮬 카메라 자리 (로봇 좌표 위치, 사원수, 세로 시야각, 크기).
+    치우친 가운데와 렌즈 휨은 들어가지 않는다: 이 카메라로 그린 그림의 점은 PiperSim.project 로 구한다.
+    calib.project 와 맞는 그림이 필요하면 LensView 를 쓴다."""
     R, t = np.asarray(calib.R), np.asarray(calib.t)
     pos = -R.T @ t + np.asarray(task["desk_origin_robot"])
     axes_cv = R.T                                   # 열 = 카메라 x(오른쪽)·y(아래)·z(앞) 의 세계 방향
     mj = np.c_[axes_cv[:, 0], -axes_cv[:, 1], -axes_cv[:, 2]]
     fovy = math.degrees(2 * math.atan(calib.h / (2 * calib.f)))
     return pos, _mat_to_quat(mj), fovy, (calib.w, calib.h)
+
+
+class LensView:
+    """카메라 보정 그대로 찍힌 그림 (12/27): 치우친 가운데(cx, cy)와 렌즈 휨까지.
+    MuJoCo 카메라는 가운데가 화면 한가운데이고 휨이 없어서, cv_camera 로 바로 그리면 calib.project 와 어긋난다
+    (12/9 보정으로 카메라 0 이 왼쪽 16·아래 39 px). 그래서 같은 자리에서 조금 넓게 그린 뒤,
+    보정한 화면의 점마다 그 광선이 지나는 자리의 색을 가져온다. 결과 그림에서는 calib.project 가 곧 참 화면 위치다.
+
+      view = LensView(calib, task);  sim = PiperSim(task, cams={"cam0": view.cam}, offscreen=view.size)
+      img = view.render(sim, "cam0")"""
+
+    def __init__(self, calib, task, margin=4):
+        import cv2
+        W, H, K, dist = calib.w, calib.h, calib.K, calib.dist
+        u, v = np.meshgrid(np.arange(W, dtype=np.float64), np.arange(H, dtype=np.float64))
+        px = np.stack([u, v], -1).reshape(-1, 1, 2)
+        n = cv2.undistortPointsIter(px, K, dist, None, None, (3, 50, 1e-10)).reshape(-1, 2)      # 화면 점 → 광선 (X/Z, Y/Z)
+        back = cv2.projectPoints(np.c_[n, np.ones(len(n))], np.zeros(3), np.zeros(3), K, dist)[0].reshape(-1, 2)
+        err = float(np.abs(back - px.reshape(-1, 2)).max())
+        if not err < 0.1:
+            raise ValueError(f"렌즈 휨을 화면 끝까지 거꾸로 풀 수 없음 (되돌림 오차 {err:.2f} px)")
+        f = calib.f
+        w, h = (2 * (int(np.ceil(f * a)) + margin) for a in np.abs(n).max(0))                    # 모든 광선이 들어오는 크기
+        pos, quat, _, _ = cv_camera(calib, task)
+        self.size = (w, h)
+        self.cam = (pos, quat, math.degrees(2 * math.atan(h / (2 * f))), self.size)
+        # OpenCV 는 화소 가운데가 정수, MuJoCo 그림은 화면 가운데가 w/2 (화소 가운데 + 0.5) → 0.5 를 뺀다
+        self.mx = (f * n[:, 0] + w / 2 - 0.5).reshape(H, W).astype(np.float32)
+        self.my = (f * n[:, 1] + h / 2 - 0.5).reshape(H, W).astype(np.float32)
+
+    def render(self, sim, cam, **kw):
+        import cv2
+        return cv2.remap(sim.render(cam, *self.size, **kw), self.mx, self.my, cv2.INTER_LINEAR)
 
 
 class PiperSim:

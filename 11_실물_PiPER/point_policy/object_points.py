@@ -21,7 +21,7 @@ import torch
 
 import common  # noqa: F401
 from common import load_task
-from episode_io import list_episodes, load_meta, proj_matrices
+from episode_io import calibs, err_limit, flat_px, list_episodes, load_meta, proj_matrices
 from geometry import triangulate
 
 
@@ -98,20 +98,21 @@ class Dino:
         return np.array(out), np.array(conf)
 
 
-def plane_sweep(maps2, Ps, z, area=((-0.30, 0.35), (-0.35, 0.35)), step=0.003, radius=0.04, delta=0.05):
+def plane_sweep(maps2, cs, z, area=((-0.30, 0.35), (-0.35, 0.35)), step=0.003, radius=0.04, delta=0.05):
     """두 카메라 유사도 지도를 높이 z 의 책상 위 격자에 비춰 더한다 → 가장 비슷한 곳 둘레의 무게중심 (책상 좌표 3D).
     첫 장면에는 물체가 책상에 놓여 있어 기준 시범에서 잰 높이 z 를 그대로 쓸 수 있다 (11/27).
     두 화면을 한 3D 점으로 묶으니 두 화면 점이 처음부터 서로 맞는다."""
     xs = np.arange(area[0][0], area[0][1], step)
     ys = np.arange(area[1][0], area[1][1], step)
     X, Y = np.meshgrid(xs, ys, indexing="ij")
-    P3 = np.c_[X.ravel(), Y.ravel(), np.full(X.size, z), np.ones(X.size)]
+    P3 = np.c_[X.ravel(), Y.ravel(), np.full(X.size, z)]
     score = np.zeros(X.size)
-    for m, P in zip(maps2, Ps):
+    for m, c in zip(maps2, cs):                                     # 12/23 카메라 보정으로 비춘다 (렌즈 휨까지, 찍힌 화면 자리)
         H, W = m.shape
-        q = P3 @ P.T
-        u, v = q[:, 0] / q[:, 2], q[:, 1] / q[:, 2]
-        ok = (q[:, 2] > 0) & (u >= 0) & (u <= W - 1) & (v >= 0) & (v <= H - 1)
+        u, v = c.project(P3).T
+        Xc = P3 @ c.R.T + c.t
+        flat = Xc[:, :2] / np.maximum(Xc[:, 2:], 1e-6) * c.f          # 휨 없이 본 자리: 화면에서 크게 벗어난 점은 휨 식이 화면 안으로 접어 넣을 수 있어 뺀다
+        ok = (Xc[:, 2] > 0) & (np.abs(flat[:, 0]) < 0.6 * W) & (np.abs(flat[:, 1]) < 0.6 * H) & (u >= 0) & (u <= W - 1) & (v >= 0) & (v <= H - 1)
         mm = m.float().cpu().numpy()
         val = np.full(X.size, -2.0)
         ui, vi = np.clip(np.round(u).astype(int), 0, W - 1), np.clip(np.round(v).astype(int), 0, H - 1)
@@ -192,7 +193,7 @@ def main():
         for name, cl in ann["episodes"].items():
             imgs = [read_frames(folder / name / f"cam{c}.avi")[0] for c in range(2)]
             pts = [np.array(cl[f"cam{c}"], float) for c in range(2)]
-            X, _ = triangulate(proj_matrices(load_meta(folder / name)), pts)
+            X, _ = triangulate(proj_matrices(load_meta(folder / name)), flat_px(load_meta(folder / name), pts))
             refs.append((name, imgs, pts, X[:, 2]))       # 첫 장면 물체 점 높이 (책상 좌표 m): 다른 시범 첫 장면에도 같다고 봄
         report = []
         for ep in list_episodes(folder):
@@ -209,27 +210,27 @@ def main():
             else:
                 if dino is None:
                     dino = Dino(dev)
-                Ps = proj_matrices(meta)
+                cs = calibs(meta)
                 K = len(refs[0][2][0])
                 best = [None] * K                                # (유사도, 3D 점, 기준 이름)
                 for name, imgs, pts, z in refs:
                     maps = [dino.sim_maps(imgs[c], pts[c], frames[c][0]) for c in range(2)]
                     for k in range(K):
-                        c3, sc = plane_sweep([maps[0][k], maps[1][k]], Ps, z[k], radius=radii[k])
+                        c3, sc = plane_sweep([maps[0][k], maps[1][k]], cs, z[k], radius=radii[k])
                         if best[k] is None or sc > best[k][0]:
                             best[k] = (sc, c3, name)
                     del maps
                 pts3 = np.array([b[1] for b in best])
                 sims = [round(b[0], 3) for b in best]
                 info["ref"] = [b[2] for b in best]
-                first = [np.array([(P @ np.r_[p, 1])[:2] / (P @ np.r_[p, 1])[2] for p in pts3]) for P in Ps]
+                first = [c.project(pts3) for c in cs]
                 info["first"] = "dinov2-plane"
                 info["dino_sim"] = sims
                 if min(sims) < 0.7:
                     info["warn"] = f"옮긴 점 유사도 {min(sims):.2f} < 0.7: 첫 장면을 확인하고, 틀리면 annotate.py --ep {ep.name}"
-            _, err = triangulate(proj_matrices(meta), [first[0], first[1]])
+            _, err = triangulate(proj_matrices(meta), flat_px(meta, first))
             info["first_stereo_px"] = np.round(err, 1).tolist()
-            if np.any(err > a.max_err):
+            if np.any(err > err_limit(meta, a.max_err)):
                 info["warn"] = f"첫 점 두 화면 어긋남 {np.max(err):.0f}px > {a.max_err}: annotate.py --ep {ep.name} 로 직접 찍어 주세요"
             if cot is None:
                 cot = torch.hub.load("facebookresearch/co-tracker", "cotracker3_offline", trust_repo=True).to(dev).eval()

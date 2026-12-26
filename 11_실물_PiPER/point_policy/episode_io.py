@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np
 
 import common  # noqa: F401
-from geometry import TableCalib, proj_matrix
+from geometry import TableCalib, proj_matrix, px_scale
 
 
 def list_episodes(folder):
@@ -45,3 +45,14 @@ def calibs(meta):
 
 def proj_matrices(meta):
     return [proj_matrix(c) for c in calibs(meta)]
+
+
+def flat_px(meta, pts, cs=None):
+    """두 카메라의 찍힌 화면 점 [(…, 2), (…, 2)] → 렌즈 휨을 편 점 (12/23). proj_matrices 로 삼각측량하기 전에 꼭 쓴다.
+    파일(hands2d, objects2d, annotations)에는 찍힌 그대로 두고 계산할 때만 편다. 렌즈 값이 없는 옛 시범은 그대로 나온다."""
+    return [c.undistort_px(p) for c, p in zip(cs or calibs(meta), pts)]
+
+
+def err_limit(meta, max_err):
+    """두 화면 어긋남 기준 px (가로 1280 기준) 를 이 시범의 화면 크기로."""
+    return max_err * px_scale(calibs(meta)[0].w)
