@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_switch_experiment_light.svg" width="100%" alt="첫 태스크 전환 실험. 지시를 바꾸는 방법 4가지를 600번 비교했습니다 (2026-09-14)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>첫 태스크 전환 실험</b><br>
+<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>첫 태스크 전환 실험</b><br>
 다음: <a href="../pose_sensitivity/README.md">시작 자세를 얼마나 틀면 무너지나</a></sub></p>
 
 > [!NOTE]

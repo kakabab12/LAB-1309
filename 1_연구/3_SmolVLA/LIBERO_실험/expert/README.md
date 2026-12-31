@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_expert_light.svg" width="100%" alt="모델에게 무엇을 가르치면 되는가. 내려놓기와 다음 일 근처로 가기, 두 동작이었습니다 (2026-09-28)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>모델에게 무엇을 가르치면 되는가</b><br>
+<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>모델에게 무엇을 가르치면 되는가</b><br>
 이전: <a href="../b_effect/README.md">전환의 난이도는 무엇을 새로 시키느냐가 정한다</a> &nbsp;·&nbsp; 다음: <a href="../realtime/README.md">실제 로봇 조건 실험</a></sub></p>
 
 > [!NOTE]

@@ -97,8 +97,8 @@
 저장소 전체는 2 GB 라 오래 걸립니다. 필요한 폴더만 받으려면 이렇게 합니다 (예: 팔 2대 조종).
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/kakabab12/KMU-CVPR-LAB-1309.git
-cd KMU-CVPR-LAB-1309
+git clone --depth 1 --filter=blob:none --sparse https://github.com/kakabab12/LAB-1309.git
+cd LAB-1309
 git sparse-checkout set 2_PiPER_로봇팔/2_팔2대_조종
 ```
 
@@ -132,7 +132,7 @@ Point Policy 는 팔 2대 조종의 카메라 코드를 같이 씁니다. 그래
 <a href="4_공부/용어사전.md#mujoco"><img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-Simulation-4B5563?style=flat-square"></a>
 <a href="4_공부/용어사전.md#piper"><img alt="AgileX PiPER" src="https://img.shields.io/badge/AgileX-PiPER-2A6F97?style=flat-square"></a>
 <a href="4_공부/용어사전.md#opencv"><img alt="OpenCV MediaPipe" src="https://img.shields.io/badge/OpenCV-MediaPipe-5C3EE8?style=flat-square&logo=opencv&logoColor=white"></a>
-<a href="https://github.com/kakabab12/KMU-CVPR-LAB-1309/commits/main"><img alt="last update" src="https://img.shields.io/github/last-commit/kakabab12/KMU-CVPR-LAB-1309?style=flat-square&label=last%20update&color=555"></a><br>
+<a href="https://github.com/kakabab12/LAB-1309/commits/main"><img alt="last update" src="https://img.shields.io/github/last-commit/kakabab12/LAB-1309?style=flat-square&label=last%20update&color=555"></a><br>
 <sub>기술 이름을 누르면 무엇이고 이 연구 어디에 썼는지 볼 수 있습니다. <a href="4_공부/용어사전.md#readme-배지에-나온-기술">용어사전</a></sub>
 
 </div>

@@ -7,7 +7,7 @@
   <img src="../../../../../../assets/readme/08_template_light.svg" width="100%" alt="포스터 템플릿. Genigraphics 연구 포스터 템플릿 (CC BY-SA 4.0)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../../../README.md">연구</a> / <a href="../../../../README.md">ACT 적재 논문</a> / <a href="../../../README.md">시뮬레이션 코드</a> / <b>포스터 템플릿</b><br>
+<p align="center"><sub><a href="../../../../../../README.md">LAB-1309</a> / <a href="../../../../../README.md">연구</a> / <a href="../../../../README.md">ACT 적재 논문</a> / <a href="../../../README.md">시뮬레이션 코드</a> / <b>포스터 템플릿</b><br>
 이전: <a href="../logos/README.md">포스터 로고</a></sub></p>
 
 <!-- readme-header:end -->

@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/07_light.svg" width="100%" alt="물체. 색 블록 장면의 물체 8개: 크기, 색, 3D 프린터용 STL">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>물체</b><br>
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>물체</b><br>
 다음: <a href="../문서/README.md">SmolVLA 문서</a></sub></p>
 
 <!-- readme-header:end -->

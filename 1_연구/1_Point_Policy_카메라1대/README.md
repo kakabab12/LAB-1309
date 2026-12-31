@@ -7,7 +7,7 @@
   <img src="../../assets/readme/16_light.svg" width="100%" alt="Point Policy (카메라 1대). 사람이 맨손으로 일하는 영상을 카메라 한 대로 찍어 로봇을 가르칩니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy (카메라 1대)</b><br>
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy (카메라 1대)</b><br>
 다음: <a href="../2_Point_Policy/README.md">Point Policy</a></sub></p>
 
 <!-- readme-header:end -->

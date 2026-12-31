@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/06_panda_light.svg" width="100%" alt="Panda 결과 (기록용). LIBERO-Goal 시뮬레이터의 Franka Panda, 마지막 모델 v6c3 (2026-10-03)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">결과물</a> / <b>Panda</b><br>
+<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">결과물</a> / <b>Panda</b><br>
 이전: <a href="../PiPER/README.md">PiPER</a></sub></p>
 
 <!-- readme-header:end -->

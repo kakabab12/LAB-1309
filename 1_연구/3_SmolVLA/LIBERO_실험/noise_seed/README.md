@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_noise_seed_light.svg" width="100%" alt="생성 노이즈가 결과를 가른다. 다만 좋은 노이즈는 장면마다 다릅니다 (2026-09-18)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>생성 노이즈가 결과를 가른다</b><br>
+<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>생성 노이즈가 결과를 가른다</b><br>
 이전: <a href="../recovery/README.md">무엇이 policy 를 회복시키는가</a> &nbsp;·&nbsp; 다음: <a href="../oracle_bon/README.md">좋은 후보가 있기는 한가</a></sub></p>
 
 > [!NOTE]

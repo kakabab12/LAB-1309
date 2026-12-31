@@ -7,7 +7,7 @@
   <img src="../assets/readme/g1_light.svg" width="100%" alt="연구. 지금 하는 연구부터 차례로, 주제마다 코드와 결과를 모았습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../README.md">KMU CVPR LAB-1309</a> / <b>연구</b><br>
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>연구</b><br>
 다음: <a href="../2_PiPER_로봇팔/README.md">PiPER 로봇팔</a></sub></p>
 
 <!-- readme-header:end -->

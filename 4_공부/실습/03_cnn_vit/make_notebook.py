@@ -9,7 +9,7 @@ MD, CODE = "markdown", "code"
 CELLS = [
 (MD, """# LAB-1309 실습 1-2 — CNN, ResNet, ViT, 사전학습
 
-[01_딥러닝기초 1-2](https://github.com/kakabab12/KMU-CVPR-LAB-1309/blob/main/4_공부/공부순서/01_딥러닝기초.md) 실습입니다.
+[01_딥러닝기초 1-2](https://github.com/kakabab12/LAB-1309/blob/main/4_공부/공부순서/01_딥러닝기초.md) 실습입니다.
 
 | 과제 | 배우는 것 | 예상 시간 (T4) |
 |---|---|---|

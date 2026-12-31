@@ -7,7 +7,7 @@
   <img src="../../assets/readme/13_light.webp" width="100%" alt="두 손으로 로봇팔 두 대 조종. 왼손은 왼팔을, 오른손은 오른팔을 움직이고 두 팔이 부딪히지 않게 막습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>PiPER 팔 2대 조종</b><br>
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>PiPER 팔 2대 조종</b><br>
 이전: <a href="../1_설치와_조작법/README.md">설치와 조작법</a> &nbsp;·&nbsp; 다음: <a href="../3_팔1대_조종_이전판/README.md">팔 1대 조종 (이전판)</a></sub></p>
 
 <p align="center">

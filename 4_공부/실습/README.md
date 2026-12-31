@@ -7,7 +7,7 @@
   <img src="../../assets/readme/04_light.svg" width="100%" alt="실습. 파이토치, Transformer, CNN 과 ViT 를 직접 돌려 본 실습입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">공부</a> / <b>실습</b><br>
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">공부</a> / <b>실습</b><br>
 이전: <a href="../공부순서/README.md">공부 순서</a> &nbsp;·&nbsp; 다음: <a href="../논문노트/README.md">논문 노트</a></sub></p>
 
 <!-- readme-header:end -->

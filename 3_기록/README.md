@@ -7,7 +7,7 @@
   <img src="../assets/readme/g3_light.svg" width="100%" alt="기록. 연구 일지, 주간보고, 논문 리뷰를 날짜별로 모았습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../README.md">KMU CVPR LAB-1309</a> / <b>기록</b><br>
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>기록</b><br>
 이전: <a href="../2_PiPER_로봇팔/README.md">PiPER 로봇팔</a> &nbsp;·&nbsp; 다음: <a href="../4_공부/README.md">공부</a></sub></p>
 
 <!-- readme-header:end -->

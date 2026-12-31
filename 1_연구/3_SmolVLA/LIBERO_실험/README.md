@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/04_libero_light.svg" width="100%" alt="LIBERO 전환 실험. 물체를 쥔 채 새 지시를 받으면 왜 실패하는지 찾은 9월 실험 요약입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>LIBERO 전환 실험</b><br>
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>LIBERO 전환 실험</b><br>
 이전: <a href="../결과물/README.md">결과물</a> &nbsp;·&nbsp; 다음: <a href="../코드/README.md">SmolVLA 실험 코드</a></sub></p>
 
 > [!NOTE]

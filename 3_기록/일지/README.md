@@ -7,7 +7,7 @@
   <img src="../../assets/readme/03_light.svg" width="100%" alt="연구 일지. 날짜별로 무엇을 했고, 무엇이 되고 안 됐는지 적었습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">기록</a> / <b>연구 일지</b><br>
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">기록</a> / <b>연구 일지</b><br>
 다음: <a href="../주간보고/README.md">주간보고</a></sub></p>
 
 <!-- readme-header:end -->

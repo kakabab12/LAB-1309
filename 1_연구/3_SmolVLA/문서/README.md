@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/10_light.svg" width="100%" alt="SmolVLA 문서. 연구 주제와 논문 방향 초안, 이어받기 안내, 장비와 서버 설치">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>SmolVLA 문서</b><br>
+<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>SmolVLA 문서</b><br>
 이전: <a href="../물체/README.md">물체</a> &nbsp;·&nbsp; 다음: <a href="../결과물/README.md">결과물</a></sub></p>
 
 <!-- readme-header:end -->

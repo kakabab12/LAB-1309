@@ -7,7 +7,7 @@
   <img src="../../assets/readme/05_light.svg" width="100%" alt="로봇팔 제원. 시뮬레이션의 Franka Panda 와 연구실 AgileX PiPER 를 비교합니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>로봇팔 제원</b><br>
+<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>로봇팔 제원</b><br>
 이전: <a href="../4_3D프린트_부품/README.md">3D 프린트 부품</a></sub></p>
 
 <!-- readme-header:end -->

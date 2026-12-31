@@ -7,7 +7,7 @@
   <img src="../assets/readme/g4_light.svg" width="100%" alt="공부. 처음부터 따라 할 수 있는 순서, 실습, 논문 노트, 용어사전입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../README.md">KMU CVPR LAB-1309</a> / <b>공부</b><br>
+<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>공부</b><br>
 이전: <a href="../3_기록/README.md">기록</a></sub></p>
 
 <!-- readme-header:end -->

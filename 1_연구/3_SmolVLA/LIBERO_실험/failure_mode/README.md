@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_failure_mode_light.svg" width="100%" alt="전환은 어떻게 실패하는가. 물체는 잘 놓지만, 6 cm 안에서 왔다 갔다 하다 시간이 끝납니다 (2026-09-18)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>전환은 어떻게 실패하는가</b><br>
+<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>전환은 어떻게 실패하는가</b><br>
 이전: <a href="../latency/README.md">추론이 늦으면 어떻게 되나</a> &nbsp;·&nbsp; 다음: <a href="../boundary/README.md">어디까지 흔들어도 작동하나</a></sub></p>
 
 > [!NOTE]
