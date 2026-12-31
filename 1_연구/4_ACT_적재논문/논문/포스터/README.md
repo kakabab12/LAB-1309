@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/08_poster_light.svg" width="100%" alt="학회 포스터. 대한전자공학회 2026 추계학술대회 포스터 세션 (2026-11-28), 90 × 120 cm">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">ACT 적재 논문</a> / <b>학회 포스터</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">ACT 적재 논문</a> / <b>학회 포스터</b><br>
 이전: <a href="../../실제시스템_사진영상/README.md">실제 시스템 사진과 영상</a> &nbsp;·&nbsp; 다음: <a href="../제출_1014/업로드용/README.md">학회에 올린 파일</a></sub></p>
 
 <!-- readme-header:end -->

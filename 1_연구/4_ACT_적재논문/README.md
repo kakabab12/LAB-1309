@@ -7,7 +7,7 @@
   <img src="../../assets/readme/08_light.webp" width="100%" alt="ACT 로 통을 순서대로 쌓기. 시연을 일정하게 만들면 얼마나 좋아지는지 시뮬레이션으로 다시 재서 논문으로 냈습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>ACT 적재 논문</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">연구</a> / <b>ACT 적재 논문</b><br>
 이전: <a href="../3_SmolVLA/README.md">SmolVLA</a></sub></p>
 
 <p align="center">

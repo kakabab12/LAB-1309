@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_lora_v1_light.svg" width="100%" alt="LoRA 1차 학습. 전환 성공률은 32% 그대로였고, 원인은 데이터 편향이었습니다 (2026-09-16)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>LoRA 1차 학습</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>LoRA 1차 학습</b><br>
 이전: <a href="../retreat_ablation/README.md">처음 자세 복귀, 무엇이 효과를 냈나</a> &nbsp;·&nbsp; 다음: <a href="../hypothesis_check/README.md">팔 위치가 전환 성공을 가르나</a></sub></p>
 
 > [!NOTE]

@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/06_piper_light.webp" width="100%" alt="PiPER 결과. 실물 팔을 그대로 옮긴 시뮬레이션에서 물체를 집어 판에 놓은 성공률입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">결과물</a> / <b>PiPER</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">결과물</a> / <b>PiPER</b><br>
 다음: <a href="../Panda/README.md">Panda</a></sub></p>
 
 <!-- readme-header:end -->

@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/11_real_light.svg" width="100%" alt="실물 PiPER 에서 VLA 돌리기. 시뮬에서 학습한 모델을 실물 팔에 잇는 코드입니다. 실물에서는 아직 돌려 보지 않았습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">SmolVLA 실험 코드</a> / <b>real_piper</b></sub></p>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">SmolVLA 실험 코드</a> / <b>real_piper</b></sub></p>
 
 <!-- readme-header:end -->
 

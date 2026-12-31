@@ -7,7 +7,7 @@
   <img src="../../assets/readme/02_light.svg" width="100%" alt="논문 노트. 읽은 논문을 요약하고, 이 연구 어디에 썼는지 적었습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">공부</a> / <b>논문 노트</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">공부</a> / <b>논문 노트</b><br>
 이전: <a href="../실습/README.md">실습</a></sub></p>
 
 <!-- readme-header:end -->

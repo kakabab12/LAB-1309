@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/pp_code_light.svg" width="100%" alt="코드와 실험 기록. 녹화, 점 뽑기, 학습, 시뮬레이션 평가와 날짜별로 잰 값">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">Point Policy</a> / <b>코드와 실험 기록</b></sub></p>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">Point Policy</a> / <b>코드와 실험 기록</b></sub></p>
 
 <!-- readme-header:end -->
 

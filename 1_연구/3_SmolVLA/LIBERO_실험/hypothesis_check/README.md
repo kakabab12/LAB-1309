@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_hypothesis_check_light.svg" width="100%" alt="팔 위치가 전환 성공을 가르나. 에피소드 112개를 보니 아니었습니다 (2026-09-17)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>팔 위치가 전환 성공을 가르나</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>팔 위치가 전환 성공을 가르나</b><br>
 이전: <a href="../lora_v1/README.md">LoRA 1차 학습</a> &nbsp;·&nbsp; 다음: <a href="../naturalness/README.md">움직임이 얼마나 자연스러운가</a></sub></p>
 
 > [!NOTE]

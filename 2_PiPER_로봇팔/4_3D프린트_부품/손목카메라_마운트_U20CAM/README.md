@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/11_mount_light.svg" width="100%" alt="손목 카메라 마운트. U20CAM 을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">3D 프린트 부품</a> / <b>손목 카메라 마운트</b><br>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">3D 프린트 부품</a> / <b>손목 카메라 마운트</b><br>
 이전: <a href="../카메라기둥_60cm/README.md">카메라 기둥 60 cm</a></sub></p>
 
 <!-- readme-header:end -->

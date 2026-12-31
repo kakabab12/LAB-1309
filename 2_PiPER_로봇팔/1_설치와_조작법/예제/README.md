@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/12_ex_light.svg" width="100%" alt="예제 4개. 상태 읽기, 관절 하나 움직이기, 그리퍼, 멈추기">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">설치와 조작법</a> / <b>예제 4개</b></sub></p>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">설치와 조작법</a> / <b>예제 4개</b></sub></p>
 
 <!-- readme-header:end -->
 

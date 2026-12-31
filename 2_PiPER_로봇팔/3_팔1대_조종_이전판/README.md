@@ -7,7 +7,7 @@
   <img src="../../assets/readme/11_webcam_light.webp" width="100%" alt="웹캠으로 PiPER 한 대 조종. 카메라로 손을 재고 연구실 PC 가 팔을 움직여 시범을 기록합니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>팔 1대 조종 (이전판)</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>팔 1대 조종 (이전판)</b><br>
 이전: <a href="../2_팔2대_조종/README.md">PiPER 팔 2대 조종</a> &nbsp;·&nbsp; 다음: <a href="../4_3D프린트_부품/README.md">3D 프린트 부품</a></sub></p>
 
 <!-- readme-header:end -->

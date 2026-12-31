@@ -7,7 +7,7 @@
   <img src="../assets/readme/11_light.webp" width="100%" alt="PiPER 로봇팔. 설치하고, 손으로 조종하고, 부품을 출력하는 데 필요한 것을 모았습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 로봇팔</b><br>
+<p align="center"><sub><a href="../README.md">KMU CVPR LAB-1309</a> / <b>PiPER 로봇팔</b><br>
 이전: <a href="../1_연구/README.md">연구</a> &nbsp;·&nbsp; 다음: <a href="../3_기록/README.md">기록</a></sub></p>
 
 <p align="center">

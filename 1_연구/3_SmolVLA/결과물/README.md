@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/06_light.webp" width="100%" alt="모델별 결과. 어떤 모델이 어떤 장면에서 얼마나 성공했는지, 표와 4K 시연 GIF 로 모았습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>결과물</b><br>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>결과물</b><br>
 이전: <a href="../문서/README.md">SmolVLA 문서</a> &nbsp;·&nbsp; 다음: <a href="../LIBERO_실험/README.md">LIBERO 전환 실험</a></sub></p>
 
 <!-- readme-header:end -->

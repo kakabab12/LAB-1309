@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_realtime_light.svg" width="100%" alt="실제 로봇 조건 실험. 계산 지연 0.56초를 넣고 쟀습니다 (2026-10-02 ~)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>실제 로봇 조건 실험</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>실제 로봇 조건 실험</b><br>
 이전: <a href="../expert/README.md">모델에게 무엇을 가르치면 되는가</a></sub></p>
 
 > [!NOTE]

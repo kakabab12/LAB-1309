@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/11_stand_light.svg" width="100%" alt="C920 스탠드. 나사 없이 끼워 맞추는 높이 60 cm 카메라 기둥">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">3D 프린트 부품</a> / <b>카메라 기둥 60 cm</b><br>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">3D 프린트 부품</a> / <b>카메라 기둥 60 cm</b><br>
 이전: <a href="../카메라기둥_80cm/README.md">카메라 기둥 80 cm</a> &nbsp;·&nbsp; 다음: <a href="../손목카메라_마운트_U20CAM/README.md">손목 카메라 마운트</a></sub></p>
 
 <!-- readme-header:end -->

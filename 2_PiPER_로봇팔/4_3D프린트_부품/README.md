@@ -7,7 +7,7 @@
   <img src="../../assets/readme/parts_light.svg" width="100%" alt="3D 프린트 부품. 카메라 기둥 두 가지와 손목 카메라 마운트의 STL 파일입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>3D 프린트 부품</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>3D 프린트 부품</b><br>
 이전: <a href="../3_팔1대_조종_이전판/README.md">팔 1대 조종 (이전판)</a> &nbsp;·&nbsp; 다음: <a href="../5_로봇팔_제원/README.md">로봇팔 제원</a></sub></p>
 
 <!-- readme-header:end -->

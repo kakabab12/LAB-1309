@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_naturalness_light.svg" width="100%" alt="움직임이 얼마나 자연스러운가. 돌아간 거리, 멈춘 횟수, 덜컹거림으로 잽니다 (2026-09-17)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>움직임이 얼마나 자연스러운가</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>움직임이 얼마나 자연스러운가</b><br>
 이전: <a href="../hypothesis_check/README.md">팔 위치가 전환 성공을 가르나</a> &nbsp;·&nbsp; 다음: <a href="../training_free/README.md">학습 없이 전환할 수 있을까</a></sub></p>
 
 > [!NOTE]

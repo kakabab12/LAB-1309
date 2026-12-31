@@ -3,7 +3,7 @@
 kind: hero = 사진 배너, banner = 선 그림 배너, small = 하위 문서용 작은 배너
 pics: (파일, 움직이는 그림이면 몇 번째 장면 0~1, 자를 자리 왼쪽·위·오른쪽·아래 비율)
 """
-HOME = "LAB-1309"
+HOME = "KMU CVPR LAB-1309"
 YT = "https://www.youtube.com/shorts/RBSCCwu8Yuc"
 PF = "https://github.com/kakabab12/My_portfolio"
 PAPER = "1_연구/4_ACT_적재논문/논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf"
@@ -20,7 +20,7 @@ sim_act = ("1_연구/4_ACT_적재논문/결과/그림/stack_final_front.png", 0,
 pp = ("1_연구/2_Point_Policy/point_policy/img/pp_sim_4k.gif", .5, (.1, .12, .9, 1))
 
 PAGES = {
-    "README.md": dict(slug="home", kind="hero", eyebrow="LAB-1309  ·  계명대학교 학부연구생 이지용의 연구 기록",
+    "README.md": dict(slug="home", kind="hero", eyebrow="KMU CVPR LAB-1309  ·  계명대학교 학부연구생 이지용의 연구 기록",
                       title="로봇팔에게\n일을 가르치는 연구", sub="말로 시키기, 사람 손 영상으로 가르치기,\n손으로 조종하기를 PiPER 로 해 보고 있습니다",
                       chips=["SmolVLA", "Point Policy", "PiPER", "MuJoCo"], pics=[world, two, hands, act], layout="grid", stats="stats_home",
                       buttons=[("실물 시연 영상", "play", YT, 1), ("모델별 결과", "chart", "1_연구/3_SmolVLA/결과물/README.md"), ("논문 PDF", "doc", PAPER), ("포스터 PDF", "doc", POSTER),
@@ -29,7 +29,7 @@ PAGES = {
 
 
 def add(path, slug, kind, eyebrow, title, sub, **k):
-    PAGES[path + "/README.md"] = dict(slug=slug, kind=kind, eyebrow="LAB-1309  ·  " + eyebrow, title=title, sub=sub, **k)
+    PAGES[path + "/README.md"] = dict(slug=slug, kind=kind, eyebrow="KMU CVPR LAB-1309  ·  " + eyebrow, title=title, sub=sub, **k)
 
 
 # 폴더는 네 묶음 (2026-12-31 에 16개를 다시 나눔). slug 는 그림 파일 이름이라 예전 번호 그대로 둔다

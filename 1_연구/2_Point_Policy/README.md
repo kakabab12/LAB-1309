@@ -7,7 +7,7 @@
   <img src="../../assets/readme/11_point_light.webp" width="100%" alt="사람 손 영상으로 로봇 가르치기. 논문 Point Policy 방식을 PiPER 에 맞춰 시뮬레이션으로 확인했습니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy</b><br>
 이전: <a href="../1_Point_Policy_카메라1대/README.md">Point Policy (카메라 1대)</a> &nbsp;·&nbsp; 다음: <a href="../3_SmolVLA/README.md">SmolVLA</a></sub></p>
 
 <!-- readme-header:end -->

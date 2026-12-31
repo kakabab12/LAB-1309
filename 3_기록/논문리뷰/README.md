@@ -7,7 +7,7 @@
   <img src="../../assets/readme/14_light.svg" width="100%" alt="논문 리뷰. 세미나에서 발표한 논문 리뷰의 슬라이드와 대본입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">기록</a> / <b>논문 리뷰</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">기록</a> / <b>논문 리뷰</b><br>
 이전: <a href="../주간보고/README.md">주간보고</a></sub></p>
 
 <!-- readme-header:end -->

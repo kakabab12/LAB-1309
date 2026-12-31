@@ -7,11 +7,11 @@
   <img src="../../../assets/readme/04_cnn_light.svg" width="100%" alt="CNN, ResNet, ViT, 사전학습. 코랩에서 바로 여는 실습 노트북, 약 25분">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">공부</a> / <a href="../README.md">실습</a> / <b>CNN, ResNet, ViT, 사전학습</b></sub></p>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">공부</a> / <a href="../README.md">실습</a> / <b>CNN, ResNet, ViT, 사전학습</b></sub></p>
 
 <!-- readme-header:end -->
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kakabab12/LAB-1309/blob/main/04_%EC%8B%A4%EC%8A%B5/03_cnn_vit/LAB-1309_1-2_CNN_ViT.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kakabab12/KMU-CVPR-LAB-1309/blob/main/4_%EA%B3%B5%EB%B6%80/%EC%8B%A4%EC%8A%B5/03_cnn_vit/LAB-1309_1-2_CNN_ViT.ipynb)
 
 위 버튼을 누르면 코랩에서 바로 열립니다. **런타임 → 런타임 유형 변경 → T4 GPU** 로 바꾸고 위에서부터 실행하세요. 전체 약 25분.
 

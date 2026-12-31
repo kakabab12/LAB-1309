@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/08_stl_light.svg" width="100%" alt="로봇팔과 실험 물체 STL. SO-101 팔, 카메라 거치대, 분류 통과 큐브의 3D 프린팅 파일">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">ACT 적재 논문</a> / <b>로봇팔과 실험 물체 STL</b><br>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">ACT 적재 논문</a> / <b>로봇팔과 실험 물체 STL</b><br>
 이전: <a href="../코드/README.md">시뮬레이션 코드</a></sub></p>
 
 <!-- readme-header:end -->

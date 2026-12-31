@@ -7,7 +7,7 @@
   <img src="../../assets/readme/15_light.webp" width="100%" alt="말로 시키는 로봇팔 SmolVLA. 일하는 도중 새 명령을 받아도 이어서 해내기, 9월부터 12월까지의 코드와 결과입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>SmolVLA</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">연구</a> / <b>SmolVLA</b><br>
 이전: <a href="../2_Point_Policy/README.md">Point Policy</a> &nbsp;·&nbsp; 다음: <a href="../4_ACT_적재논문/README.md">ACT 적재 논문</a></sub></p>
 
 <!-- readme-header:end -->

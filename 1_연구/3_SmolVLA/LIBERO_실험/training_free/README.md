@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/libero_training_free_light.svg" width="100%" alt="학습 없이 전환할 수 있을까. 방법 세 가지 모두 가장 단순한 전환 32% 를 넘지 못했습니다 (2026-09-17)">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>학습 없이 전환할 수 있을까</b><br>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">LIBERO 전환 실험</a> / <b>학습 없이 전환할 수 있을까</b><br>
 이전: <a href="../naturalness/README.md">움직임이 얼마나 자연스러운가</a> &nbsp;·&nbsp; 다음: <a href="../lora_v2/README.md">LoRA 2차 학습</a></sub></p>
 
 > [!NOTE]

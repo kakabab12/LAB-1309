@@ -7,7 +7,7 @@
   <img src="../../assets/readme/12_light.svg" width="100%" alt="설치와 조작법. PC 에 설치하고 CAN 으로 연결해 팔을 움직이는 순서입니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>설치와 조작법</b><br>
+<p align="center"><sub><a href="../../README.md">KMU CVPR LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>설치와 조작법</b><br>
 다음: <a href="../2_팔2대_조종/README.md">PiPER 팔 2대 조종</a></sub></p>
 
 <!-- readme-header:end -->

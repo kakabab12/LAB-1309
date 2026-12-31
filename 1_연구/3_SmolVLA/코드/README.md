@@ -7,7 +7,7 @@
   <img src="../../../assets/readme/libero_code_light.svg" width="100%" alt="SmolVLA 실험 코드. 연구실 PC 의 코드를 그대로 옮긴 것이라, 학습한 모델이 있어야 돌아갑니다">
 </picture></p>
 
-<p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>SmolVLA 실험 코드</b><br>
+<p align="center"><sub><a href="../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>SmolVLA 실험 코드</b><br>
 이전: <a href="../LIBERO_실험/README.md">LIBERO 전환 실험</a></sub></p>
 
 <!-- readme-header:end -->
@@ -21,7 +21,7 @@
 실물 팔에 잇는 코드는 [real_piper](real_piper/README.md) 에 있습니다. 다른 PC 에서 이어서 하려면 이 폴더를 통째로 복사합니다.
 
 ```bash
-git clone https://github.com/kakabab12/LAB-1309.git
+git clone https://github.com/kakabab12/KMU-CVPR-LAB-1309.git
 cp -r LAB-1309/1_연구/3_SmolVLA/코드/* ~/smolVLA/
 chmod +x ~/smolVLA/*.sh
 ```

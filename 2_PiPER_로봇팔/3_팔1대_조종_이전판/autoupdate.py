@@ -16,7 +16,7 @@ import time
 import urllib.parse
 import urllib.request
 
-REPO, BRANCH = "kakabab12/LAB-1309", "main"
+REPO, BRANCH = "kakabab12/KMU-CVPR-LAB-1309", "main"
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "webcam-piper-updater"}
 

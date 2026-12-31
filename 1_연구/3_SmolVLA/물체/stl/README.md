@@ -7,7 +7,7 @@
   <img src="../../../../assets/readme/07_stl_light.svg" width="100%" alt="색 블록 장면의 실물 부품. 시뮬레이터와 같은 크기의 STL 파일, 단위 mm">
 </picture></p>
 
-<p align="center"><sub><a href="../../../../README.md">LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">물체</a> / <b>색 블록 장면의 실물 부품</b></sub></p>
+<p align="center"><sub><a href="../../../../README.md">KMU CVPR LAB-1309</a> / <a href="../../../README.md">연구</a> / <a href="../../README.md">SmolVLA</a> / <a href="../README.md">물체</a> / <b>색 블록 장면의 실물 부품</b></sub></p>
 
 <!-- readme-header:end -->
 
