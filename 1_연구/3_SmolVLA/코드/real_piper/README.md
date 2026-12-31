@@ -56,7 +56,7 @@
 - PiPER + CAN-USB 어댑터, `pip install piper_sdk python-can` (원격 조종·기록은 WeGo 플러그인 `pip install lerobot_robot_wego_piper`). 펌웨어가 S-V1.8-8 이상이면 `pip install "piper_sdk>=0.7.0a1"`과 설정 `sdk_interface: "v3"`. 설치·CAN·조작법 자세히: LAB-1309 `2_PiPER_로봇팔/1_설치와_조작법`
 - 위 카메라: 책상 윗면에서 **0.85 m 위, 로봇 밑동 바로 위**, 똑바로 아래를 보고, 사진 위쪽 = 로봇 앞. 잘라서 **세로 시야각 75°** 가 나와야 한다 (그보다 좁으면 cameras.py가 멈춤)
 - 손목 카메라: 시뮬과 같은 자리 (손 끝판, RealSense D405 크기, 시야각 75° 정사각형) — `reference/wrist_view.png`와 비슷하게 보이도록
-  - U20CAM 이면 3D 프린트 마운트 (0–70 mm·0–100 mm 그리퍼): LAB-1309 `2_PiPER_로봇팔/4_3D프린트_부품/손목카메라_마운트_U20CAM` — 시뮬 카메라 자리 (J6 축에서 탭 쪽 70 mm)에 온다. U20CAM 세로 시야는 75°보다 좁을 수 있다 (그 README 3절)
+  - U20CAM이면 3D 프린트 마운트 (0–70 mm·0–100 mm 그리퍼): LAB-1309 `2_PiPER_로봇팔/4_3D프린트_부품/손목카메라_마운트_U20CAM` — 시뮬 카메라 자리 (J6 축에서 탭 쪽 70 mm)에 온다. U20CAM 세로 시야는 75°보다 좁을 수 있다 (그 README 3절)
 - 책상: 로봇 밑동을 책상 윗면에 바로 둠 (받침대 없음). 물체·판은 시뮬과 같은 모양·크기·색 (정육면체 4.5 cm, 막대 9×4×4 cm, 원기둥 지름 4.5 cm, 판 9 cm 정사각형 — `piper_sim/worlds/default.json`)
 
 ### 1. CAN·팔 점검
@@ -140,5 +140,5 @@ PIPER_NOPED=1 MUJOCO_GL=egl python real_piper/run_real.py --backend sim --seed 1
    ③ 시뮬 + 실물 섞어 더 학습 ④ 사람이 넘겨받는 교정 (HG-DAgger).
 2. **다듬기 없음**: 시뮬 성적 81% (일 1개)는 다듬기를 켠 숫자다. VLA 혼자는 31~33% 다.
 3. **관절 0점·방향**: 시뮬 모델(MuJoCo Menagerie, 제조사 URDF에서 변환)과 실물 펌웨어가 같다고 가정한다. `check_fk.py`로 먼저 확인.
-4. **그리퍼**: 실물은 손가락 사이 거리 하나만 주므로 두 손가락을 똑같이 나눠 넣는다 (시뮬은 쥘 때 0.8 mm 쯤 다르다).
+4. **그리퍼**: 실물은 손가락 사이 거리 하나만 주므로 두 손가락을 똑같이 나눠 넣는다 (시뮬은 쥘 때 0.8 mm쯤 다르다).
 5. **지연**: 실제 추론 시간이 `latency_steps`와 많이 다르면 접두 길이를 바꿀 것 (실행할 때 출력되는 ms/스텝·추론 횟수로 확인).
