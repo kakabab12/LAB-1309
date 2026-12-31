@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy</b><br>
-이전: <a href="../1_카메라1대로_로봇가르치기/README.md">카메라 한 대로 로봇 가르치기</a> &nbsp;·&nbsp; 다음: <a href="../3_SmolVLA/README.md">SmolVLA</a></sub></p>
+이전: <a href="../1_Point_Policy_카메라1대/README.md">Point Policy (카메라 1대)</a> &nbsp;·&nbsp; 다음: <a href="../3_SmolVLA/README.md">SmolVLA</a></sub></p>
 
 <!-- readme-header:end -->
 
@@ -21,7 +21,7 @@
 | 코드, 날짜별 실험 기록과 숫자 | [point_policy](point_policy/README.md) |
 | 논문을 읽고 발표한 슬라이드와 대본 | [논문 리뷰](../../3_기록/논문리뷰/README.md#2026-12-31-point-policy) |
 | 논문과 같은 것, 다른 것 | [표로 정리](point_policy/README.md#논문과-같은-것-다른-것) |
-| 이 방식을 이어받은 지금 연구 | [카메라 1대로 로봇 가르치기](../1_카메라1대로_로봇가르치기/README.md) |
+| 이 방식을 이어받은 지금 연구 | [Point Policy (카메라 1대)](../1_Point_Policy_카메라1대/README.md) |
 | 같은 손 점으로 팔을 바로 움직이는 프로그램 | [팔 2대 조종](../../2_PiPER_로봇팔/2_팔2대_조종/README.md) |
 
 ## 어떻게 하나

@@ -35,7 +35,7 @@ def add(path, slug, kind, eyebrow, title, sub, **k):
 # 폴더는 네 묶음 (2026-12-31 에 16개를 다시 나눔). slug 는 그림 파일 이름이라 예전 번호 그대로 둔다
 
 add("1_연구", "g1", "banner", "1", "연구", "지금 하는 연구부터 차례로, 주제마다 코드와 결과를 모았습니다", motif="vla")
-add("1_연구/1_카메라1대로_로봇가르치기", "16", "banner", "1 연구  ·  지금 하는 연구", "카메라 한 대로 로봇 가르치기", "사람이 맨손으로 일하는 영상을 카메라 한 대로 찍어 로봇을 가르칩니다", motif="hand_arm")
+add("1_연구/1_Point_Policy_카메라1대", "16", "banner", "1 연구  ·  지금 하는 연구", "Point Policy (카메라 1대)", "사람이 맨손으로 일하는 영상을 카메라 한 대로 찍어 로봇을 가르칩니다", motif="hand_arm")
 add("1_연구/2_Point_Policy", "11_point", "hero", "1 연구", "사람 손 영상으로\n로봇 가르치기", "논문 Point Policy 방식을 PiPER 에 맞춰\n시뮬레이션으로 확인했습니다", name="Point Policy",
     chips=["2026.11 ~ 12", "Point Policy", "시뮬 PiPER"], pics=[pp], layout="one")
 add("1_연구/3_SmolVLA", "15", "hero", "1 연구", "말로 시키는 로봇팔\nSmolVLA", "일하는 도중 새 명령을 받아도 이어서 해내기,\n9월부터 12월까지의 코드와 결과입니다",
