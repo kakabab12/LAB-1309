@@ -52,6 +52,10 @@ add("12_PiPER_조작법_및_설치법", "12", "banner", "12", "PiPER 조작법�
 add("13_PiPER_팔2대_조종", "13", "hero", "13", "두 손으로\n로봇팔 두 대 조종", "왼손은 왼팔을, 오른손은 오른팔을 움직이고\n두 팔이 부딪히지 않게 막습니다",
     name="PiPER 팔 2대 조종", chips=["2026.12", "MediaPipe", "삼각측량", "MuJoCo"], pics=[two, hands], layout="two", stats="stats_13",
     buttons=[("사용 설명서", "book", "13_PiPER_팔2대_조종/사용설명서.md", 1), ("실물 한 대 시험", "chart", "#실물-한-대로-1218"), ("설치와 CAN 연결", "code", "12_PiPER_조작법_및_설치법/README.md")])
+add("14_논문리뷰", "14", "banner", "14", "논문 리뷰", "세미나에서 발표한 논문 리뷰의 슬라이드와 대본입니다", motif="papers")
+add("15_SmolVLA", "15", "hero", "15", "SmolVLA", "일하는 도중 새 명령을 받아도 이어서 해내기,\n9월부터 12월까지 한 일을 한곳에 모았습니다",
+    chips=["2026.09 ~ 12", "SmolVLA", "PiPER", "시뮬레이션"], pics=[world, blocks, panda, (R + "readme_demo_w6r_s1020.gif", .5, (.12, .06, .8, .9))], layout="grid")
+add("16_카메라1대로_로봇가르치기", "16", "banner", "16", "카메라 한 대로 로봇 가르치기", "사람이 맨손으로 일하는 영상을 카메라 한 대로 찍어 로봇을 가르칩니다", motif="hand_arm")
 
 # 04 실습 아래
 add("04_실습/03_cnn_vit", "04_cnn", "small", "04 실습", "CNN, ResNet, ViT, 사전학습", "코랩에서 바로 여는 실습 노트북, 약 25분", motif="terminal")

@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>PiPER 팔 2대 조종</b><br>
-이전: <a href="../12_PiPER_조작법_및_설치법/README.md">PiPER 조작법과 설치법</a></sub></p>
+이전: <a href="../12_PiPER_조작법_및_설치법/README.md">PiPER 조작법과 설치법</a> &nbsp;·&nbsp; 다음: <a href="../14_논문리뷰/README.md">논문 리뷰</a></sub></p>
 
 <p align="center">
 <a href="사용설명서.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/btn_13_0_dark.svg"><img src="../assets/readme/btn_13_0_light.svg" height="38" alt="사용 설명서"></picture></a>

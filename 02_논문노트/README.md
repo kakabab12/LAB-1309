@@ -49,7 +49,7 @@
 - [x] **[ReSteer](ReSteer.md)** 로봇 정책이 말을 듣는 정도를 재는 방법. [조종 가능성 측정](../04_실습/05_libero/steerability/README.md)에 씀
 - [x] **[PIP, Policy Idling](PIP-Policy-Idling.md)** 제자리에서 맴도는 실패. [실패 분석](../04_실습/05_libero/failure_mode/README.md)에서 찾은 것과 같은 현상
 - [x] **[기억과 재개 조사](기억과_재개_조사.md)** 중단한 일을 다시 하는 연구가 있는지 찾아본 기록 (2026-09-18)
-- [x] **Point Policy** (교수님이 알려 주신 논문, 11월) 노트 대신 [직접 만들어 본 기록](../11_실물_PiPER/point_policy/README.md)이 있음
+- [x] **Point Policy** (교수님이 알려 주신 논문, 11월) [발표한 리뷰](../14_논문리뷰/README.md#2026-12-31-point-policy)와 [직접 만들어 본 기록](../11_실물_PiPER/point_policy/README.md)이 있음
 - [ ] **Hi Robot**
 - [ ] RT-H
 - [ ] MemoryVLA
