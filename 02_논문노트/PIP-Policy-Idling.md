@@ -88,7 +88,7 @@ a_δ = σ · s_joints,t  +  (1 − σ) · s_joints,0        σ ∈ [0.6, 1.0]
 
 ### 6-1. 우리가 독립적으로 같은 것을 발견했다
 
-우리는 [실패의 정체](../04_실습/05_libero/failure_mode/README.md)를 파다가 이 현상을 찾았습니다.
+우리는 [실패의 정체](../15_SmolVLA/LIBERO_실험/failure_mode/README.md)를 파다가 이 현상을 찾았습니다.
 
 | | PIP (논문) | 우리 (SmolVLA + LIBERO-Goal, 전환 상황) |
 |---|---|---|

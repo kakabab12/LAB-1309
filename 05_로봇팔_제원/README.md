@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>로봇팔 제원</b><br>
-이전: <a href="../04_실습/README.md">실습</a> &nbsp;·&nbsp; 다음: <a href="../06_결과물/README.md">결과물</a></sub></p>
+이전: <a href="../04_실습/README.md">실습</a> &nbsp;·&nbsp; 다음: <a href="../07_물체/README.md">물체</a></sub></p>
 
 <!-- readme-header:end -->
 

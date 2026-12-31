@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../README.md">LAB-1309</a> / <b>물체</b><br>
-이전: <a href="../06_결과물/README.md">결과물</a> &nbsp;·&nbsp; 다음: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a></sub></p>
+이전: <a href="../05_로봇팔_제원/README.md">로봇팔 제원</a> &nbsp;·&nbsp; 다음: <a href="../08_개인논문_ACT적재/README.md">ACT 적재 논문</a></sub></p>
 
 <!-- readme-header:end -->
 
@@ -58,4 +58,4 @@ PiPER 본 실험에서 쓰는 물체 8개. 시뮬레이터(이번 논문대회)�
 | sim/ | 시뮬레이터(MuJoCo) 물체 정의. 원점은 바닥 가운데, 마찰 1.0, 블록 밀도 400kg/m³(정육면체 약 36g, 막대 약 58g) |
 | img/ | 시뮬레이터에서 찍은 사진 |
 
-장면을 만드는 코드: [04_실습/05_libero/코드/piper_sim/blocks.py](../04_실습/05_libero/코드/piper_sim/blocks.py) (켜는 법 `PIPER_BLOCKS=1`)
+장면을 만드는 코드: [15_SmolVLA/코드/piper_sim/blocks.py](../15_SmolVLA/코드/piper_sim/blocks.py) (켜는 법 `PIPER_BLOCKS=1`)

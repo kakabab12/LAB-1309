@@ -66,7 +66,7 @@ VLM 검증기가 후보마다 점수
 
 ### 왜 중요한가
 
-전환 순간 로봇 팔은 학습 때 본 자세에서 **12~27cm 벗어나** 있습니다 ([ablation](../04_실습/05_libero/retreat_ablation/README.md)) → 전형적인 **OOD 상황**. RoboMonkey 가 OOD 에서 향상 폭이 가장 컸다는 건 **후보를 뽑고 고르는 방식이 우리 문제에 맞을 수 있다**는 근거입니다.
+전환 순간 로봇 팔은 학습 때 본 자세에서 **12~27cm 벗어나** 있습니다 ([ablation](../15_SmolVLA/LIBERO_실험/retreat_ablation/README.md)) → 전형적인 **OOD 상황**. RoboMonkey 가 OOD 에서 향상 폭이 가장 컸다는 건 **후보를 뽑고 고르는 방식이 우리 문제에 맞을 수 있다**는 근거입니다.
 
 ### 참고해서 쓴 곳
 

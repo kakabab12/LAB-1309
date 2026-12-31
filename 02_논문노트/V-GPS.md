@@ -77,7 +77,7 @@
 ### 참고해서 쓴 곳
 
 - `switch_experiment.py --strategy bon` 의 구조 — "정책을 얼리고 후보 중 고르기"
-- [LoRA 1차 망각](../04_실습/05_libero/lora_v1/README.md) 을 피하는 방향의 근거 — 가중치를 안 바꾸면 원래 능력을 잃지 않음
+- [LoRA 1차 망각](../15_SmolVLA/LIBERO_실험/lora_v1/README.md) 을 피하는 방향의 근거 — 가중치를 안 바꾸면 원래 능력을 잃지 않음
 
 ### 앞으로
 

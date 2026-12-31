@@ -141,7 +141,8 @@ def main():
     ap.add_argument("--n", type=int, default=40)
     ap.add_argument("--out", default=None)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--calib", default=str(common.WEBCAM / "calib.json"))
+    cal = common.WEBCAM / "calib.json"                            # 내 카메라 보정이 없으면 연구실 카메라 두 대의 보정 (2026-12-09) 을 쓴다
+    ap.add_argument("--calib", default=str(cal if cal.exists() else common.HERE / "calib_sample.json"))
     ap.add_argument("--hand-px", type=float, default=3.0)
     ap.add_argument("--obj-px", type=float, default=1.0)
     ap.add_argument("--drop", type=float, default=0.03)

@@ -87,7 +87,7 @@ OpenVLA(7B), π0(3B) 같은 VLA 는 성능은 좋지만
 |---|---|---|
 | LIBERO-Goal 기준 점수 | **74%** (`n_action_steps=10`) | [9/14 일지](../03_일지/2026-09-14.md) |
 | 1080 Ti 추론 VRAM | 약 2.2GB (fp32) | 〃 |
-| LoRA 학습 VRAM | 2.67GB (배치 4) | [LoRA 1차](../04_실습/05_libero/lora_v1/README.md) |
+| LoRA 학습 VRAM | 2.67GB (배치 4) | [LoRA 1차](../15_SmolVLA/LIBERO_실험/lora_v1/README.md) |
 
 논문의 LIBERO-Goal 점수보다 낮은데, `n_action_steps` 를 체크포인트 기본값(1)과 다르게 10으로 둔 영향일 수 있습니다 (확인 안 됨).
 
@@ -96,7 +96,7 @@ OpenVLA(7B), π0(3B) 같은 VLA 는 성능은 좋지만
 - **action expert 만 LoRA** — 체크포인트가 원래 그 부분만 학습하도록 설정돼 있음. 전환 실패가 "지시 이해"가 아니라 "동작 생성" 문제였으므로 맞는 선택
 - **chunk 50스텝** → 지시가 바뀌는 순간 **남은 동작을 어떻게 처리하나**(flush/keep/blend/rtc)가 문제가 됨
 - **flow matching** → [RTC](Real-Time-Chunking.md) 를 학습 없이 붙일 수 있었고, [Q-Planning](Q-Planning.md) 식으로 **후보를 여러 개** 뽑을 수도 있음
-- **로봇 상태에 끝단 위치가 직접 들어감** → 팔 위치가 학습 분포에서 벗어나면 입력 자체가 낯설어짐. [ablation](../04_실습/05_libero/retreat_ablation/README.md)에서 위치 복구가 핵심이었던 것과 연결
+- **로봇 상태에 끝단 위치가 직접 들어감** → 팔 위치가 학습 분포에서 벗어나면 입력 자체가 낯설어짐. [ablation](../15_SmolVLA/LIBERO_실험/retreat_ablation/README.md)에서 위치 복구가 핵심이었던 것과 연결
 
 ## 7. 용어
 

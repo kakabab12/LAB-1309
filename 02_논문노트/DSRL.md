@@ -68,14 +68,14 @@ DSRL 의 전제는 **"노이즈가 의미 있는 조종 손잡이"** 라는 것�
 **읽는 법**: 우리 문제에서 DSRL 로 얻을 수 있는 최대치는 **28% → 58%** 입니다.
 나머지 42% 는 노이즈를 어떻게 골라도 안 되므로 **다른 방법**(학습으로 정책 자체를 바꾸기)이 필요합니다.
 
-자세히: [오라클 Best-of-N](../04_실습/05_libero/oracle_bon/README.md), [노이즈 시드](../04_실습/05_libero/noise_seed/README.md)
+자세히: [오라클 Best-of-N](../15_SmolVLA/LIBERO_실험/oracle_bon/README.md), [노이즈 시드](../15_SmolVLA/LIBERO_실험/noise_seed/README.md)
 
 ### 우리가 쓴다면 (1080 Ti 기준)
 
 | 항목 | 설계 |
 |---|---|
 | 조종 시점 | **전환 순간의 첫 chunk** (초반 노이즈가 결정적이라는 증거가 있음) |
-| 상태 특징 | `embed_prefix` 평균 풀링 960차원 (이미 [판정기 실험](../04_실습/05_libero/lora_v2/README.md)에서 공짜로 뽑고 있음) |
+| 상태 특징 | `embed_prefix` 평균 풀링 960차원 (이미 [판정기 실험](../15_SmolVLA/LIBERO_실험/lora_v2/README.md)에서 공짜로 뽑고 있음) |
 | 보상 | LIBERO BDDL goal 성공 (이미 구현) |
 | 학습 | SAC, 노이즈 정책만 (~50만 파라미터) |
 | 주의 | 42% 의 상태에서는 보상이 **항상 0** → 학습 신호가 없다. 쉬운 쌍만으로 먼저 검증할 것 |

@@ -46,8 +46,8 @@
 - [x] **[LIBERO-Plus](LIBERO-Plus.md)** 로봇 초기 상태 교란에 VLA가 취약함을 보임
 - [x] **[LIBERO-PRO](LIBERO-PRO.md)** 지시문을 뜻 없는 글자로 바꿔도 VLA 가 거의 같은 동작을 한다는 것을 보임
 - [x] **[BayesVLA](BayesVLA.md)** VLA 가 지시문을 무시하는 까닭을 데이터 불균형으로 봄
-- [x] **[ReSteer](ReSteer.md)** 로봇 정책이 말을 듣는 정도를 재는 방법. [조종 가능성 측정](../04_실습/05_libero/steerability/README.md)에 씀
-- [x] **[PIP, Policy Idling](PIP-Policy-Idling.md)** 제자리에서 맴도는 실패. [실패 분석](../04_실습/05_libero/failure_mode/README.md)에서 찾은 것과 같은 현상
+- [x] **[ReSteer](ReSteer.md)** 로봇 정책이 말을 듣는 정도를 재는 방법. [조종 가능성 측정](../15_SmolVLA/LIBERO_실험/steerability/README.md)에 씀
+- [x] **[PIP, Policy Idling](PIP-Policy-Idling.md)** 제자리에서 맴도는 실패. [실패 분석](../15_SmolVLA/LIBERO_실험/failure_mode/README.md)에서 찾은 것과 같은 현상
 - [x] **[기억과 재개 조사](기억과_재개_조사.md)** 중단한 일을 다시 하는 연구가 있는지 찾아본 기록 (2026-09-18)
 - [x] **Point Policy** (교수님이 알려 주신 논문, 11월) [발표한 리뷰](../14_논문리뷰/README.md#2026-12-31-point-policy)와 [직접 만들어 본 기록](../11_실물_PiPER/point_policy/README.md)이 있음
 - [ ] **Hi Robot**

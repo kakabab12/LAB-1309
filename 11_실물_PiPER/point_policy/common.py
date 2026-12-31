@@ -8,7 +8,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-WEBCAM = ROOT / "webcam_piper"
+# 연구실 PC 에서는 옆 폴더 webcam_piper 하나를 같이 쓴다. 이 저장소에서는 그 최신판이 13_PiPER_팔2대_조종/piper_pair 에 있다 (12/31)
+WEBCAM = next((p for p in (ROOT.parent / "13_PiPER_팔2대_조종" / "piper_pair",) if p.exists()), ROOT / "webcam_piper")
 if str(WEBCAM) not in sys.path:
     sys.path.append(str(WEBCAM))
 DATA = HERE / "data"

@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>point_policy</b><br>
-이전: <a href="../webcam_piper/README.md">webcam_piper</a> &nbsp;·&nbsp; 다음: <a href="../real_piper/README.md">real_piper</a></sub></p>
+이전: <a href="../webcam_piper/README.md">webcam_piper</a> &nbsp;·&nbsp; 다음: <a href="../손목카메라_마운트_U20CAM/README.md">손목 카메라 마운트</a></sub></p>
 
 <!-- readme-header:end -->
 

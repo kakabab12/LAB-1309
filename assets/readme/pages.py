@@ -8,7 +8,7 @@ YT = "https://www.youtube.com/shorts/RBSCCwu8Yuc"
 PF = "https://github.com/kakabab12/My_portfolio"
 PAPER = "08_개인논문_ACT적재/논문/제출_1014/미리보기/1_프로시딩게재용_교수님1014반영.pdf"
 POSTER = "08_개인논문_ACT적재/논문/포스터/포스터_ACT적재_90x120cm.pdf"
-R = "06_결과물/img/"
+R = "15_SmolVLA/결과물/img/"
 T = "13_PiPER_팔2대_조종/img/"
 two = (T + "시뮬_팔2대_4k.gif", .5, (.14, .13, .86, .73))
 hands = (T + "손9점_웹캠2대_1216.gif", .5, (0, .14, .5, 1))
@@ -21,9 +21,9 @@ pp = ("11_실물_PiPER/point_policy/img/pp_sim_4k.gif", .5, (.1, .12, .9, 1))
 
 PAGES = {
     "README.md": dict(slug="home", kind="hero", eyebrow="LAB-1309  ·  계명대학교 학부연구생 이지용의 연구 기록",
-                      title="일하는 도중\n새 명령도 해내는 로봇팔", sub="A를 옮기다가 B를 시켜도 처음으로 돌아가지 않고\n이어서 끝내는 로봇팔 AI를 연구합니다",
-                      chips=["SmolVLA", "PiPER", "MuJoCo", "모방학습"], pics=[world, two, hands, act], layout="grid", stats="stats_home",
-                      buttons=[("실물 시연 영상", "play", YT, 1), ("모델별 결과", "chart", "06_결과물/README.md"), ("논문 PDF", "doc", PAPER), ("포스터 PDF", "doc", POSTER),
+                      title="로봇팔에게\n일을 가르치는 연구", sub="말로 시키기, 사람 손 영상으로 가르치기,\n손으로 조종하기를 PiPER 로 해 보고 있습니다",
+                      chips=["SmolVLA", "Point Policy", "PiPER", "MuJoCo"], pics=[world, two, hands, act], layout="grid", stats="stats_home",
+                      buttons=[("실물 시연 영상", "play", YT, 1), ("모델별 결과", "chart", "15_SmolVLA/결과물/README.md"), ("논문 PDF", "doc", PAPER), ("포스터 PDF", "doc", POSTER),
                                ("연구 일지", "book", "03_일지/README.md"), ("포트폴리오", "home", PF)]),
 }
 
@@ -35,17 +35,15 @@ def add(path, slug, kind, eyebrow, title, sub, **k):
 add("01_공부순서", "01", "banner", "01", "공부 순서", "딥러닝 기초부터 VLA 논문, 시뮬레이션, 실험 방법까지 14주로 나눴습니다", motif="book")
 add("02_논문노트", "02", "banner", "02", "논문 노트", "읽은 논문을 요약하고, 이 연구 어디에 썼는지 적었습니다", motif="papers")
 add("03_일지", "03", "banner", "03", "연구 일지", "날짜별로 무엇을 했고, 무엇이 되고 안 됐는지 적었습니다", motif="calendar")
-add("04_실습", "04", "banner", "04", "실습", "직접 돌리고 수치를 남긴 실습과, LIBERO 시기의 본 실험입니다", motif="terminal")
+add("04_실습", "04", "banner", "04", "실습", "파이토치, Transformer, CNN 과 ViT 를 직접 돌려 본 실습입니다", motif="terminal")
 add("05_로봇팔_제원", "05", "banner", "05", "로봇팔 제원", "시뮬레이션의 Franka Panda 와 연구실 AgileX PiPER 를 비교합니다", motif="ruler")
-add("06_결과물", "06", "hero", "06", "모델별 결과", "어떤 모델이 어떤 장면에서 얼마나 성공했는지,\n표와 4K 시연 GIF 로 모았습니다",
-    name="결과물", chips=["PiPER", "Panda", "SmolVLA"], pics=[world, blocks, panda, (R + "readme_demo_w6r_s1020.gif", .5, (.12, .06, .8, .9))], layout="grid")
 add("07_물체", "07", "banner", "07", "물체", "색 블록 장면의 물체 8개: 크기, 색, 3D 프린터용 STL", motif="cubes")
 add("08_개인논문_ACT적재", "08", "hero", "08  ·  학술대회 논문", "ACT 로 통을\n순서대로 쌓기", "시연을 일정하게 만들면 얼마나 좋아지는지\n시뮬레이션으로 다시 재서 논문으로 냈습니다",
     name="ACT 적재 논문", chips=["대한전자공학회 2026", "ACT", "SO-101"], pics=[sim_act, act], layout="tall",
     buttons=[("논문 PDF", "doc", PAPER, 1), ("포스터 PDF", "doc", POSTER), ("시뮬레이션 코드", "code", "08_개인논문_ACT적재/코드/README.md"), ("실제 시스템 사진과 영상", "play", "08_개인논문_ACT적재/실제시스템_사진영상/README.md")])
 add("09_주간보고", "09", "banner", "09", "주간보고", "랩미팅 슬라이드와 영어 발표 대본을 날짜별로 모았습니다", motif="slides")
 add("10_문서", "10", "banner", "10", "문서", "연구 주제와 논문 방향 초안, 이어받기 안내, 장비와 서버 설치", motif="folder")
-add("11_실물_PiPER", "11", "hero", "11", "실물 PiPER", "웹캠 원격조종, 사람 손 영상으로 가르치기,\n학습한 VLA 를 실물에 잇는 코드를 모았습니다",
+add("11_실물_PiPER", "11", "hero", "11", "실물 PiPER", "웹캠으로 팔 조종하기, 사람 손 영상으로 가르치기,\n카메라 기둥과 부품을 모았습니다",
     chips=["PiPER", "MediaPipe", "Point Policy"], pics=[pp, hands], layout="two",
     buttons=[("실물 시연 영상", "play", YT, 1), ("팔 두 대 조종 (지금 기준)", "code", "13_PiPER_팔2대_조종/README.md"), ("설치와 조작법", "book", "12_PiPER_조작법_및_설치법/README.md")])
 add("12_PiPER_조작법_및_설치법", "12", "banner", "12", "PiPER 조작법과 설치법", "PC 에 설치하고 CAN 으로 연결해 팔을 움직이는 순서입니다", motif="can")
@@ -53,16 +51,20 @@ add("13_PiPER_팔2대_조종", "13", "hero", "13", "두 손으로\n로봇팔 두
     name="PiPER 팔 2대 조종", chips=["2026.12", "MediaPipe", "삼각측량", "MuJoCo"], pics=[two, hands], layout="two", stats="stats_13",
     buttons=[("사용 설명서", "book", "13_PiPER_팔2대_조종/사용설명서.md", 1), ("실물 한 대 시험", "chart", "#실물-한-대로-1218"), ("설치와 CAN 연결", "code", "12_PiPER_조작법_및_설치법/README.md")])
 add("14_논문리뷰", "14", "banner", "14", "논문 리뷰", "세미나에서 발표한 논문 리뷰의 슬라이드와 대본입니다", motif="papers")
-add("15_SmolVLA", "15", "hero", "15", "SmolVLA", "일하는 도중 새 명령을 받아도 이어서 해내기,\n9월부터 12월까지 한 일을 한곳에 모았습니다",
-    chips=["2026.09 ~ 12", "SmolVLA", "PiPER", "시뮬레이션"], pics=[world, blocks, panda, (R + "readme_demo_w6r_s1020.gif", .5, (.12, .06, .8, .9))], layout="grid")
+add("15_SmolVLA", "15", "hero", "15", "말로 시키는 로봇팔\nSmolVLA", "일하는 도중 새 명령을 받아도 이어서 해내기,\n9월부터 12월까지의 코드와 결과입니다",
+    name="SmolVLA", chips=["2026.09 ~ 12", "SmolVLA", "PiPER", "시뮬레이션"], pics=[world, blocks, panda, (R + "readme_demo_w6r_s1020.gif", .5, (.12, .06, .8, .9))], layout="grid")
 add("16_카메라1대로_로봇가르치기", "16", "banner", "16", "카메라 한 대로 로봇 가르치기", "사람이 맨손으로 일하는 영상을 카메라 한 대로 찍어 로봇을 가르칩니다", motif="hand_arm")
 
 # 04 실습 아래
 add("04_실습/03_cnn_vit", "04_cnn", "small", "04 실습", "CNN, ResNet, ViT, 사전학습", "코랩에서 바로 여는 실습 노트북, 약 25분", motif="terminal")
-add("04_실습/05_libero", "04_libero", "banner", "04 실습", "LIBERO 전환 실험", "물체를 쥔 채 새 지시를 받으면 왜 실패하는지 찾은 9월 실험 요약입니다", motif="bars")
+
+# 15 SmolVLA 아래 (12/31 에 04_실습/05_libero, 06_결과물, 11_실물_PiPER/real_piper 에서 옮김. slug 는 그림 파일 이름이라 그대로 둠)
+add("15_SmolVLA/결과물", "06", "hero", "15 SmolVLA", "모델별 결과", "어떤 모델이 어떤 장면에서 얼마나 성공했는지,\n표와 4K 시연 GIF 로 모았습니다",
+    name="결과물", chips=["PiPER", "Panda", "SmolVLA"], pics=[world, blocks, panda, (R + "readme_demo_w6r_s1020.gif", .5, (.12, .06, .8, .9))], layout="grid")
+add("15_SmolVLA/LIBERO_실험", "04_libero", "banner", "15 SmolVLA", "LIBERO 전환 실험", "물체를 쥔 채 새 지시를 받으면 왜 실패하는지 찾은 9월 실험 요약입니다", motif="bars")
 OLD = ("> [!NOTE]\n> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. "
        "지금 결과는 [저장소 첫 화면]({}README.md)에 있습니다.")
-PAGES["04_실습/05_libero/README.md"]["note"] = OLD.format("../../")
+PAGES["15_SmolVLA/LIBERO_실험/README.md"]["note"] = OLD.format("../../")
 for d, title, sub, motif in [
     ("switch_experiment", "첫 태스크 전환 실험", "지시를 바꾸는 방법 4가지를 600번 비교했습니다 (2026-09-14)", "bars"),
     ("pose_sensitivity", "시작 자세를 얼마나 틀면 무너지나", "팔 10 cm 에 87% → 43%, 손목 30도에 87% → 17% (2026-09-16)", "ruler"),
@@ -75,7 +77,7 @@ for d, title, sub, motif in [
     ("latency", "추론이 늦으면 어떻게 되나", "0.5초만 늦어도 90% → 12% 로 떨어집니다 (2026-09-18)", "gauge"),
     ("failure_mode", "전환은 어떻게 실패하는가", "물체는 잘 놓지만, 6 cm 안에서 왔다 갔다 하다 시간이 끝납니다 (2026-09-18)", "pulse"),
     ("boundary", "어디까지 흔들어도 작동하나", "같은 거리라면 임의로 옮긴 자세보다 실제 전환이 쉬웠습니다 (2026-09-18)", "ruler"),
-    ("recovery", "무엇이 정책을 회복시키는가", "초기 위치에서 7 cm 안까지 들어가야 회복됩니다 (2026-09-18)", "points"),
+    ("recovery", "무엇이 policy 를 회복시키는가", "초기 위치에서 7 cm 안까지 들어가야 회복됩니다 (2026-09-18)", "points"),
     ("noise_seed", "생성 노이즈가 결과를 가른다", "다만 좋은 노이즈는 장면마다 다릅니다 (2026-09-18)", "pulse"),
     ("oracle_bon", "좋은 후보가 있기는 한가", "같은 상태에서 노이즈만 바꿔 8번씩 끝까지 해 봤습니다 (2026-09-18)", "bars"),
     ("steerability", "물체를 쥐면 지시문이 덜 들린다", "쥔 직후 지시문의 영향력이 61% 떨어집니다 (2026-09-21)", "vla"),
@@ -83,12 +85,11 @@ for d, title, sub, motif in [
     ("expert", "모델에게 무엇을 가르치면 되는가", "내려놓기와 다음 일 근처로 가기, 두 동작이었습니다 (2026-09-28)", "arm"),
     ("realtime", "실제 로봇 조건 실험", "계산 지연 0.56초를 넣고 쟀습니다 (2026-10-02 ~)", "gauge"),
 ]:
-    add("04_실습/05_libero/" + d, "libero_" + d, "small", "04 실습  ·  LIBERO 전환 실험", title, sub, motif=motif, note=OLD.format("../../../"))
-add("04_실습/05_libero/코드", "libero_code", "small", "04 실습  ·  LIBERO 전환 실험", "실험 코드 사본", "연구실 PC ~/smolVLA 에 있는 실험 코드를 옮겨 둔 것입니다", motif="terminal")
+    add("15_SmolVLA/LIBERO_실험/" + d, "libero_" + d, "small", "15 SmolVLA  ·  LIBERO 전환 실험", title, sub, motif=motif, note=OLD.format("../../../"))
+add("15_SmolVLA/코드", "libero_code", "small", "15 SmolVLA", "SmolVLA 실험 코드", "연구실 PC 의 코드를 그대로 옮긴 것이라, 학습한 모델이 있어야 돌아갑니다", motif="terminal")
 
-# 06 결과물 아래
-add("06_결과물/PiPER", "06_piper", "hero", "06 결과물", "PiPER 결과", "실물 팔을 그대로 옮긴 시뮬레이션에서\n물체를 집어 판에 놓은 성공률입니다", chips=["10/3 ~ 11/4", "SmolVLA", "디지털 트윈"], pics=[world, blocks], layout="two", name="PiPER")
-add("06_결과물/Panda", "06_panda", "small", "06 결과물", "Panda 결과 (기록용)", "LIBERO-Goal 시뮬레이터의 Franka Panda, 마지막 모델 v6c3 (2026-10-03)", motif="arm", name="Panda")
+add("15_SmolVLA/결과물/PiPER", "06_piper", "hero", "15 SmolVLA  ·  결과물", "PiPER 결과", "실물 팔을 그대로 옮긴 시뮬레이션에서\n물체를 집어 판에 놓은 성공률입니다", chips=["10/3 ~ 11/4", "SmolVLA", "디지털 트윈"], pics=[world, blocks], layout="two", name="PiPER")
+add("15_SmolVLA/결과물/Panda", "06_panda", "small", "15 SmolVLA  ·  결과물", "Panda 결과 (기록용)", "LIBERO-Goal 시뮬레이터의 Franka Panda, 마지막 모델 v6c3 (2026-10-03)", motif="arm", name="Panda")
 add("07_물체/stl", "07_stl", "small", "07 물체", "색 블록 장면의 실물 부품", "시뮬레이터와 같은 크기의 STL 파일, 단위 mm", motif="cubes")
 
 # 08 논문 아래
@@ -110,7 +111,7 @@ add(B + "webcam_piper/stand", "11_stand", "small", "11 실물 PiPER  ·  webcam_
 add(B + "webcam_piper/stand_high", "11_stand_high", "small", "11 실물 PiPER  ·  webcam_piper", "APC930 높은 기둥", "금속 나사 없이 끼워 맞추는 높이 80 cm 카메라 기둥", motif="camera_stand")
 add(B + "point_policy", "11_point", "hero", "11 실물 PiPER", "사람 손 영상으로\n로봇 가르치기", "논문 Point Policy 방식을 PiPER 에 맞춰\n시뮬레이션으로 확인했습니다", name="point_policy",
     chips=["2026.11", "점 9개", "시뮬 PiPER"], pics=[pp], layout="one")
-add(B + "real_piper", "11_real", "small", "11 실물 PiPER", "실물 PiPER 에서 VLA 돌리기", "시뮬에서 학습한 모델을 실물 팔에 잇는 코드입니다. 실물에서는 아직 돌려 보지 않았습니다", motif="vla", name="real_piper")
+add("15_SmolVLA/코드/real_piper", "11_real", "small", "15 SmolVLA  ·  코드", "실물 PiPER 에서 VLA 돌리기", "시뮬에서 학습한 모델을 실물 팔에 잇는 코드입니다. 실물에서는 아직 돌려 보지 않았습니다", motif="vla", name="real_piper")
 add(B + "손목카메라_마운트_U20CAM", "11_mount", "small", "11 실물 PiPER", "손목 카메라 마운트", "U20CAM 을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)", motif="ruler", name="손목 카메라 마운트")
 add("12_PiPER_조작법_및_설치법/예제", "12_ex", "small", "12 PiPER 조작법과 설치법", "예제 4개", "상태 읽기, 관절 하나 움직이기, 그리퍼, 멈추기", motif="terminal")
 

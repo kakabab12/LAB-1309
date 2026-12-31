@@ -8,7 +8,7 @@
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">실물 PiPER</a> / <b>손목 카메라 마운트</b><br>
-이전: <a href="../real_piper/README.md">real_piper</a></sub></p>
+이전: <a href="../point_policy/README.md">point_policy</a></sub></p>
 
 <!-- readme-header:end -->
 

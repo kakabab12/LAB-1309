@@ -22,8 +22,8 @@
 
 > ⚠️ **설치 방법이 바뀌었습니다.** 아래 conda + Python 3.12 + LeRobot main 조합은 현재 동작하지 않습니다
 > (main 브랜치가 Python ≥ 3.12를 요구하고, LIBERO 의존성과 충돌).
-> **실제로 돌아간 명령은 [05_libero/실행방법.md](05_libero/실행방법.md) 를 보세요** (uv + Python 3.10 + LeRobot 0.4.4, 2026-09-16 검증).
-> 5~7단계 실험은 [05_libero/switch_experiment/](05_libero/switch_experiment/README.md) 에서 이어집니다.
+> **실제로 돌아간 명령은 [LIBERO_실험/실행방법.md](../15_SmolVLA/LIBERO_실험/실행방법.md) 를 보세요** (uv + Python 3.10 + LeRobot 0.4.4, 2026-09-16 검증).
+> 5~7단계 실험은 [LIBERO_실험/switch_experiment/](../15_SmolVLA/LIBERO_실험/switch_experiment/README.md) 에서 이어집니다.
 
 ## 1단계. 설치
 
@@ -182,7 +182,7 @@ grep -rn "def eval_policy\|def rollout" src/ | head
 | 5 | 성공 판정은 누가 하나? | 환경의 done/success |
 | 6 | 이미지 전처리는? | 리사이즈, 정규화 |
 
-**결과물**: 흐름도 1장 (손그림도 좋습니다) → `04_실습/05_libero/` 에 저장
+**결과물**: 흐름도 1장 (손그림도 좋습니다) → `15_SmolVLA/LIBERO_실험/` 에 저장
 
 ---
 
