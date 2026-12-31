@@ -20,15 +20,15 @@
 | [포스터_ACT적재_90x120cm.pdf](포스터_ACT적재_90x120cm.pdf) | 인쇄소에 보낼 파일 (90 × 120 cm, 글꼴 포함) |
 | [포스터_미리보기.png](포스터_미리보기.png) | 한눈에 보기 |
 | [발표대본.md](발표대본.md) | 발표 대본 (약 2분, 30초판) + 예상 질문 11개 (11/16, 11/27 낱말 풀어 씀) |
-| [이전_1031_자체디자인/](이전_1031_자체디자인/) | 10/31 에 직접 디자인했던 이전 판 (내용·숫자는 같음) |
+| [이전_1031_자체디자인/](이전_1031_자체디자인/) | 10/31에 직접 디자인했던 이전 판 (내용·숫자는 같음) |
 
 ## 템플릿과 로고 (2026-11-04)
 
 - **템플릿**: Genigraphics 연구 포스터 템플릿, Standard Design, 세로 48″ × 36″ (genigraphics.com/templates).
   - 무료이고, 라이선스는 **CC BY-SA 4.0**. 그래서 오른쪽 아래의 템플릿 출처 줄을 그대로 둠.
-  - 템플릿이 36 × 48 in (3 : 4)라서 90 × 120 cm 로 비율 그대로 줄임 (0.984배).
+  - 템플릿이 36 × 48 in (3 : 4)라서 90 × 120 cm로 비율 그대로 줄임 (0.984배).
   - 템플릿에서 그대로 쓴 것: 파란 제목 띠, 양옆 띠, 아래 띠, 섹션 제목 막대, 테두리 상자, 테마 색과 글꼴 (Calibri + 맑은 고딕).
-  - PowerPoint 의 디자인 → 적용(Variants) → 색에서 색 테마를 바꾸면 띠·막대 색이 같이 바뀜.
+  - PowerPoint의 디자인 → 적용(Variants) → 색에서 색 테마를 바꾸면 띠·막대 색이 같이 바뀜.
 - **대한전자공학회 로고**: 학회 정식 로고 (흰색).
   - 학회 공식 브로셔 표지에서 잘라 씀 (theieie.org/download/brochure_kor_20260109.pdf).
   - 홈페이지에는 작은 이미지만 있음 (228 × 50, 80주년판 496 × 159).
@@ -64,6 +64,6 @@ PYTHONPATH=<python-pptx> python3 paper/poster/make_poster_tpl.py ~/ACT/포스터
 # 이전 자체 디자인 판: paper/poster/make_poster.py
 ```
 
-- 로고 손질: `logos_prep.py` (브로셔 표지 JPEG, 계명대 원본 JPG 를 받아 `logos/` 에 PNG 저장)
-- PDF 는 LibreOffice 로 변환 (맑은 고딕 → Noto Sans CJK KR, Calibri → Carlito 로 대신 그림).
+- 로고 손질: `logos_prep.py` (브로셔 표지 JPEG, 계명대 원본 JPG를 받아 `logos/`에 PNG 저장)
+- PDF는 LibreOffice로 변환 (맑은 고딕 → Noto Sans CJK KR, Calibri → Carlito로 대신 그림).
 - 파일 썸네일: `set_thumbnail.py`

@@ -11,7 +11,7 @@
 이전: <a href="../b_effect/README.md">전환의 난이도는 무엇을 새로 시키느냐가 정한다</a> &nbsp;·&nbsp; 다음: <a href="../realtime/README.md">실제 로봇 조건 실험</a></sub></p>
 
 > [!NOTE]
-> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
 
 <!-- readme-header:end -->
 

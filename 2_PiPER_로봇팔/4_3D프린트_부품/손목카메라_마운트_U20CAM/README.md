@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/11_mount_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/11_mount_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/11_mount_dark.svg">
-  <img src="../../../assets/readme/11_mount_light.svg" width="100%" alt="손목 카메라 마운트. U20CAM 을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)">
+  <img src="../../../assets/readme/11_mount_light.svg" width="100%" alt="손목 카메라 마운트. U20CAM을 PiPER 그리퍼에 다는 3D 프린트 부품 (2026-11-05)">
 </picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">PiPER 로봇팔</a> / <a href="../README.md">3D 프린트 부품</a> / <b>손목 카메라 마운트</b><br>
@@ -156,13 +156,13 @@ M3 나사는 탭에 약 4 mm 들어간다. 탭 두께는 70 mm형 7.9 mm, 100 mm
 
 ## 뽑기
 
-- **방향:** 옆으로 눕혀서 뽑는다. 36 mm 폭 면 하나를 바닥에 댄다. STL 은 이미 이 방향이라 슬라이서에서 그대로 놓으면 된다.
+- **방향:** 옆으로 눕혀서 뽑는다. 36 mm 폭 면 하나를 바닥에 댄다. STL은 이미 이 방향이라 슬라이서에서 그대로 놓으면 된다.
   - 모든 몸통이 같은 단면을 옆으로 민 모양이라 **받침(서포트)이 필요 없다.**
   - 가로 구멍과 홈은 폭 4.3 mm 이하라 작은 다리(브리지)로 뽑힌다.
 - **크기:** 약 58 × 50 mm, 높이 36 mm.
 - **무게:** 꽉 채우면 PLA 약 27 g이고, 채움 40%면 약 15 g으로 어림한다.
 - **설정 (제안):** 층 0.2 mm, 벽 3줄, 채움 40%. PLA 또는 PETG.
-  - 탭에 닿는 패드는 나사로 눌리므로, 오래 쓰려면 PETG가 낫다 (robot-arms#4 와 같은 의견).
+  - 탭에 닿는 패드는 나사로 눌리므로, 오래 쓰려면 PETG가 낫다 (robot-arms#4와 같은 의견).
 
 ## 조립
 

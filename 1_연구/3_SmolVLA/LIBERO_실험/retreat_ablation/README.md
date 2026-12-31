@@ -11,7 +11,7 @@
 이전: <a href="../pose_sensitivity/README.md">시작 자세를 얼마나 틀면 무너지나</a> &nbsp;·&nbsp; 다음: <a href="../lora_v1/README.md">LoRA 1차 학습</a></sub></p>
 
 > [!NOTE]
-> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
 
 <!-- readme-header:end -->
 
@@ -36,7 +36,7 @@
 한 번에 하나씩만 다르게 해서 각 요소의 기여를 봅니다 ([06_실험방법론 6-5](../../../../4_공부/공부순서/06_실험방법론.md)).
 
 - 태스크 쌍 4개(8→7, 4→7, 1→5, 2→5) × 전환 시점 2개(잡은 직후, 들고 이동 중) × 10 에피소드
-- 새로 돌린 것: `release`, `ret_rot`, `ret_pos` 240 에피소드. `flush`, `retreat` 은 [9/14 결과](../switch_experiment/README.md)를 같은 조건으로 재사용
+- 새로 돌린 것: `release`, `ret_rot`, `ret_pos` 240 에피소드. `flush`, `retreat`은 [9/14 결과](../switch_experiment/README.md)를 같은 조건으로 재사용
 
 ```bash
 ./run_ablation_sweep.sh

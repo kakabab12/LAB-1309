@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../assets/readme/11_point_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/11_point_dark.webp">
-  <img src="../../assets/readme/11_point_light.webp" width="100%" alt="사람 손 영상으로 로봇 가르치기. 논문 Point Policy 방식을 PiPER 에 맞춰 시뮬레이션으로 확인했습니다">
+  <img src="../../assets/readme/11_point_light.webp" width="100%" alt="사람 손 영상으로 로봇 가르치기. 논문 Point Policy 방식을 PiPER에 맞춰 시뮬레이션으로 확인했습니다">
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">연구</a> / <b>Point Policy</b><br>
@@ -12,7 +12,7 @@
 
 <!-- readme-header:end -->
 
-논문 [Point Policy](https://arxiv.org/abs/2502.20391) (Haldar, Pinto, CoRL 2025)의 방식을 연구실 로봇팔 PiPER 에 맞춰 직접 만들어 본 것입니다. 사람이 맨손으로 물건을 옮기는 영상만으로 로봇을 가르칩니다.
+논문 [Point Policy](https://arxiv.org/abs/2502.20391) (Haldar, Pinto, CoRL 2025)의 방식을 연구실 로봇팔 PiPER에 맞춰 직접 만들어 본 것입니다. 사람이 맨손으로 물건을 옮기는 영상만으로 로봇을 가르칩니다.
 
 ## 어디에 무엇이 있나
 
@@ -49,5 +49,5 @@ flowchart LR
 ## 아직 측정해 보지 않은 것
 
 - 진짜 사람 손 영상으로 가르치기
-- 실물 PiPER 에서 돌리기
+- 실물 PiPER에서 돌리기
 - 실행할 때 물체 자리도 카메라로 재기 (지금은 시뮬레이터가 알려 주는 값을 씁니다)

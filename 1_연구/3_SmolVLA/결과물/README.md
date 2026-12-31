@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../../assets/readme/06_m_dark.webp">
   <source media="(max-width: 600px)" srcset="../../../assets/readme/06_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/06_dark.webp">
-  <img src="../../../assets/readme/06_light.webp" width="100%" alt="모델별 결과. 어떤 모델이 어떤 장면에서 얼마나 성공했는지, 표와 4K 시연 GIF 로 모았습니다">
+  <img src="../../../assets/readme/06_light.webp" width="100%" alt="모델별 결과. 어떤 모델이 어떤 장면에서 얼마나 성공했는지, 표와 4K 시연 GIF로 모았습니다">
 </picture></p>
 
 <p align="center"><sub><a href="../../../README.md">LAB-1309</a> / <a href="../../README.md">연구</a> / <a href="../README.md">SmolVLA</a> / <b>결과물</b><br>
@@ -23,4 +23,4 @@
 
 성공률은 모두 **학습에 안 쓴 새 배치**(장면 1000번대) 기준이 정식 값이다. 그 전 값(장면 20~49)은 학습 배치와 겹쳐 부풀려진 값이라 따로 표시했다.
 
-[img/](img/) 에는 저장소 첫 화면(README)에 쓰는 그림을 둔다.
+[img/](img/)에는 저장소 첫 화면(README)에 쓰는 그림을 둔다.

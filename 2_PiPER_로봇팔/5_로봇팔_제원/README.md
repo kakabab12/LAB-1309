@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/05_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/05_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/05_dark.svg">
-  <img src="../../assets/readme/05_light.svg" width="100%" alt="로봇팔 제원. 시뮬레이션의 Franka Panda 와 연구실 AgileX PiPER 를 비교합니다">
+  <img src="../../assets/readme/05_light.svg" width="100%" alt="로봇팔 제원. 시뮬레이션의 Franka Panda와 연구실 AgileX PiPER를 비교합니다">
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">PiPER 로봇팔</a> / <b>로봇팔 제원</b><br>

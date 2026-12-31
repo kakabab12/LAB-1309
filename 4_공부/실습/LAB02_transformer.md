@@ -129,7 +129,7 @@ print(ca(action_tokens, image_tokens).shape)      # (2, 10, 128)
 ```
 
 > ⚠️ 위 실습들은 **앞 파일의 클래스를 그대로 씁니다.** 한 파일에 이어서 작성하거나,
-> `from ex07_mha import MultiHeadAttention` 처럼 import 하세요.
+> `from ex07_mha import MultiHeadAttention`처럼 import 하세요.
 
 **직접 해볼 것**
 - `n_heads`를 1, 4, 8로 바꿔가며 파라미터 수가 같은지 확인

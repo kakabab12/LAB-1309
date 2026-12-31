@@ -11,7 +11,7 @@
 이전: <a href="../expert/README.md">모델에게 무엇을 가르치면 되는가</a></sub></p>
 
 > [!NOTE]
-> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER 로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
+> LIBERO(Franka Panda) 시기에 쓴 기록입니다. 그 뒤로는 PiPER로 옮겨 연구 장면과 기준이 바뀌었습니다. 지금 결과는 [저장소 첫 화면](../../../README.md)에 있습니다.
 
 <!-- readme-header:end -->
 

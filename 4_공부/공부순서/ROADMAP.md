@@ -25,7 +25,7 @@
 | 주차 | 주제 | 이번 주 끝에 있어야 할 것 |
 |---|---|---|
 | 1 | Ubuntu 설치, 터미널, Git | `nvidia-smi`가 뜨고 GPU 이름이 보인다 |
-| 2 | CUDA/PyTorch 설치, 가상환경 | `torch.cuda.is_available()` 이 True |
+| 2 | CUDA/PyTorch 설치, 가상환경 | `torch.cuda.is_available()`이 True |
 | 3 | PyTorch 기본 (Tensor, autograd) | 직접 만든 선형회귀 학습 코드 |
 | 4 | 학습 루프, Dataset/DataLoader | MNIST 분류기 처음부터 작성 |
 | 5 | CNN, ViT, Transformer | self-attention을 그림으로 설명 가능 |

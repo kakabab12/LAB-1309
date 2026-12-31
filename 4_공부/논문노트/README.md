@@ -19,7 +19,7 @@
 | [참고 논문 목록](참고논문_목록.md) | 어느 논문을 이 연구 어디에 썼는지 |
 | [다른 논문들의 성공률 비교와 우리 목표](다른논문_성공률_비교.md) | 10/3 정리 |
 
-체크된 것은 노트가 있고, 비어 있는 것은 읽을 목록입니다. 새 노트는 [TEMPLATE.md](TEMPLATE.md)를 복사해 `논문이름.md` 로 저장합니다.
+체크된 것은 노트가 있고, 비어 있는 것은 읽을 목록입니다. 새 노트는 [TEMPLATE.md](TEMPLATE.md)를 복사해 `논문이름.md`로 저장합니다.
 
 ## 읽을 목록
 
@@ -28,8 +28,8 @@
 - [ ] Diffusion Policy
 - [x] **[Real-Time Chunking](Real-Time-Chunking.md)** `rtc` 전략으로 구현
 - [x] **[지연과 정밀도 논문 조사](지연과_정밀도_논문조사.md)** (2026-10-02) Training-Time RTC, A2C2, VLASH 등 11편, 적용 순서
-- [x] **[Training-Time RTC](Training-Time-RTC.md)** 학습 때 지연 흉내내기 — `ttrtc.py` 로 구현
-- [x] **[A2C2](A2C2.md)** 매 스텝 보정 네트워크 — `a2c2.py` 로 구현
+- [x] **[Training-Time RTC](Training-Time-RTC.md)** 학습 때 지연 흉내내기 — `ttrtc.py`로 구현
+- [x] **[A2C2](A2C2.md)** 매 스텝 보정 네트워크 — `a2c2.py`로 구현
 - [x] **[실물 실험 물체 조사](실물실험_물체_조사.md)** (2026-10-03) SwitchVLA, Causeway, PiPER 논문들이 쓴 물체
 
 ### VLA 기본
@@ -44,8 +44,8 @@
 - [x] **[Causeway](Causeway.md)** (2026-09-25) 가장 가까운 경쟁 논문. LIBERO-Goal 전환, 재개는 없음
 - [x] **[SwitchVLA](SwitchVLA.md)** 연구 주제와 거의 동일 (LIBERO-Goal, 전환 시점 3단계)
 - [x] **[LIBERO-Plus](LIBERO-Plus.md)** 로봇 초기 상태 교란에 VLA가 취약함을 보임
-- [x] **[LIBERO-PRO](LIBERO-PRO.md)** 지시문을 뜻 없는 글자로 바꿔도 VLA 가 거의 같은 동작을 한다는 것을 보임
-- [x] **[BayesVLA](BayesVLA.md)** VLA 가 지시문을 무시하는 까닭을 데이터 불균형으로 봄
+- [x] **[LIBERO-PRO](LIBERO-PRO.md)** 지시문을 뜻 없는 글자로 바꿔도 VLA가 거의 같은 동작을 한다는 것을 보임
+- [x] **[BayesVLA](BayesVLA.md)** VLA가 지시문을 무시하는 까닭을 데이터 불균형으로 봄
 - [x] **[ReSteer](ReSteer.md)** 로봇 정책이 말을 듣는 정도를 재는 방법. [조종 가능성 측정](../../1_연구/3_SmolVLA/LIBERO_실험/steerability/README.md)에 씀
 - [x] **[PIP, Policy Idling](PIP-Policy-Idling.md)** 제자리에서 맴도는 실패. [실패 분석](../../1_연구/3_SmolVLA/LIBERO_실험/failure_mode/README.md)에서 찾은 것과 같은 현상
 - [x] **[기억과 재개 조사](기억과_재개_조사.md)** 중단한 일을 다시 하는 연구가 있는지 찾아본 기록 (2026-09-18)

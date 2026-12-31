@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../../assets/readme/04_m_dark.svg">
   <source media="(max-width: 600px)" srcset="../../assets/readme/04_m_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/04_dark.svg">
-  <img src="../../assets/readme/04_light.svg" width="100%" alt="실습. 파이토치, Transformer, CNN 과 ViT 를 직접 돌려 본 실습입니다">
+  <img src="../../assets/readme/04_light.svg" width="100%" alt="실습. 파이토치, Transformer, CNN과 ViT를 직접 돌려 본 실습입니다">
 </picture></p>
 
 <p align="center"><sub><a href="../../README.md">LAB-1309</a> / <a href="../README.md">공부</a> / <b>실습</b><br>
@@ -34,8 +34,8 @@
 | ↳ [전환 실험](../../1_연구/3_SmolVLA/LIBERO_실험/switch_experiment/README.md) | 첫 전환 실험 결과 600 에피소드 | - | - | 완료 |
 | ↳ [자세 민감도](../../1_연구/3_SmolVLA/LIBERO_실험/pose_sensitivity/README.md) | 시작 자세를 틀면 성공률이 어떻게 되나 | - | - | 완료 |
 | ↳ [retreat ablation](../../1_연구/3_SmolVLA/LIBERO_실험/retreat_ablation/README.md) | 위치 vs 회전 복구 | - | - | 완료 |
-| ↳ [추론 지연 실험](../../1_연구/3_SmolVLA/LIBERO_실험/latency/README.md) | 0.5초 지연에 무너짐, RTC 는 지연 대응용 | - | - | 완료 |
-| ↳ [학습 없는 전략 rtc·bon](../../1_연구/3_SmolVLA/LIBERO_실험/training_free/) | 둘 다 flush 를 못 넘음 | - | - | 완료 |
+| ↳ [추론 지연 실험](../../1_연구/3_SmolVLA/LIBERO_실험/latency/README.md) | 0.5초 지연에 무너짐, RTC는 지연 대응용 | - | - | 완료 |
+| ↳ [학습 없는 전략 rtc·bon](../../1_연구/3_SmolVLA/LIBERO_실험/training_free/) | 둘 다 flush를 못 넘음 | - | - | 완료 |
 | ↳ [가설 검증](../../1_연구/3_SmolVLA/LIBERO_실험/hypothesis_check/README.md) | 팔 위치가 전환 성공을 가르나 → 아니었음 | - | - | 완료 |
 | ↳ [자연스러움 지표](../../1_연구/3_SmolVLA/LIBERO_실험/naturalness/README.md) | 우회 비율·멈춤 횟수 | - | - | 완료 |
 | ↳ [LoRA 1차](../../1_연구/3_SmolVLA/LIBERO_실험/lora_v1/README.md) | self-imitation 학습 (실패 분석) | - | - | 완료 |

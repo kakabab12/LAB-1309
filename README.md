@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/home_m_dark.webp">
   <source media="(max-width: 600px)" srcset="assets/readme/home_m_light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/home_dark.webp">
-  <img src="assets/readme/home_light.webp" width="100%" alt="로봇팔에게 일을 가르치는 연구. 말로 시키기, 사람 손 영상으로 가르치기, 손으로 조종하기를 PiPER 로 해 보고 있습니다">
+  <img src="assets/readme/home_light.webp" width="100%" alt="로봇팔에게 일을 가르치는 연구. 말로 시키기, 사람 손 영상으로 가르치기, 손으로 조종하기를 PiPER로 해 보고 있습니다">
 </picture></p>
 
 <p align="center">
@@ -39,14 +39,14 @@
 | 이런 분은 | 여기부터 |
 |---|---|
 | 무엇을 했고 결과가 어떤지 궁금하다 | [1_연구](1_연구/README.md) |
-| 실물 PiPER 를 움직여 보고 싶다 | [설치와 조작법](2_PiPER_로봇팔/1_설치와_조작법/README.md) → [팔 2대 조종 사용 설명서](2_PiPER_로봇팔/2_팔2대_조종/사용설명서.md) |
+| 실물 PiPER를 움직여 보고 싶다 | [설치와 조작법](2_PiPER_로봇팔/1_설치와_조작법/README.md) → [팔 2대 조종 사용 설명서](2_PiPER_로봇팔/2_팔2대_조종/사용설명서.md) |
 | 로봇 학습을 처음 공부한다 | [공부 순서](4_공부/공부순서/README.md) → [용어사전](4_공부/용어사전.md) |
 
 ## 대표 장면
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="1_연구/3_SmolVLA/결과물/PiPER/README.md"><img src="1_연구/3_SmolVLA/결과물/img/readme_demo_w6r_s1020.gif" width="100%" alt="PiPER 디지털 트윈에서 VLA 가 파란 삼각기둥을 남색 판에 옮기는 장면"></a><br><b>말로 시킨 물건 옮기기</b><br><sub>시뮬레이션. SmolVLA 가 "파란 삼각기둥을 남색 판에 놓아줘"를 해냅니다</sub></td>
+<td width="50%" align="center"><a href="1_연구/3_SmolVLA/결과물/PiPER/README.md"><img src="1_연구/3_SmolVLA/결과물/img/readme_demo_w6r_s1020.gif" width="100%" alt="PiPER 디지털 트윈에서 VLA가 파란 삼각기둥을 남색 판에 옮기는 장면"></a><br><b>말로 시킨 물건 옮기기</b><br><sub>시뮬레이션. SmolVLA가 "파란 삼각기둥을 남색 판에 놓아줘"를 해냅니다</sub></td>
 <td width="50%" align="center"><a href="2_PiPER_로봇팔/2_팔2대_조종/README.md"><img src="1_연구/3_SmolVLA/결과물/img/readme_two_arms.gif" width="100%" alt="시뮬 PiPER 두 대가 물체를 각자 옮기고 긴 막대를 같이 드는 장면"></a><br><b>두 손으로 로봇팔 두 대 조종</b><br><sub>시뮬레이션. 사람 손 대신 각본으로 만든 가짜 두 손을 넣었습니다</sub></td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@
 | 날짜 | 소식 |
 |---|---|
 | 2026.12.31 | 사람이 맨손으로 일하는 영상을 카메라 한 대로만 찍어도 로봇을 가르칠 수 있는지 알아보는 [새 연구](1_연구/1_Point_Policy_카메라1대/README.md)를 시작했습니다 |
-| 2026.12.31 | 논문 Point Policy 를 읽고 발표한 [슬라이드와 대본](3_기록/논문리뷰/README.md)을 올렸습니다 |
+| 2026.12.31 | 논문 Point Policy를 읽고 발표한 [슬라이드와 대본](3_기록/논문리뷰/README.md)을 올렸습니다 |
 | 2026.12.30 | 9월부터 한 SmolVLA 시뮬레이션 실험을 일단락하고 결과와 코드를 [한 폴더](1_연구/3_SmolVLA/README.md)에 모았습니다 |
 | 2026.12.30 | 실물 팔의 떨림을 쟀습니다. 서 있을 때는 떨리지 않고, 손을 따라올 때 3 mm 안팎입니다 ([주간보고 12/31](3_기록/주간보고/README.md#2026-12-31)) |
 | 2026.12.24 | [작업 스택의 본 평가](1_연구/3_SmolVLA/README.md#끼어들기를-작업-스택으로-다시-만들기-12월)를 끝냈습니다. 일 3개, 흔든 환경, 물체 많은 장면까지 쟀고, 무엇이 성공률을 올렸는지도 나누어 봤습니다 |
@@ -81,7 +81,7 @@
 
 ## 내려받으면 바로 쓸 수 있나
 
-2026-12-31 에 새로 내려받아 확인했습니다. 실물 팔을 움직이는 부분은 이날 다시 시험하지 않았습니다.
+2026-12-31에 새로 내려받아 확인했습니다. 실물 팔을 움직이는 부분은 이날 다시 시험하지 않았습니다.
 
 | 무엇 | 바로 쓸 수 있나 | 더 필요한 것 |
 |---|---|---|
@@ -102,10 +102,10 @@ cd LAB-1309
 git sparse-checkout set 2_PiPER_로봇팔/2_팔2대_조종
 ```
 
-Point Policy 는 팔 2대 조종의 카메라 코드를 같이 씁니다. 그래서 마지막 줄에 `1_연구/2_Point_Policy 2_PiPER_로봇팔/2_팔2대_조종` 두 폴더를 적습니다.
+Point Policy는 팔 2대 조종의 카메라 코드를 같이 씁니다. 그래서 마지막 줄에 `1_연구/2_Point_Policy 2_PiPER_로봇팔/2_팔2대_조종` 두 폴더를 적습니다.
 
 <details>
-<summary><b>예전 폴더 이름으로 찾기</b> (2026-12-31 에 16개 폴더를 네 묶음으로 다시 나눴습니다)</summary>
+<summary><b>예전 폴더 이름으로 찾기</b> (2026-12-31에 16개 폴더를 네 묶음으로 다시 나눴습니다)</summary>
 
 <br>
 
